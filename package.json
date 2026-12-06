@@ -8,6 +8,7 @@
         "node": ">=22"
     },
     "scripts": {
+        "run-local": "npx http-server . --cors -c-1",
         "validate": "fo-validate .",
         "format": "prettier --write"
     },
