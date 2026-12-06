@@ -15,15 +15,17 @@ Unofficial. Uncharted Seas is © Spartan Games; this project is not affiliated w
 - `factions/bone-griffons.json`: the Bone Griffons fleet from their stat cards (2013).
 - `factions/imperial-humans.json`: the Imperial Humans fleet from their stat cards (2013).
 - `factions/shroud-mages.json`: the Shroud Mages fleet from their stat cards (2013).
+- `factions/thaniras-elves.json`: the Thaniras Elves fleet from their stat cards (2013).
 
 How the rules are modelled:
 
 - The list holds one Fleet. Each Squadron is a group linked to it; every model is one unit, so Squadron sizes are counted in models.
 - A Squadron type exists per Size Class and Function set, so a Mixed Squadron can only hold models that may mix. Squadron types for Special models (for example "Medium Squadron (Special 3)") hold at least one Special model of that tier; the rarity limits count those Squadrons.
 - Each model carries its minimum and maximum Squadron Size as sub-types. List rules flag a Squadron that breaks the highest minimum or lowest maximum of its models. Nogdra Dragon Tokens bought on their own form a Tiny Flying Creature Squadron of exactly 3 or 6 Tokens, at 10 pts each.
-- Models bought together are one unit with several profiles: a Ralgard Jarak War Balloon comes with its two Kantos Tugs, a Dragon Lords Eyrie Dragon Carrier with its 6 Nogdra Dragon Tokens, and a Tervak'Nar Flagship may add one attached Jorarl Light Balloon for +40 pts. The attached Balloon's points count with the Flagship's for the 50% limits.
+- Models bought together are one unit with several profiles: a Ralgard Jarak War Balloon comes with its two Kantos Tugs, a Dragon Lords Eyrie Dragon Carrier with its 6 Nogdra Dragon Tokens, a Thaniras Elves Raven Destroyer holds the Frigate hull and Assault Ship it splits into, and a Tervak'Nar Flagship may add one attached Jorarl Light Balloon for +40 pts. The attached Balloon's points count with the Flagship's for the 50% limits.
 - Special Attachments (the Dragon Lords Invoker, the Imperial Humans Elemental Class Sloop and Albatross ships) take an optional slot in any Squadron. There they are left out of Squadron size checks, their own Squadron Sizes don't apply, and they count towards their tier's rarity limit as one Squadron, except when they join a Squadron of their own tier, which counts once. An Attachment with a Squadron Size of its own (the Albatross ships) may also form its own Squadron, of its tier's Squadron type. A Special model with no tier (the Dragon Lords Arcane Class Cruiser, the Bone Griffons Banshee Class Cruiser and Plague Class Battleship) can join any Squadron of its class and has no rarity limit.
 - The Types on each stat card (Creature, Diving, Flying, Non-Living) are sub-types. Creature, Diving and Flying are Functions, so they decide which Squadrons a model can share; Non-Living doesn't.
+- A model whose rules bar it from Mixed Squadrons (the Thaniras Elves Thunderbird Storm Ship, with its Lightning Generator) carries a No Mixed Squadrons sub-type; a list rule flags a Squadron where it sits with models that lack it.
 - Rules that apply only to a Standard Game (rarity, ships of the line, Variant ratio, minimum Squadrons, 50% caps) check the Game Type and are off in Open and Campaign games.
 - Not modelled yet: Crew Upgrades (rulebook p.39), Special Attachments beyond the ones above, and anything decided at deployment or in play (Admiral, dice, combat rules, which stay as rule text).
 - Rule text is each rule restated in full in our own wording, keeping every condition, number and exception (sources: rulebook pp.16 and 42–45, the race stat cards). Notes about how the data models a rule sit in the rule's `description`, apart from its text.

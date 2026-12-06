@@ -1,0 +1,1094 @@
+{
+    "$schema": "https://cdn.jsdelivr.net/gh/Force-Organization-Army-Builder/fo_data_validator@2/schema/faction.schema.json",
+    "id": "thaniras-elves",
+    "version": "0.1.0",
+    "name": "Thaniras Elves",
+    "game": {
+        "id": "uncharted-seas",
+        "versions": ">=0.1.0 <1.0.0"
+    },
+    "defaultGroup": "main-fleet",
+    "units": {
+        "raven-frigate": {
+            "id": "raven-frigate",
+            "name": "Raven Class Frigate",
+            "role": "model",
+            "type": "small",
+            "tags": ["Standard", "Squadron min 3", "Squadron max 4"],
+            "cost": {
+                "points": 30
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "raven-frigate",
+                    "name": "Raven Class Frigate",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "5",
+                        "move": "14\"",
+                        "hull": "2",
+                        "crew": "3",
+                        "ram": "2",
+                        "template": "Small",
+                        "squadron": "3-4"
+                    }
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "raven-frigate-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "raven-frigate-port"
+                }
+            ]
+        },
+        "crow-destroyer": {
+            "id": "crow-destroyer",
+            "name": "Crow Class Destroyer",
+            "role": "model",
+            "type": "small",
+            "tags": ["Standard", "Squadron min 2", "Squadron max 3"],
+            "cost": {
+                "points": 45
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "crow-destroyer",
+                    "name": "Crow Class Destroyer",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "5",
+                        "move": "11\"",
+                        "hull": "3",
+                        "crew": "3",
+                        "ram": "4",
+                        "template": "Small",
+                        "squadron": "2-3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "crow-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "crow-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "crow-fore"
+                }
+            ]
+        },
+        "raven-destroyer": {
+            "id": "raven-destroyer",
+            "name": "Raven Class Destroyer",
+            "role": "model",
+            "type": "small",
+            "tags": ["Special 2", "Squadron min 2", "Squadron max 3"],
+            "cost": {
+                "points": 55
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "raven-destroyer",
+                    "name": "Raven Class Destroyer",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "5",
+                        "move": "10\"",
+                        "hull": "3",
+                        "crew": "5",
+                        "ram": "4",
+                        "template": "Small",
+                        "squadron": "2-3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "red-ram"
+                        },
+                        {
+                            "id": "elite-crew"
+                        },
+                        {
+                            "id": "raven-destroyer"
+                        },
+                        {
+                            "id": "raven-launch"
+                        },
+                        {
+                            "id": "raven-re-join"
+                        },
+                        {
+                            "id": "desperate-ram"
+                        }
+                    ]
+                },
+                {
+                    "id": "raven-frigate-hull",
+                    "name": "Raven Class Frigate hull",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "5",
+                        "move": "14\"",
+                        "hull": "2",
+                        "crew": "3",
+                        "ram": "2",
+                        "template": "Small",
+                        "squadron": "3-4"
+                    }
+                },
+                {
+                    "id": "raven-assault-ship",
+                    "name": "Raven Class Assault Ship",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "5",
+                        "move": "6\"",
+                        "hull": "2",
+                        "crew": "3",
+                        "ram": "3",
+                        "template": "Small",
+                        "squadron": "2-3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "red-ram"
+                        },
+                        {
+                            "id": "elite-crew"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "raven-destroyer-starboard",
+                    "profileId": "raven-destroyer"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "raven-destroyer-port",
+                    "profileId": "raven-destroyer"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "raven-destroyer-fore",
+                    "profileId": "raven-destroyer"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "raven-frigate-hull-starboard",
+                    "profileId": "raven-frigate-hull"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "raven-frigate-hull-port",
+                    "profileId": "raven-frigate-hull"
+                }
+            ]
+        },
+        "cobra-cruiser": {
+            "id": "cobra-cruiser",
+            "name": "Cobra Class Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": ["Capital", "Standard", "Squadron min 2", "Squadron max 4"],
+            "cost": {
+                "points": 55
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "cobra-cruiser",
+                    "name": "Cobra Class Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "6",
+                        "move": "11\"",
+                        "hull": "4",
+                        "crew": "5",
+                        "ram": "3",
+                        "template": "Medium",
+                        "squadron": "2-4"
+                    }
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "cobra-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "cobra-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "cobra-fore"
+                }
+            ]
+        },
+        "viper-cruiser": {
+            "id": "viper-cruiser",
+            "name": "Viper Class Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": ["Capital", "Standard", "Squadron min 2", "Squadron max 3"],
+            "cost": {
+                "points": 65
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "viper-cruiser",
+                    "name": "Viper Class Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "6",
+                        "move": "10\"",
+                        "hull": "4",
+                        "crew": "6",
+                        "ram": "3",
+                        "template": "Medium",
+                        "squadron": "2-3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "poison-arrows"
+                        },
+                        {
+                            "id": "sharpshooters",
+                            "value": "5+"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "viper-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "viper-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "viper-fore"
+                }
+            ]
+        },
+        "thunderbird-storm-ship": {
+            "id": "thunderbird-storm-ship",
+            "name": "Thunderbird Class Storm Ship",
+            "role": "model",
+            "type": "medium",
+            "tags": [
+                "Capital",
+                "Special 2",
+                "No Mixed Squadrons",
+                "Squadron min 1",
+                "Squadron max 2"
+            ],
+            "cost": {
+                "points": 65
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "thunderbird-storm-ship",
+                    "name": "Thunderbird Class Storm Ship",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "6",
+                        "move": "9\"",
+                        "hull": "4",
+                        "crew": "5",
+                        "ram": "4",
+                        "template": "Medium",
+                        "squadron": "1-2"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "lightning-generator"
+                        },
+                        {
+                            "id": "storm-ship-squadrons"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "thunderbird-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "thunderbird-port"
+                }
+            ]
+        },
+        "war-dragon": {
+            "id": "war-dragon",
+            "name": "War Dragon",
+            "role": "model",
+            "type": "medium",
+            "tags": [
+                "Flying",
+                "Creature",
+                "Special 2",
+                "Squadron min 1",
+                "Squadron max 2"
+            ],
+            "cost": {
+                "points": 65
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "war-dragon",
+                    "name": "War Dragon",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "6",
+                        "move": "14\"",
+                        "hull": "4",
+                        "crew": "4",
+                        "ram": "3",
+                        "template": "Small",
+                        "squadron": "1-2"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "red-ram"
+                        },
+                        {
+                            "id": "war-dragon-critical-hits"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "war-dragon-acid-blast"
+                }
+            ]
+        },
+        "griffon-heavy-cruiser": {
+            "id": "griffon-heavy-cruiser",
+            "name": "Griffon Class Heavy Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": ["Capital", "Variant", "Squadron min 2", "Squadron max 3"],
+            "cost": {
+                "points": 75
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "griffon-heavy-cruiser",
+                    "name": "Griffon Class Heavy Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "5",
+                        "cr": "7",
+                        "move": "9\"",
+                        "hull": "5",
+                        "crew": "6",
+                        "ram": "5",
+                        "template": "Medium",
+                        "squadron": "2-3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "griffon-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "griffon-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "griffon-fore"
+                }
+            ]
+        },
+        "phoenix-battleship": {
+            "id": "phoenix-battleship",
+            "name": "Phoenix Class Battleship",
+            "role": "model",
+            "type": "large",
+            "tags": [
+                "Capital",
+                "Standard",
+                "Battleship",
+                "Squadron min 1",
+                "Squadron max 1"
+            ],
+            "cost": {
+                "points": 110
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "phoenix-battleship",
+                    "name": "Phoenix Class Battleship",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "6",
+                        "cr": "10",
+                        "move": "8\"",
+                        "hull": "8",
+                        "crew": "7",
+                        "ram": "7",
+                        "template": "Large",
+                        "squadron": "1"
+                    }
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "phoenix-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "phoenix-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "phoenix-fore"
+                }
+            ]
+        },
+        "chimera-flagship": {
+            "id": "chimera-flagship",
+            "name": "Chimera Class Flagship",
+            "role": "model",
+            "type": "large",
+            "tags": [
+                "Capital",
+                "Special 1",
+                "Flagship",
+                "Squadron min 1",
+                "Squadron max 1"
+            ],
+            "cost": {
+                "points": 145
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "chimera-flagship",
+                    "name": "Chimera Class Flagship",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "6",
+                        "cr": "12",
+                        "move": "7\"",
+                        "hull": "9",
+                        "crew": "9",
+                        "ram": "7",
+                        "template": "Large",
+                        "squadron": "1"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "chimera-defensive-fire"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "chimera-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "chimera-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "chimera-fore"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "chimera-defensive-fire"
+                }
+            ]
+        }
+    },
+    "weapons": {
+        "raven-frigate-starboard": {
+            "id": "raven-frigate-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "raven-frigate-port": {
+            "id": "raven-frigate-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "crow-starboard": {
+            "id": "crow-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "3",
+                        "rb2": "1",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "crow-port": {
+            "id": "crow-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "3",
+                        "rb2": "1",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "crow-fore": {
+            "id": "crow-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "4",
+                        "rb3": "2",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "raven-destroyer-starboard": {
+            "id": "raven-destroyer-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "raven-destroyer-port": {
+            "id": "raven-destroyer-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "raven-destroyer-fore": {
+            "id": "raven-destroyer-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "2",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "raven-frigate-hull-starboard": {
+            "id": "raven-frigate-hull-starboard",
+            "name": "Frigate Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Frigate Starboard",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "raven-frigate-hull-port": {
+            "id": "raven-frigate-hull-port",
+            "name": "Frigate Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Frigate Port",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "cobra-starboard": {
+            "id": "cobra-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "2",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "cobra-port": {
+            "id": "cobra-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "2",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "cobra-fore": {
+            "id": "cobra-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "viper-starboard": {
+            "id": "viper-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "5",
+                        "rb3": "2",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "viper-port": {
+            "id": "viper-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "5",
+                        "rb3": "2",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "viper-fore": {
+            "id": "viper-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "4",
+                        "rb3": "2",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "thunderbird-starboard": {
+            "id": "thunderbird-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "4",
+                        "rb3": "3",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "thunderbird-port": {
+            "id": "thunderbird-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "4",
+                        "rb3": "3",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "war-dragon-acid-blast": {
+            "id": "war-dragon-acid-blast",
+            "name": "Acid Blast",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Acid Blast",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "2",
+                        "rb3": "-",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "lethal-strike"
+                        }
+                    ]
+                }
+            ]
+        },
+        "griffon-starboard": {
+            "id": "griffon-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "8",
+                        "rb2": "6",
+                        "rb3": "2",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "griffon-port": {
+            "id": "griffon-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "8",
+                        "rb2": "6",
+                        "rb3": "2",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "griffon-fore": {
+            "id": "griffon-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "phoenix-starboard": {
+            "id": "phoenix-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "16",
+                        "rb2": "11",
+                        "rb3": "7",
+                        "rb4": "4"
+                    }
+                }
+            ]
+        },
+        "phoenix-port": {
+            "id": "phoenix-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "16",
+                        "rb2": "11",
+                        "rb3": "7",
+                        "rb4": "4"
+                    }
+                }
+            ]
+        },
+        "phoenix-fore": {
+            "id": "phoenix-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "5",
+                        "rb3": "3",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "chimera-starboard": {
+            "id": "chimera-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "18",
+                        "rb2": "13",
+                        "rb3": "7",
+                        "rb4": "4"
+                    }
+                }
+            ]
+        },
+        "chimera-port": {
+            "id": "chimera-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "18",
+                        "rb2": "13",
+                        "rb3": "7",
+                        "rb4": "4"
+                    }
+                }
+            ]
+        },
+        "chimera-fore": {
+            "id": "chimera-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "5",
+                        "rb3": "3",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "chimera-defensive-fire": {
+            "id": "chimera-defensive-fire",
+            "name": "Defensive Fire",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Defensive Fire",
+                    "stats": {
+                        "rb1": "8",
+                        "rb2": "8",
+                        "rb3": "8",
+                        "rb4": "8"
+                    }
+                }
+            ],
+            "description": "Data note: the card prints a single 8 across all four Range Bands."
+        }
+    },
+    "equipment": {},
+    "upgrades": {},
+    "specialRules": {
+        "elite-crew": {
+            "id": "elite-crew",
+            "name": "Elite Crew",
+            "text": "This model gains +1 to hit on its Melee Dice (MD) rolls and on its Defensive Fire (DF) rolls."
+        },
+        "lightning-generator": {
+            "id": "lightning-generator",
+            "name": "Lightning Generator",
+            "text": "This model is fitted with a Lightning Generator. At the start of its Activation it may make a 4 Attack Dice (AD) Attack against EVERY model within Range Band 1 that is not itself fitted with a Lightning Generator. This Attack never causes Hull Point (HP) damage. If it equals or beats a model's Damage Rating (DR) but not its Critical Rating (CR), that model loses 1 Crew Point (CP); if it equals or beats the model's Critical Rating, the model loses 2 Crew Points. If the Attack equals or beats the Damage Rating or Critical Rating of a model that is in a Boarding Action, the Crew Point loss is applied to EVERY model taking part in that Boarding Action at the time. The Attack is measured from the centre of the model making it. It does NOT affect Flying models or Submerged Submarines, does NOT lose Attack Dice for Hull Point damage, and CANNOT use Linked Fire or Split Fire. Game Cards CANNOT be played on an Attack made by a Lightning Generator. A model with the Lightning Generator MAR CANNOT be deployed in a Squadron together with any model that lacks it. A Lightning Generator Attack IGNORES Line of Sight, because the Orb's power arcs over, around or under models and scenery."
+        },
+        "poison-arrows": {
+            "id": "poison-arrows",
+            "name": "Poison Arrows",
+            "text": "This model rolls 2 extra Attack Dice (AD) on every Defensive Fire (DF) roll it makes. When this model's Defensive Fire damages a Living model, that model also loses 1 more Crew Point (CP)."
+        },
+        "raven-destroyer": {
+            "id": "raven-destroyer",
+            "name": "Raven Assault Destroyer",
+            "text": "A Raven Assault Destroyer is made up of a Raven Frigate and a Raven Assault Ship. While the two are joined, they follow the rules for the Assault Destroyer. They may also split apart (see Launch), and from then on each follows its own rules: those of the Frigate and those of the Assault Ship.",
+            "description": "Data note: the Raven Destroyer is one unit with three profiles: the joined Destroyer, and the Raven Frigate hull and Raven Assault Ship it splits into. Its 55 points pay for both parts; the Assault Ship card has no points of its own (N/A). The Frigate hull uses the Raven Class Frigate card's stats and weapons."
+        },
+        "raven-launch": {
+            "id": "raven-launch",
+            "name": "Launch",
+            "text": "At any point during the Raven Destroyer's move, the Raven Assault Ship may break away from the Raven Frigate hull. The Frigate hull stops at once where it is, and the Assault Ship may then make a normal move starting from that point. A Launch is NOT allowed while the joined ship is in a Boarding Action. When the Raven Destroyer splits, the Crew Points the joined ship has lost are shared out between the two parts as its player wishes. Hull damage is shared equally between them, and any odd Hull Point of damage left over, together with any Critical or Status effects, goes to the Frigate hull. From the following Activations onward, the Assault Ship no longer belongs to its parent Squadron: it belongs instead to a new Squadron made up of every Assault Ship from that parent Squadron. For working out Hand Size, the two Squadrons together count as one Squadron only."
+        },
+        "raven-re-join": {
+            "id": "raven-re-join",
+            "name": "Re-Join",
+            "text": "If a Raven Frigate touches a non-Derelict Assault Ship that started out in the Frigate's Squadron, the Assault Ship at once docks back into the joined form with it. They become a Raven Destroyer without any Collision taking place, and the model ends its movement. Any damage or effects on either part carry over to the joined ship. The Frigate may fire as normal this Turn. The joined Destroyer counts at once as part of the Frigate's Squadron, and in the next Turn it Activates as normal as a single model. A Re-Join CANNOT take place if either ship is in a Boarding Action, or if there is not enough room for them to dock."
+        },
+        "desperate-ram": {
+            "id": "desperate-ram",
+            "name": "Desperate Ram",
+            "text": "If the Raven Destroyer is Destroyed by an enemy Weaponry Attack, roll a D6. On a 4, 5 or 6 the Assault Ship may break away and try to Ram an enemy model: straight after the current Activation ends, it may move as normal, and make a Ram if its Move is long enough to do so. It does NOT make a Boarding Action. Whether it Rams or not, the Assault Ship is Destroyed afterwards."
+        },
+        "storm-ship-squadrons": {
+            "id": "storm-ship-squadrons",
+            "name": "Storm Ship Squadrons",
+            "text": "A Thunderbird Storm Ship may never be deployed as part of a Mixed Squadron.",
+            "description": "Data note: the Thunderbird carries the No Mixed Squadrons tag, and the app flags any Squadron where a model with that tag shares the Squadron with a model without it. This also covers the Lightning Generator MAR's own Squadron limit."
+        },
+        "war-dragon-critical-hits": {
+            "id": "war-dragon-critical-hits",
+            "name": "War Dragon Critical Hits",
+            "text": "When a War Dragon suffers a Critical Hit, it does not roll on the Critical Hit Table: it loses 2 Hull Points instead."
+        },
+        "chimera-defensive-fire": {
+            "id": "chimera-defensive-fire",
+            "name": "Chimera Defensive Fire",
+            "text": "This model may also turn its Defensive Fire Battery on a Diving model that tries to Ram it, using the usual Defensive Fire rules. If more than one Diving model Rams it, it MUST use Split Fire, sharing its Attack Dice (AD) out evenly between those models and placing any that are left over as its player wishes. It CANNOT use Defensive Fire (DF) against both Flying and Diving models in the same Turn."
+        }
+    },
+    "groups": {}
+}

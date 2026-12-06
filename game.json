@@ -199,6 +199,11 @@
             "id": "attached-special-3",
             "name": "Special 3 Attachment counted alone",
             "description": "Data note: marks a Special 3 Attachment placed in a Squadron of another tier, so the rarity check counts it as a Special 3 Squadron of its own."
+        },
+        "no-mixed-squadrons": {
+            "id": "no-mixed-squadrons",
+            "name": "No Mixed Squadrons",
+            "description": "This model may share a Squadron only with models that also have this tag: it cannot form a Mixed Squadron (Lightning Generator MAR, rulebook p.44)."
         }
     },
     "groupTypes": {
@@ -745,6 +750,36 @@
             "when": {
                 "if": "(group.count(@special) - group.count(tag:attached)) == (group.count(role:model) - group.count(tag:attached)) or (group.count(@special) - group.count(tag:attached)) <= (group.has(tag:squadron-min-3) ? 3 : group.has(tag:squadron-min-2) ? 2 : 1)",
                 "message": "Special models may provide only up to the minimum Squadron Size of a Mixed Squadron"
+            }
+        },
+        "no-mixed-squadrons": {
+            "kind": "expression",
+            "id": "no-mixed-squadrons",
+            "scope": "group",
+            "groupTypes": [
+                "squadron-tiny-flying-creature",
+                "squadron-small",
+                "squadron-small-diving-special-3",
+                "squadron-small-diving-creature",
+                "squadron-small-special-2",
+                "squadron-small-flying",
+                "squadron-small-flying-special-2",
+                "squadron-small-flying-special-3",
+                "squadron-medium",
+                "squadron-medium-flying-creature-special-2",
+                "squadron-medium-special-2",
+                "squadron-medium-diving-special-2",
+                "squadron-medium-special-3",
+                "squadron-large",
+                "squadron-large-special-1",
+                "squadron-massive-special-1",
+                "squadron-large-special-2",
+                "squadron-large-flying-special-2",
+                "squadron-large-flying-creature-special-2"
+            ],
+            "when": {
+                "if": "not group.has(tag:no-mixed-squadrons) or group.count(tag:no-mixed-squadrons) == group.count(role:model)",
+                "message": "a model that cannot join a Mixed Squadron shares this Squadron with models that lack its No Mixed Squadrons tag"
             }
         },
         "ships-of-the-line": {
