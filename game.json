@@ -58,7 +58,7 @@
         "capital": {
             "id": "capital",
             "name": "Capital",
-            "description": "Capital Class model. Some rules and Game Cards apply only to Capital models (rulebook p.4)."
+            "description": "Capital Class model. Some rules and Game Cards apply only to Capital models (rulebook p.5)."
         },
         "standard": {
             "id": "standard",
