@@ -14,6 +14,7 @@ Unofficial. Uncharted Seas is © Spartan Games; this project is not affiliated w
 - `factions/dragon-lords.json`: the Dragon Lords fleet from their stat cards (2013).
 - `factions/bone-griffons.json`: the Bone Griffons fleet from their stat cards (2013).
 - `factions/imperial-humans.json`: the Imperial Humans fleet from their stat cards (2013).
+- `factions/shroud-mages.json`: the Shroud Mages fleet from their stat cards (2013).
 
 How the rules are modelled:
 

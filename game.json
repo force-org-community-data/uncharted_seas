@@ -238,6 +238,13 @@
                 "linksTo": ["fleet"]
             }
         },
+        "squadron-small-special-2": {
+            "id": "squadron-small-special-2",
+            "name": "Small Squadron (Special 2)",
+            "contingent": {
+                "linksTo": ["fleet"]
+            }
+        },
         "squadron-small-flying": {
             "id": "squadron-small-flying",
             "name": "Small Flying Squadron",
@@ -269,6 +276,20 @@
         "squadron-medium-flying-creature-special-2": {
             "id": "squadron-medium-flying-creature-special-2",
             "name": "Medium Flying Creature Squadron (Special 2)",
+            "contingent": {
+                "linksTo": ["fleet"]
+            }
+        },
+        "squadron-medium-special-2": {
+            "id": "squadron-medium-special-2",
+            "name": "Medium Squadron (Special 2)",
+            "contingent": {
+                "linksTo": ["fleet"]
+            }
+        },
+        "squadron-medium-diving-special-2": {
+            "id": "squadron-medium-diving-special-2",
+            "name": "Medium Diving Squadron (Special 2)",
             "contingent": {
                 "linksTo": ["fleet"]
             }
@@ -615,11 +636,14 @@
                 "squadron-small",
                 "squadron-small-diving-special-3",
                 "squadron-small-diving-creature",
+                "squadron-small-special-2",
                 "squadron-small-flying",
                 "squadron-small-flying-special-2",
                 "squadron-small-flying-special-3",
                 "squadron-medium",
                 "squadron-medium-flying-creature-special-2",
+                "squadron-medium-special-2",
+                "squadron-medium-diving-special-2",
                 "squadron-medium-special-3",
                 "squadron-large",
                 "squadron-large-special-1",
@@ -642,11 +666,14 @@
                 "squadron-small",
                 "squadron-small-diving-special-3",
                 "squadron-small-diving-creature",
+                "squadron-small-special-2",
                 "squadron-small-flying",
                 "squadron-small-flying-special-2",
                 "squadron-small-flying-special-3",
                 "squadron-medium",
                 "squadron-medium-flying-creature-special-2",
+                "squadron-medium-special-2",
+                "squadron-medium-diving-special-2",
                 "squadron-medium-special-3",
                 "squadron-large",
                 "squadron-large-special-1",
@@ -669,11 +696,14 @@
                 "squadron-small",
                 "squadron-small-diving-special-3",
                 "squadron-small-diving-creature",
+                "squadron-small-special-2",
                 "squadron-small-flying",
                 "squadron-small-flying-special-2",
                 "squadron-small-flying-special-3",
                 "squadron-medium",
                 "squadron-medium-flying-creature-special-2",
+                "squadron-medium-special-2",
+                "squadron-medium-diving-special-2",
                 "squadron-medium-special-3",
                 "squadron-large",
                 "squadron-large-special-1",
@@ -696,11 +726,14 @@
                 "squadron-small",
                 "squadron-small-diving-special-3",
                 "squadron-small-diving-creature",
+                "squadron-small-special-2",
                 "squadron-small-flying",
                 "squadron-small-flying-special-2",
                 "squadron-small-flying-special-3",
                 "squadron-medium",
                 "squadron-medium-flying-creature-special-2",
+                "squadron-medium-special-2",
+                "squadron-medium-diving-special-2",
                 "squadron-medium-special-3",
                 "squadron-large",
                 "squadron-large-special-1",
@@ -740,7 +773,7 @@
             "id": "special-2-squadrons",
             "scope": "list",
             "when": {
-                "if": "list.count(group:squadron-small-flying-special-2) + list.count(group:squadron-medium-flying-creature-special-2) + list.count(group:squadron-large-special-2) + list.count(group:squadron-large-flying-special-2) + list.count(group:squadron-large-flying-creature-special-2) + list.count(tag:attached-special-2) <= (choice(game-type) == standard ? floor(list.limit(points) / 500) : list.limit(points))",
+                "if": "list.count(group:squadron-small-special-2) + list.count(group:squadron-small-flying-special-2) + list.count(group:squadron-medium-flying-creature-special-2) + list.count(group:squadron-medium-special-2) + list.count(group:squadron-medium-diving-special-2) + list.count(group:squadron-large-special-2) + list.count(group:squadron-large-flying-special-2) + list.count(group:squadron-large-flying-creature-special-2) + list.count(tag:attached-special-2) <= (choice(game-type) == standard ? floor(list.limit(points) / 500) : list.limit(points))",
                 "message": "Standard Game: one Squadron of Special 2 models per 500 points (a Special 2 Attachment counts as one, unless it joined a Special 2 Squadron)"
             }
         },
@@ -801,6 +834,7 @@
                 "squadron-small",
                 "squadron-small-diving-special-3",
                 "squadron-small-diving-creature",
+                "squadron-small-special-2",
                 "squadron-small-flying",
                 "squadron-small-flying-special-2",
                 "squadron-small-flying-special-3"
@@ -815,6 +849,8 @@
             "groupTypes": [
                 "squadron-medium",
                 "squadron-medium-flying-creature-special-2",
+                "squadron-medium-special-2",
+                "squadron-medium-diving-special-2",
                 "squadron-medium-special-3"
             ],
             "min": "choice(game-type) == standard ? 1 : 0",
@@ -1763,6 +1799,150 @@
                 }
             ]
         },
+        "small-special-2-squadron": {
+            "id": "small-special-2-squadron",
+            "name": "Small Squadron (Special 2)",
+            "type": "squadron-small-special-2",
+            "slots": [
+                {
+                    "roles": ["model"],
+                    "required": true,
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["Special 2"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "diving",
+                                        "flying",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 2"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["small"]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "roles": ["model"],
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["small"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "diving",
+                                        "flying",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 2"]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "roles": ["model"],
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["small"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "diving",
+                                        "flying",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 2"]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "roles": ["model"],
+                    "units": "@attachment",
+                    "effects": [
+                        {
+                            "kind": "subType",
+                            "remove": [
+                                "squadron-min-1",
+                                "squadron-min-2",
+                                "squadron-min-3",
+                                "squadron-max-1",
+                                "squadron-max-2",
+                                "squadron-max-3",
+                                "squadron-max-4",
+                                "squadron-max-6",
+                                "squadron-3-or-6"
+                            ],
+                            "add": ["attached"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 1"]
+                            },
+                            "add": ["attached-special-1"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 3"]
+                            },
+                            "add": ["attached-special-3"]
+                        }
+                    ]
+                }
+            ]
+        },
         "small-flying-squadron": {
             "id": "small-flying-squadron",
             "name": "Small Flying Squadron",
@@ -2505,6 +2685,270 @@
                             {
                                 "profiles": {
                                     "noneOf": ["creature"]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "roles": ["model"],
+                    "units": "@attachment",
+                    "effects": [
+                        {
+                            "kind": "subType",
+                            "remove": [
+                                "squadron-min-1",
+                                "squadron-min-2",
+                                "squadron-min-3",
+                                "squadron-max-1",
+                                "squadron-max-2",
+                                "squadron-max-3",
+                                "squadron-max-4",
+                                "squadron-max-6",
+                                "squadron-3-or-6"
+                            ],
+                            "add": ["attached"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 1"]
+                            },
+                            "add": ["attached-special-1"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 3"]
+                            },
+                            "add": ["attached-special-3"]
+                        }
+                    ]
+                }
+            ]
+        },
+        "medium-special-2-squadron": {
+            "id": "medium-special-2-squadron",
+            "name": "Medium Squadron (Special 2)",
+            "type": "squadron-medium-special-2",
+            "slots": [
+                {
+                    "roles": ["model"],
+                    "required": true,
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["Special 2"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "diving",
+                                        "flying",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 2"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["medium"]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "roles": ["model"],
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["medium"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "diving",
+                                        "flying",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 2"]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "roles": ["model"],
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["medium"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "diving",
+                                        "flying",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 2"]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "roles": ["model"],
+                    "units": "@attachment",
+                    "effects": [
+                        {
+                            "kind": "subType",
+                            "remove": [
+                                "squadron-min-1",
+                                "squadron-min-2",
+                                "squadron-min-3",
+                                "squadron-max-1",
+                                "squadron-max-2",
+                                "squadron-max-3",
+                                "squadron-max-4",
+                                "squadron-max-6",
+                                "squadron-3-or-6"
+                            ],
+                            "add": ["attached"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 1"]
+                            },
+                            "add": ["attached-special-1"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 3"]
+                            },
+                            "add": ["attached-special-3"]
+                        }
+                    ]
+                }
+            ]
+        },
+        "medium-diving-special-2-squadron": {
+            "id": "medium-diving-special-2-squadron",
+            "name": "Medium Diving Squadron (Special 2)",
+            "type": "squadron-medium-diving-special-2",
+            "slots": [
+                {
+                    "roles": ["model"],
+                    "required": true,
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["Special 2"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "flying",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 2"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["diving"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["medium"]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "roles": ["model"],
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["medium"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "flying",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 2"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["diving"]
                                 }
                             }
                         ]

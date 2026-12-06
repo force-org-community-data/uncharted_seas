@@ -3,7 +3,7 @@
     "schemaVersion": 1,
     "expressionVersion": 1,
     "name": "Uncharted Seas",
-    "description": "Community data for Uncharted Seas, the fantasy naval wargame: fleet composition rules and the Iron Dwarves, Ralgard, Dragon Lords, Bone Griffons and Imperial Humans fleets.",
+    "description": "Community data for Uncharted Seas, the fantasy naval wargame: fleet composition rules and the Iron Dwarves, Ralgard, Dragon Lords, Bone Griffons, Imperial Humans and Shroud Mages fleets.",
     "disclaimer": "Unofficial. Uncharted Seas is © Spartan Games. Not affiliated with or endorsed by the rights holder.",
     "provides": [
         {
@@ -13,7 +13,8 @@
                 "factions/ralgard.json",
                 "factions/dragon-lords.json",
                 "factions/bone-griffons.json",
-                "factions/imperial-humans.json"
+                "factions/imperial-humans.json",
+                "factions/shroud-mages.json"
             ]
         }
     ]
