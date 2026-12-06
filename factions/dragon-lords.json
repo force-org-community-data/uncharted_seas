@@ -349,6 +349,7 @@
             "type": "tiny",
             "tags": [
                 "Flying",
+                "Creature",
                 "Standard",
                 "Squadron 3 or 6",
                 "Squadron min 3",
@@ -398,6 +399,7 @@
             "tags": [
                 "Capital",
                 "Flying",
+                "Creature",
                 "Special 2",
                 "Squadron min 1",
                 "Squadron max 1"

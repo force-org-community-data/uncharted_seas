@@ -200,9 +200,9 @@
             "min": 1,
             "max": 1
         },
-        "squadron-tiny-flying": {
-            "id": "squadron-tiny-flying",
-            "name": "Tiny Flying Squadron",
+        "squadron-tiny-flying-creature": {
+            "id": "squadron-tiny-flying-creature",
+            "name": "Tiny Flying Creature Squadron",
             "contingent": {
                 "linksTo": ["fleet"]
             }
@@ -294,6 +294,13 @@
         "squadron-large-flying-special-2": {
             "id": "squadron-large-flying-special-2",
             "name": "Large Flying Squadron (Special 2)",
+            "contingent": {
+                "linksTo": ["fleet"]
+            }
+        },
+        "squadron-large-flying-creature-special-2": {
+            "id": "squadron-large-flying-creature-special-2",
+            "name": "Large Flying Creature Squadron (Special 2)",
             "contingent": {
                 "linksTo": ["fleet"]
             }
@@ -635,7 +642,7 @@
             "id": "squadron-max",
             "scope": "group",
             "groupTypes": [
-                "squadron-tiny-flying",
+                "squadron-tiny-flying-creature",
                 "squadron-small",
                 "squadron-small-diving-special-3",
                 "squadron-small-diving-creature",
@@ -648,7 +655,8 @@
                 "squadron-large-special-1",
                 "squadron-massive-special-1",
                 "squadron-large-special-2",
-                "squadron-large-flying-special-2"
+                "squadron-large-flying-special-2",
+                "squadron-large-flying-creature-special-2"
             ],
             "when": {
                 "if": "(group.count(role:model) - group.count(@attachment)) <= (group.has(tag:squadron-max-1) ? 1 : group.has(tag:squadron-max-2) ? 2 : group.has(tag:squadron-max-3) ? 3 : group.has(tag:squadron-max-4) ? 4 : group.has(tag:squadron-max-6) ? 6 : 4)",
@@ -660,7 +668,7 @@
             "id": "squadron-min",
             "scope": "group",
             "groupTypes": [
-                "squadron-tiny-flying",
+                "squadron-tiny-flying-creature",
                 "squadron-small",
                 "squadron-small-diving-special-3",
                 "squadron-small-diving-creature",
@@ -673,7 +681,8 @@
                 "squadron-large-special-1",
                 "squadron-massive-special-1",
                 "squadron-large-special-2",
-                "squadron-large-flying-special-2"
+                "squadron-large-flying-special-2",
+                "squadron-large-flying-creature-special-2"
             ],
             "when": {
                 "if": "(group.count(role:model) - group.count(@attachment)) >= (group.has(tag:squadron-min-3) ? 3 : group.has(tag:squadron-min-2) ? 2 : 1)",
@@ -685,7 +694,7 @@
             "id": "squadron-3-or-6",
             "scope": "group",
             "groupTypes": [
-                "squadron-tiny-flying",
+                "squadron-tiny-flying-creature",
                 "squadron-small",
                 "squadron-small-diving-special-3",
                 "squadron-small-diving-creature",
@@ -698,7 +707,8 @@
                 "squadron-large-special-1",
                 "squadron-massive-special-1",
                 "squadron-large-special-2",
-                "squadron-large-flying-special-2"
+                "squadron-large-flying-special-2",
+                "squadron-large-flying-creature-special-2"
             ],
             "when": {
                 "if": "not group.has(tag:squadron-3-or-6) or (group.count(role:model) - group.count(@attachment)) == 3 or (group.count(role:model) - group.count(@attachment)) == 6",
@@ -710,7 +720,7 @@
             "id": "specials-in-mixed-squadron",
             "scope": "group",
             "groupTypes": [
-                "squadron-tiny-flying",
+                "squadron-tiny-flying-creature",
                 "squadron-small",
                 "squadron-small-diving-special-3",
                 "squadron-small-diving-creature",
@@ -723,7 +733,8 @@
                 "squadron-large-special-1",
                 "squadron-massive-special-1",
                 "squadron-large-special-2",
-                "squadron-large-flying-special-2"
+                "squadron-large-flying-special-2",
+                "squadron-large-flying-creature-special-2"
             ],
             "when": {
                 "if": "(group.count(@special) - group.count(@attachment)) == (group.count(role:model) - group.count(@attachment)) or (group.count(@special) - group.count(@attachment)) <= (group.has(tag:squadron-min-3) ? 3 : group.has(tag:squadron-min-2) ? 2 : 1)",
@@ -756,7 +767,7 @@
             "id": "special-2-squadrons",
             "scope": "list",
             "when": {
-                "if": "list.count(group:squadron-small-flying-special-2) + list.count(group:squadron-medium-flying-creature-special-2) + list.count(group:squadron-large-special-2) + list.count(group:squadron-large-flying-special-2) + list.count(@special-2-attachment) - list.count(tag:in-special-2-squadron) <= (choice(game-type) == standard ? floor(list.limit(points) / 500) : list.limit(points))",
+                "if": "list.count(group:squadron-small-flying-special-2) + list.count(group:squadron-medium-flying-creature-special-2) + list.count(group:squadron-large-special-2) + list.count(group:squadron-large-flying-special-2) + list.count(group:squadron-large-flying-creature-special-2) + list.count(@special-2-attachment) - list.count(tag:in-special-2-squadron) <= (choice(game-type) == standard ? floor(list.limit(points) / 500) : list.limit(points))",
                 "message": "Standard Game: one Squadron of Special 2 models per 500 points (a Special 2 Attachment counts as one, unless it joined a Special 2 Squadron)"
             }
         },
@@ -843,7 +854,8 @@
                 "squadron-large",
                 "squadron-large-special-1",
                 "squadron-large-special-2",
-                "squadron-large-flying-special-2"
+                "squadron-large-flying-special-2",
+                "squadron-large-flying-creature-special-2"
             ],
             "min": "choice(game-type) == standard ? 1 : 0",
             "message": "Standard Game: the Fleet needs at least one Squadron of Large Class models"
@@ -981,10 +993,10 @@
             "type": "fleet",
             "slots": []
         },
-        "tiny-flying-squadron": {
-            "id": "tiny-flying-squadron",
-            "name": "Tiny Flying Squadron",
-            "type": "squadron-tiny-flying",
+        "tiny-flying-creature-squadron": {
+            "id": "tiny-flying-creature-squadron",
+            "name": "Tiny Flying Creature Squadron",
+            "type": "squadron-tiny-flying-creature",
             "slots": [
                 {
                     "roles": ["model"],
@@ -996,11 +1008,7 @@
                         "exclude": [
                             {
                                 "profiles": {
-                                    "anyOf": [
-                                        "diving",
-                                        "fortification",
-                                        "creature"
-                                    ]
+                                    "anyOf": ["diving", "fortification"]
                                 }
                             },
                             {
@@ -1011,6 +1019,11 @@
                             {
                                 "profiles": {
                                     "noneOf": ["flying"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["creature"]
                                 }
                             },
                             {
@@ -1034,11 +1047,7 @@
                         "exclude": [
                             {
                                 "profiles": {
-                                    "anyOf": [
-                                        "diving",
-                                        "fortification",
-                                        "creature"
-                                    ]
+                                    "anyOf": ["diving", "fortification"]
                                 }
                             },
                             {
@@ -1049,6 +1058,11 @@
                             {
                                 "profiles": {
                                     "noneOf": ["flying"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["creature"]
                                 }
                             },
                             {
@@ -1072,11 +1086,7 @@
                         "exclude": [
                             {
                                 "profiles": {
-                                    "anyOf": [
-                                        "diving",
-                                        "fortification",
-                                        "creature"
-                                    ]
+                                    "anyOf": ["diving", "fortification"]
                                 }
                             },
                             {
@@ -1087,6 +1097,11 @@
                             {
                                 "profiles": {
                                     "noneOf": ["flying"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["creature"]
                                 }
                             },
                             {
@@ -1110,11 +1125,7 @@
                         "exclude": [
                             {
                                 "profiles": {
-                                    "anyOf": [
-                                        "diving",
-                                        "fortification",
-                                        "creature"
-                                    ]
+                                    "anyOf": ["diving", "fortification"]
                                 }
                             },
                             {
@@ -1125,6 +1136,11 @@
                             {
                                 "profiles": {
                                     "noneOf": ["flying"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["creature"]
                                 }
                             },
                             {
@@ -1148,11 +1164,7 @@
                         "exclude": [
                             {
                                 "profiles": {
-                                    "anyOf": [
-                                        "diving",
-                                        "fortification",
-                                        "creature"
-                                    ]
+                                    "anyOf": ["diving", "fortification"]
                                 }
                             },
                             {
@@ -1163,6 +1175,11 @@
                             {
                                 "profiles": {
                                     "noneOf": ["flying"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["creature"]
                                 }
                             },
                             {
@@ -1186,11 +1203,7 @@
                         "exclude": [
                             {
                                 "profiles": {
-                                    "anyOf": [
-                                        "diving",
-                                        "fortification",
-                                        "creature"
-                                    ]
+                                    "anyOf": ["diving", "fortification"]
                                 }
                             },
                             {
@@ -1201,6 +1214,11 @@
                             {
                                 "profiles": {
                                     "noneOf": ["flying"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["creature"]
                                 }
                             },
                             {
@@ -2458,6 +2476,62 @@
                             {
                                 "profiles": {
                                     "noneOf": ["flying"]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "roles": ["model"],
+                    "units": "@attachment",
+                    "effects": [
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 2"]
+                            },
+                            "add": ["in-special-2-squadron"]
+                        }
+                    ]
+                }
+            ]
+        },
+        "large-flying-creature-special-2-squadron": {
+            "id": "large-flying-creature-special-2-squadron",
+            "name": "Large Flying Creature Squadron (Special 2)",
+            "type": "squadron-large-flying-creature-special-2",
+            "slots": [
+                {
+                    "roles": ["model"],
+                    "required": true,
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["Special 2"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": ["diving", "fortification"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["flying"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["creature"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["large"]
                                 }
                             }
                         ]
