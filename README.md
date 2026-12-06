@@ -1,31 +1,31 @@
-# <your game> data for Force Org
+# Uncharted Seas data for Force Org
 
-Community-maintained rules data for **<your game>**, in the format read by the Force Org list builder. This repository is one data source: `forceorg.json` at the root lists the game and the faction files it provides.
+Community-maintained rules data for **Uncharted Seas**, the fantasy naval wargame, in the format read by the Force Org list builder. This repository is one data source: `forceorg.json` at the root lists the game and the faction files it provides.
 
-> **Made from the template?** Work through [docs/after-creating-from-the-template.md](docs/after-creating-from-the-template.md) first, then delete it and this note. The data currently in the repo is a placeholder.
+Unofficial. Uncharted Seas is © Spartan Games; this project is not affiliated with or endorsed by them. See [NOTICE](NOTICE).
 
-## Create a new data repo from this template
+> **Made from the template?** Work through [docs/after-creating-from-the-template.md](docs/after-creating-from-the-template.md) first, then delete it and this note.
 
-This repository is a GitHub template. To start a data repo for a game:
+## What's here
 
-1. On GitHub, open this repository and click **Use this template**, then **Create a new repository**. Pick the owner and a name (for example `fo_data_<game>`), and choose Public so the app and the jsDelivr schema URLs can reach it. Leave "Include all branches" off.
-   Or with the GitHub CLI:
+- `game.json`: the Fleet Composition rules (rulebook pp.46–47): size classes, Standard/Variant/Special models, Squadrons, ships of the line, and the Game Type choice (Open, Standard, Campaign). Model Assigned Rules shared between races are game records.
+- `factions/iron-dwarves.json`: the Iron Dwarves fleet from their stat cards.
 
-    ```bash
-    gh repo create <owner>/<new-repo> --template Force-Organization-Army-Builder/fo_game_template --public --clone
-    ```
+How the rules are modelled:
 
-2. Clone it (the CLI command above already does) and run `npm ci && npm run validate`. It should report `0 errors`; the placeholder data is valid from day one.
-3. Follow [docs/after-creating-from-the-template.md](docs/after-creating-from-the-template.md): rename the game, replace the placeholder source, set reviewers, and re-apply the GitHub settings (branch protection, Actions, Dependabot), because templates copy files but not settings.
-4. Delete that checklist and this section from the new repo's README.
+- The list holds one Fleet. Each Squadron is a group linked to it; every model is one unit, so Squadron sizes are counted in models.
+- A Squadron type exists per Size Class and Function set, so a Mixed Squadron can only hold models that may mix. Squadron types for Special models (for example "Medium Squadron (Special 3)") hold at least one Special model of that tier; the rarity limits count those Squadrons.
+- Each model carries its minimum and maximum Squadron Size as sub-types. List rules flag a Squadron that breaks the highest minimum or lowest maximum of its models.
+- Rules that apply only to a Standard Game (rarity, ships of the line, Variant ratio, minimum Squadrons, 50% caps) check the Game Type and are off in Open and Campaign games.
+- Not modelled yet: Crew Upgrades (rulebook p.39), Special Attachments, and anything decided at deployment or in play (Admiral, dice, combat rules, which stay as rule text).
 
 ## Use this data in Force Org
 
 In the app, open Sources in settings and add this repository's address:
 
 ```
-github.com/<owner>/<repo>
-github.com/<owner>/<repo>@<tag-or-branch>
+github.com/force-org-community-data/uncharted_seas
+github.com/force-org-community-data/uncharted_seas@<tag-or-branch>
 ```
 
 Pin a tag (`@v1.0.0`) to stay on a fixed release, or leave the ref off to follow the default branch. Nothing is added to the app by default; every player adds the sources they want.

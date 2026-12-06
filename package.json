@@ -1,8 +1,8 @@
 {
-    "name": "fo-data-template",
+    "name": "fo-data-uncharted-seas",
     "version": "0.0.0",
     "private": true,
-    "description": "Force Org data source. Rename after creating a repo from the template.",
+    "description": "Force Org data source for Uncharted Seas.",
     "type": "module",
     "engines": {
         "node": ">=22"

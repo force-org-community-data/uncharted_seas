@@ -1,32 +1,209 @@
 {
     "$schema": "https://cdn.jsdelivr.net/gh/Force-Organization-Army-Builder/fo_data_validator@2/schema/game.schema.json",
-    "id": "starter",
-    "version": "1.0.0",
-    "name": "Starter Game",
-    "roles": {
-        "leader": {
-            "id": "leader",
-            "name": "Leader"
+    "id": "uncharted-seas",
+    "version": "0.1.0",
+    "name": "Uncharted Seas",
+    "terms": {
+        "list": {
+            "singular": "Fleet",
+            "plural": "Fleets"
         },
-        "troop": {
-            "id": "troop",
-            "name": "Troop"
+        "faction": {
+            "singular": "Race",
+            "plural": "Races"
+        },
+        "unit": {
+            "singular": "Model",
+            "plural": "Models"
+        }
+    },
+    "roles": {
+        "model": {
+            "id": "model",
+            "name": "Model"
         }
     },
     "unitTypes": {
-        "infantry": {
-            "id": "infantry",
-            "name": "Infantry"
+        "tiny": {
+            "id": "tiny",
+            "name": "Tiny Class",
+            "description": "Tiny Size Class."
+        },
+        "small": {
+            "id": "small",
+            "name": "Small Class",
+            "description": "Small Size Class."
+        },
+        "medium": {
+            "id": "medium",
+            "name": "Medium Class",
+            "description": "Medium Size Class."
+        },
+        "large": {
+            "id": "large",
+            "name": "Large Class",
+            "description": "Large Size Class."
+        },
+        "massive": {
+            "id": "massive",
+            "name": "Massive Class",
+            "description": "Massive Size Class."
+        }
+    },
+    "subTypes": {
+        "capital": {
+            "id": "capital",
+            "name": "Capital",
+            "description": "Capital Class model. Some rules and Game Cards apply only to Capital models (rulebook p.4)."
+        },
+        "standard": {
+            "id": "standard",
+            "name": "Standard",
+            "description": "No limit beyond the Fleet Composition rules (rulebook p.46)."
+        },
+        "variant": {
+            "id": "variant",
+            "name": "Variant",
+            "description": "In a Standard Game, Variant models of a Size Class may not outnumber Standard models of that Size Class (rulebook p.46)."
+        },
+        "special-1": {
+            "id": "special-1",
+            "name": "Special 1",
+            "description": "Counts as Special and Standard. In a Standard Game, one Squadron with Special 1 models per 600 points of the Maximum Fleet Value (rulebook p.46)."
+        },
+        "special-2": {
+            "id": "special-2",
+            "name": "Special 2",
+            "description": "Counts as Special and Standard. In a Standard Game, one Squadron with Special 2 models per 500 points of the Maximum Fleet Value (rulebook p.46)."
+        },
+        "special-3": {
+            "id": "special-3",
+            "name": "Special 3",
+            "description": "Counts as Special and Standard. In a Standard Game, one Squadron with Special 3 models per 300 points of the Maximum Fleet Value (rulebook p.46)."
+        },
+        "diving": {
+            "id": "diving",
+            "name": "Diving",
+            "description": "Diving Function: may Submerge and Surface. See Diving Rules (rulebook p.30)."
+        },
+        "flying": {
+            "id": "flying",
+            "name": "Flying",
+            "description": "Flying Function: uses a Flight peg and the Flying Rules (rulebook p.28)."
+        },
+        "fortification": {
+            "id": "fortification",
+            "name": "Fortification",
+            "description": "Fortification Function. See Fortifications (rulebook p.36)."
+        },
+        "creature": {
+            "id": "creature",
+            "name": "Creature",
+            "description": "Creature Function. See Creatures and Monsters (rulebook p.31)."
+        },
+        "battleship": {
+            "id": "battleship",
+            "name": "Battleship",
+            "description": "Ship of the line: in a Standard Game, one Battleship or Flagship per 400 points of the Maximum Fleet Value (rulebook p.46)."
+        },
+        "flagship": {
+            "id": "flagship",
+            "name": "Flagship",
+            "description": "Ship of the line: in a Standard Game, one Battleship or Flagship per 400 points of the Maximum Fleet Value (rulebook p.46)."
+        },
+        "squadron-min-1": {
+            "id": "squadron-min-1",
+            "name": "Squadron min 1",
+            "description": "Squadrons with this model need at least 1 models."
+        },
+        "squadron-min-2": {
+            "id": "squadron-min-2",
+            "name": "Squadron min 2",
+            "description": "Squadrons with this model need at least 2 models."
+        },
+        "squadron-min-3": {
+            "id": "squadron-min-3",
+            "name": "Squadron min 3",
+            "description": "Squadrons with this model need at least 3 models."
+        },
+        "squadron-max-1": {
+            "id": "squadron-max-1",
+            "name": "Squadron max 1",
+            "description": "Squadrons with this model hold at most 1 models."
+        },
+        "squadron-max-2": {
+            "id": "squadron-max-2",
+            "name": "Squadron max 2",
+            "description": "Squadrons with this model hold at most 2 models."
+        },
+        "squadron-max-3": {
+            "id": "squadron-max-3",
+            "name": "Squadron max 3",
+            "description": "Squadrons with this model hold at most 3 models."
+        },
+        "squadron-max-4": {
+            "id": "squadron-max-4",
+            "name": "Squadron max 4",
+            "description": "Squadrons with this model hold at most 4 models."
         }
     },
     "groupTypes": {
-        "army": {
-            "id": "army",
-            "name": "Army",
+        "fleet": {
+            "id": "fleet",
+            "name": "Fleet",
             "contingent": "root",
             "source": "main",
             "min": 1,
             "max": 1
+        },
+        "squadron-small": {
+            "id": "squadron-small",
+            "name": "Small Squadron",
+            "contingent": {
+                "linksTo": ["fleet"]
+            }
+        },
+        "squadron-small-diving-special-3": {
+            "id": "squadron-small-diving-special-3",
+            "name": "Small Diving Squadron (Special 3)",
+            "contingent": {
+                "linksTo": ["fleet"]
+            }
+        },
+        "squadron-medium": {
+            "id": "squadron-medium",
+            "name": "Medium Squadron",
+            "contingent": {
+                "linksTo": ["fleet"]
+            }
+        },
+        "squadron-medium-special-3": {
+            "id": "squadron-medium-special-3",
+            "name": "Medium Squadron (Special 3)",
+            "contingent": {
+                "linksTo": ["fleet"]
+            }
+        },
+        "squadron-large": {
+            "id": "squadron-large",
+            "name": "Large Squadron",
+            "contingent": {
+                "linksTo": ["fleet"]
+            }
+        },
+        "squadron-large-special-1": {
+            "id": "squadron-large-special-1",
+            "name": "Large Squadron (Special 1)",
+            "contingent": {
+                "linksTo": ["fleet"]
+            }
+        },
+        "squadron-large-flying-special-2": {
+            "id": "squadron-large-flying-special-2",
+            "name": "Large Flying Squadron (Special 2)",
+            "contingent": {
+                "linksTo": ["fleet"]
+            }
         }
     },
     "resources": {
@@ -34,66 +211,952 @@
             "id": "points",
             "name": "Points",
             "scope": "list",
-            "defaultLimit": 500,
+            "defaultLimit": 1000,
             "suffix": "pts"
         }
     },
     "stats": {
         "unit": {
-            "infantry": {
-                "id": "infantry",
-                "name": "Infantry",
+            "ship": {
+                "id": "ship",
+                "name": "Ship",
                 "stats": [
                     {
+                        "id": "dr",
+                        "label": "DR",
+                        "numeric": true
+                    },
+                    {
+                        "id": "cr",
+                        "label": "CR",
+                        "numeric": true
+                    },
+                    {
                         "id": "move",
-                        "label": "Move",
+                        "label": "Move"
+                    },
+                    {
+                        "id": "hull",
+                        "label": "Hull",
                         "numeric": true
                     },
                     {
-                        "id": "skill",
-                        "label": "Skill",
+                        "id": "crew",
+                        "label": "Crew",
                         "numeric": true
                     },
                     {
-                        "id": "wounds",
-                        "label": "Wounds",
+                        "id": "ram",
+                        "label": "Ram",
                         "numeric": true
+                    },
+                    {
+                        "id": "template",
+                        "label": "Template"
+                    },
+                    {
+                        "id": "squadron",
+                        "label": "Squadron"
                     }
                 ]
             }
         },
         "weapon": {
-            "weapon": {
-                "id": "weapon",
-                "name": "Weapon",
+            "arc": {
+                "id": "arc",
+                "name": "Weapon arc",
                 "stats": [
                     {
-                        "id": "range",
-                        "label": "Range"
+                        "id": "rb1",
+                        "label": "RB1",
+                        "numeric": true
                     },
                     {
-                        "id": "attacks",
-                        "label": "Attacks"
+                        "id": "rb2",
+                        "label": "RB2",
+                        "numeric": true
+                    },
+                    {
+                        "id": "rb3",
+                        "label": "RB3",
+                        "numeric": true
+                    },
+                    {
+                        "id": "rb4",
+                        "label": "RB4",
+                        "numeric": true
                     }
                 ]
             }
         }
     },
+    "selectors": {
+        "tiny-variant": {
+            "id": "tiny-variant",
+            "name": "Tiny Variant models",
+            "match": {
+                "profiles": {
+                    "anyOf": ["tiny"],
+                    "noneOf": [
+                        "standard",
+                        "special-1",
+                        "special-2",
+                        "special-3"
+                    ]
+                }
+            }
+        },
+        "tiny-not-variant": {
+            "id": "tiny-not-variant",
+            "name": "Tiny Standard and Special models",
+            "match": {
+                "profiles": {
+                    "anyOf": ["tiny"],
+                    "noneOf": ["variant"]
+                }
+            }
+        },
+        "small-variant": {
+            "id": "small-variant",
+            "name": "Small Variant models",
+            "match": {
+                "profiles": {
+                    "anyOf": ["small"],
+                    "noneOf": [
+                        "standard",
+                        "special-1",
+                        "special-2",
+                        "special-3"
+                    ]
+                }
+            }
+        },
+        "small-not-variant": {
+            "id": "small-not-variant",
+            "name": "Small Standard and Special models",
+            "match": {
+                "profiles": {
+                    "anyOf": ["small"],
+                    "noneOf": ["variant"]
+                }
+            }
+        },
+        "medium-variant": {
+            "id": "medium-variant",
+            "name": "Medium Variant models",
+            "match": {
+                "profiles": {
+                    "anyOf": ["medium"],
+                    "noneOf": [
+                        "standard",
+                        "special-1",
+                        "special-2",
+                        "special-3"
+                    ]
+                }
+            }
+        },
+        "medium-not-variant": {
+            "id": "medium-not-variant",
+            "name": "Medium Standard and Special models",
+            "match": {
+                "profiles": {
+                    "anyOf": ["medium"],
+                    "noneOf": ["variant"]
+                }
+            }
+        },
+        "large-variant": {
+            "id": "large-variant",
+            "name": "Large Variant models",
+            "match": {
+                "profiles": {
+                    "anyOf": ["large"],
+                    "noneOf": [
+                        "standard",
+                        "special-1",
+                        "special-2",
+                        "special-3"
+                    ]
+                }
+            }
+        },
+        "large-not-variant": {
+            "id": "large-not-variant",
+            "name": "Large Standard and Special models",
+            "match": {
+                "profiles": {
+                    "anyOf": ["large"],
+                    "noneOf": ["variant"]
+                }
+            }
+        },
+        "massive-variant": {
+            "id": "massive-variant",
+            "name": "Massive Variant models",
+            "match": {
+                "profiles": {
+                    "anyOf": ["massive"],
+                    "noneOf": [
+                        "standard",
+                        "special-1",
+                        "special-2",
+                        "special-3"
+                    ]
+                }
+            }
+        },
+        "massive-not-variant": {
+            "id": "massive-not-variant",
+            "name": "Massive Standard and Special models",
+            "match": {
+                "profiles": {
+                    "anyOf": ["massive"],
+                    "noneOf": ["variant"]
+                }
+            }
+        },
+        "tiny-or-small": {
+            "id": "tiny-or-small",
+            "name": "Tiny and Small models",
+            "match": {
+                "profiles": {
+                    "anyOf": ["tiny", "small"]
+                }
+            }
+        },
+        "medium-class": {
+            "id": "medium-class",
+            "name": "Medium models",
+            "match": {
+                "profiles": {
+                    "anyOf": ["medium"]
+                }
+            }
+        },
+        "large-or-massive": {
+            "id": "large-or-massive",
+            "name": "Large and Massive models",
+            "match": {
+                "profiles": {
+                    "anyOf": ["large", "massive"]
+                }
+            }
+        },
+        "special": {
+            "id": "special",
+            "name": "Special models",
+            "match": {
+                "profiles": {
+                    "anyOf": ["special-1", "special-2", "special-3"]
+                }
+            }
+        }
+    },
+    "choices": {
+        "game-type": {
+            "id": "game-type",
+            "name": "Game Type",
+            "default": "standard",
+            "values": {
+                "open": {
+                    "id": "open",
+                    "name": "Open"
+                },
+                "standard": {
+                    "id": "standard",
+                    "name": "Standard"
+                },
+                "campaign": {
+                    "id": "campaign",
+                    "name": "Campaign"
+                }
+            }
+        }
+    },
+    "listRules": {
+        "squadron-max": {
+            "kind": "expression",
+            "id": "squadron-max",
+            "scope": "group",
+            "groupTypes": [
+                "squadron-small",
+                "squadron-small-diving-special-3",
+                "squadron-medium",
+                "squadron-medium-special-3",
+                "squadron-large",
+                "squadron-large-special-1",
+                "squadron-large-flying-special-2"
+            ],
+            "when": {
+                "if": "group.count(role:model) <= (group.has(tag:squadron-max-1) ? 1 : group.has(tag:squadron-max-2) ? 2 : group.has(tag:squadron-max-3) ? 3 : 4)",
+                "message": "larger than the maximum Squadron Size of one of its models"
+            }
+        },
+        "squadron-min": {
+            "kind": "expression",
+            "id": "squadron-min",
+            "scope": "group",
+            "groupTypes": [
+                "squadron-small",
+                "squadron-small-diving-special-3",
+                "squadron-medium",
+                "squadron-medium-special-3",
+                "squadron-large",
+                "squadron-large-special-1",
+                "squadron-large-flying-special-2"
+            ],
+            "when": {
+                "if": "group.count(role:model) >= (group.has(tag:squadron-min-3) ? 3 : group.has(tag:squadron-min-2) ? 2 : 1)",
+                "message": "smaller than the minimum Squadron Size of one of its models"
+            }
+        },
+        "specials-in-mixed-squadron": {
+            "kind": "expression",
+            "id": "specials-in-mixed-squadron",
+            "scope": "group",
+            "groupTypes": [
+                "squadron-small",
+                "squadron-small-diving-special-3",
+                "squadron-medium",
+                "squadron-medium-special-3",
+                "squadron-large",
+                "squadron-large-special-1",
+                "squadron-large-flying-special-2"
+            ],
+            "when": {
+                "if": "group.count(@special) == group.count(role:model) or group.count(@special) <= (group.has(tag:squadron-min-3) ? 3 : group.has(tag:squadron-min-2) ? 2 : 1)",
+                "message": "Special models may provide only up to the minimum Squadron Size of a Mixed Squadron"
+            }
+        },
+        "ships-of-the-line": {
+            "kind": "count",
+            "id": "ships-of-the-line",
+            "scope": "list",
+            "units": {
+                "profiles": {
+                    "anyOf": ["battleship", "flagship"]
+                }
+            },
+            "max": "choice(game-type) == standard ? floor(list.limit(points) / 400) : list.limit(points)",
+            "message": "Standard Game: one Battleship or Flagship per 400 points"
+        },
+        "special-1-squadrons": {
+            "kind": "count",
+            "id": "special-1-squadrons",
+            "scope": "list",
+            "groupTypes": ["squadron-large-special-1"],
+            "max": "choice(game-type) == standard ? floor(list.limit(points) / 600) : list.limit(points)",
+            "message": "Standard Game: one Squadron of Special 1 models per 600 points"
+        },
+        "special-2-squadrons": {
+            "kind": "count",
+            "id": "special-2-squadrons",
+            "scope": "list",
+            "groupTypes": ["squadron-large-flying-special-2"],
+            "max": "choice(game-type) == standard ? floor(list.limit(points) / 500) : list.limit(points)",
+            "message": "Standard Game: one Squadron of Special 2 models per 500 points"
+        },
+        "special-3-squadrons": {
+            "kind": "count",
+            "id": "special-3-squadrons",
+            "scope": "list",
+            "groupTypes": [
+                "squadron-small-diving-special-3",
+                "squadron-medium-special-3"
+            ],
+            "max": "choice(game-type) == standard ? floor(list.limit(points) / 300) : list.limit(points)",
+            "message": "Standard Game: one Squadron of Special 3 models per 300 points"
+        },
+        "variant-ratio-tiny": {
+            "kind": "count",
+            "id": "variant-ratio-tiny",
+            "scope": "list",
+            "units": "@tiny-variant",
+            "max": "choice(game-type) == standard ? list.count(@tiny-not-variant) : list.limit(points)",
+            "message": "Standard Game: Tiny Variant models may not outnumber Tiny Standard models"
+        },
+        "variant-ratio-small": {
+            "kind": "count",
+            "id": "variant-ratio-small",
+            "scope": "list",
+            "units": "@small-variant",
+            "max": "choice(game-type) == standard ? list.count(@small-not-variant) : list.limit(points)",
+            "message": "Standard Game: Small Variant models may not outnumber Small Standard models"
+        },
+        "variant-ratio-medium": {
+            "kind": "count",
+            "id": "variant-ratio-medium",
+            "scope": "list",
+            "units": "@medium-variant",
+            "max": "choice(game-type) == standard ? list.count(@medium-not-variant) : list.limit(points)",
+            "message": "Standard Game: Medium Variant models may not outnumber Medium Standard models"
+        },
+        "variant-ratio-large": {
+            "kind": "count",
+            "id": "variant-ratio-large",
+            "scope": "list",
+            "units": "@large-variant",
+            "max": "choice(game-type) == standard ? list.count(@large-not-variant) : list.limit(points)",
+            "message": "Standard Game: Large Variant models may not outnumber Large Standard models"
+        },
+        "variant-ratio-massive": {
+            "kind": "count",
+            "id": "variant-ratio-massive",
+            "scope": "list",
+            "units": "@massive-variant",
+            "max": "choice(game-type) == standard ? list.count(@massive-not-variant) : list.limit(points)",
+            "message": "Standard Game: Massive Variant models may not outnumber Massive Standard models"
+        },
+        "small-squadron-required": {
+            "kind": "count",
+            "id": "small-squadron-required",
+            "scope": "list",
+            "groupTypes": ["squadron-small", "squadron-small-diving-special-3"],
+            "min": "choice(game-type) == standard ? 1 : 0",
+            "message": "Standard Game: the Fleet needs at least one Squadron of Small Class models"
+        },
+        "medium-squadron-required": {
+            "kind": "count",
+            "id": "medium-squadron-required",
+            "scope": "list",
+            "groupTypes": ["squadron-medium", "squadron-medium-special-3"],
+            "min": "choice(game-type) == standard ? 1 : 0",
+            "message": "Standard Game: the Fleet needs at least one Squadron of Medium Class models"
+        },
+        "large-squadron-required": {
+            "kind": "count",
+            "id": "large-squadron-required",
+            "scope": "list",
+            "groupTypes": [
+                "squadron-large",
+                "squadron-large-special-1",
+                "squadron-large-flying-special-2"
+            ],
+            "min": "choice(game-type) == standard ? 1 : 0",
+            "message": "Standard Game: the Fleet needs at least one Squadron of Large Class models"
+        },
+        "tiny-or-small-cap": {
+            "kind": "resourceCap",
+            "id": "tiny-or-small-cap",
+            "resource": "points",
+            "units": "@tiny-or-small",
+            "max": {
+                "value": "choice(game-type) == standard ? floor(list.limit(points) / 2) : list.limit(points)"
+            },
+            "message": "Standard Game: at most 50% of the Maximum Fleet Value on Tiny and Small models"
+        },
+        "medium-class-cap": {
+            "kind": "resourceCap",
+            "id": "medium-class-cap",
+            "resource": "points",
+            "units": "@medium-class",
+            "max": {
+                "value": "choice(game-type) == standard ? floor(list.limit(points) / 2) : list.limit(points)"
+            },
+            "message": "Standard Game: at most 50% of the Maximum Fleet Value on Medium models"
+        },
+        "large-or-massive-cap": {
+            "kind": "resourceCap",
+            "id": "large-or-massive-cap",
+            "resource": "points",
+            "units": "@large-or-massive",
+            "max": {
+                "value": "choice(game-type) == standard ? floor(list.limit(points) / 2) : list.limit(points)"
+            },
+            "message": "Standard Game: at most 50% of the Maximum Fleet Value on Large and Massive models"
+        },
+        "special-cap": {
+            "kind": "resourceCap",
+            "id": "special-cap",
+            "resource": "points",
+            "units": "@special",
+            "max": {
+                "value": "choice(game-type) == standard ? floor(list.limit(points) / 2) : list.limit(points)"
+            },
+            "message": "Standard Game: at most 50% of the Maximum Fleet Value on Special models"
+        }
+    },
+    "specialRules": {
+        "ignores-wind": {
+            "id": "ignores-wind",
+            "name": "Ignores Wind",
+            "text": "This model ignores the wind direction when moving."
+        },
+        "red-ram": {
+            "id": "red-ram",
+            "name": "Red Ram",
+            "text": "Red Ram Rating: a Ram that matches the target's DR scores a Critical Hit as if it had matched its CR; doubling the DR gives two Critical Hit rolls (rulebook p.16)."
+        },
+        "armoured-belly": {
+            "id": "armoured-belly",
+            "name": "Armoured Belly",
+            "text": "+1 CR against Attacks from non-Flying models in Range Bands 1 and 2."
+        },
+        "bulldoze": {
+            "id": "bulldoze",
+            "name": "Bulldoze",
+            "text": "After a Ram this model may keep moving in a straight line, pushing the target (half the remaining Move against a larger Size Class). See rulebook p.42."
+        },
+        "cumbersome-flier": {
+            "id": "cumbersome-flier",
+            "name": "Cumbersome Flier",
+            "text": "Weaponry Attacks from non-Flying models hit this model on a 4+."
+        },
+        "flame-weapon": {
+            "id": "flame-weapon",
+            "name": "Flame Weapon",
+            "text": "An Attack with this weapon that equals the target's DR adds 1 Fire Marker; equalling its CR adds 2 instead."
+        },
+        "flammable-gases": {
+            "id": "flammable-gases",
+            "name": "Flammable Gases",
+            "text": "If Destroyed while carrying a Fire Marker, this model explodes as a Magazine Explosion."
+        },
+        "free-floating": {
+            "id": "free-floating",
+            "name": "Free Floating",
+            "text": "At 0 Crew Points, unless Tethered or Attached, this model drifts with the wind at full Move until it leaves the board."
+        },
+        "hull-breaker": {
+            "id": "hull-breaker",
+            "name": "Hull Breaker",
+            "text": "A Ram that equals the target's DR also removes 1 Hull Point and adds 1 Holed Below Marker; more for equalling the CR and each multiple of it."
+        },
+        "iron-ram": {
+            "id": "iron-ram",
+            "name": "Iron Ram",
+            "text": "When this model Rams, Attack Dice rolled against it for the Ram are halved."
+        },
+        "lethal-strike": {
+            "id": "lethal-strike",
+            "name": "Lethal Strike",
+            "text": "An Attack with this weapon that equals the target's DR also removes 1 Crew Point."
+        },
+        "murder-holes": {
+            "id": "murder-holes",
+            "name": "Murder Holes",
+            "configurable": true,
+            "text": "When boarded, roll the value as Attack Dice against the boarder's Crew Points before the Boarding Action."
+        },
+        "panic-dive": {
+            "id": "panic-dive",
+            "name": "Panic Dive",
+            "text": "After an Attack or Ram, once per Activation, roll a D6: on 5+ this model Submerges."
+        },
+        "radial-fire": {
+            "id": "radial-fire",
+            "name": "Radial Fire",
+            "configurable": true,
+            "text": "This weapon may fire into any two of its four Arcs using the Broadside arc of the Turning Template given as the value."
+        },
+        "sharpshooters": {
+            "id": "sharpshooters",
+            "name": "Sharpshooters",
+            "configurable": true,
+            "text": "Once per Activation, target a model in Range Band 1 that is not Submerged, Flying or a Submarine; on the value or more on a D6 it loses 1 Crew Point. Not in a Turn this model makes Defensive Fire."
+        },
+        "tough-crew": {
+            "id": "tough-crew",
+            "name": "Tough Crew",
+            "text": "Opposing models get -1 to hit with Melee Dice against this model's Crew Points."
+        }
+    },
     "groups": {
-        "warband": {
-            "id": "warband",
-            "name": "Warband",
-            "type": "army",
+        "main-fleet": {
+            "id": "main-fleet",
+            "name": "Fleet",
+            "type": "fleet",
+            "slots": []
+        },
+        "small-squadron": {
+            "id": "small-squadron",
+            "name": "Small Squadron",
+            "type": "squadron-small",
             "slots": [
                 {
-                    "roles": ["leader"],
-                    "required": true
+                    "roles": ["model"],
+                    "required": true,
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["small"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "diving",
+                                        "flying",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "special-1",
+                                        "special-2",
+                                        "special-3"
+                                    ]
+                                }
+                            }
+                        ]
+                    }
                 },
                 {
-                    "roles": ["troop"],
+                    "roles": ["model"],
                     "repeat": {
-                        "min": 1,
-                        "max": 4
+                        "max": 3
+                    },
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["small"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "diving",
+                                        "flying",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "special-1",
+                                        "special-2",
+                                        "special-3"
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "small-diving-special-3-squadron": {
+            "id": "small-diving-special-3-squadron",
+            "name": "Small Diving Squadron (Special 3)",
+            "type": "squadron-small-diving-special-3",
+            "slots": [
+                {
+                    "roles": ["model"],
+                    "required": true,
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["special-3"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "flying",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["diving"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["small"]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "roles": ["model"],
+                    "repeat": {
+                        "max": 1
+                    },
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["small"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "flying",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["diving"]
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "medium-squadron": {
+            "id": "medium-squadron",
+            "name": "Medium Squadron",
+            "type": "squadron-medium",
+            "slots": [
+                {
+                    "roles": ["model"],
+                    "required": true,
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["medium"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "diving",
+                                        "flying",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "special-1",
+                                        "special-2",
+                                        "special-3"
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "roles": ["model"],
+                    "repeat": {
+                        "max": 2
+                    },
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["medium"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "diving",
+                                        "flying",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "special-1",
+                                        "special-2",
+                                        "special-3"
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "medium-special-3-squadron": {
+            "id": "medium-special-3-squadron",
+            "name": "Medium Squadron (Special 3)",
+            "type": "squadron-medium-special-3",
+            "slots": [
+                {
+                    "roles": ["model"],
+                    "required": true,
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["special-3"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "diving",
+                                        "flying",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["medium"]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "roles": ["model"],
+                    "repeat": {
+                        "max": 2
+                    },
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["medium"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "diving",
+                                        "flying",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "large-squadron": {
+            "id": "large-squadron",
+            "name": "Large Squadron",
+            "type": "squadron-large",
+            "slots": [
+                {
+                    "roles": ["model"],
+                    "required": true,
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["large"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "diving",
+                                        "flying",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "special-1",
+                                        "special-2",
+                                        "special-3"
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "large-special-1-squadron": {
+            "id": "large-special-1-squadron",
+            "name": "Large Squadron (Special 1)",
+            "type": "squadron-large-special-1",
+            "slots": [
+                {
+                    "roles": ["model"],
+                    "required": true,
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["special-1"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "diving",
+                                        "flying",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["large"]
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "large-flying-special-2-squadron": {
+            "id": "large-flying-special-2-squadron",
+            "name": "Large Flying Squadron (Special 2)",
+            "type": "squadron-large-flying-special-2",
+            "slots": [
+                {
+                    "roles": ["model"],
+                    "required": true,
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["special-2"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "diving",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["flying"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["large"]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "roles": ["model"],
+                    "repeat": {
+                        "max": 1
+                    },
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["large"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "diving",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["flying"]
+                                }
+                            }
+                        ]
                     }
                 }
             ]

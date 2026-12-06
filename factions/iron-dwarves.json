@@ -1,0 +1,1198 @@
+{
+    "$schema": "https://cdn.jsdelivr.net/gh/Force-Organization-Army-Builder/fo_data_validator@2/schema/faction.schema.json",
+    "id": "iron-dwarves",
+    "version": "0.1.0",
+    "name": "Iron Dwarves",
+    "game": {
+        "id": "uncharted-seas",
+        "versions": ">=0.1.0 <1.0.0"
+    },
+    "defaultGroup": "main-fleet",
+    "units": {
+        "mortis-frigate": {
+            "id": "mortis-frigate",
+            "name": "Mortis Class Frigate",
+            "role": "model",
+            "type": "small",
+            "tags": ["Standard", "Squadron min 2", "Squadron max 4"],
+            "cost": {
+                "points": 35
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "mortis-frigate",
+                    "name": "Mortis Class Frigate",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "6",
+                        "move": "8\"",
+                        "hull": "2",
+                        "crew": "2",
+                        "ram": "2",
+                        "template": "Small",
+                        "squadron": "2-4"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "mortis-turret"
+                }
+            ]
+        },
+        "chisel-destroyer": {
+            "id": "chisel-destroyer",
+            "name": "Chisel Class Destroyer",
+            "role": "model",
+            "type": "small",
+            "tags": ["Standard", "Squadron min 2", "Squadron max 3"],
+            "cost": {
+                "points": 45
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "chisel-destroyer",
+                    "name": "Chisel Class Destroyer",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "6",
+                        "move": "7\"",
+                        "hull": "3",
+                        "crew": "3",
+                        "ram": "3",
+                        "template": "Small",
+                        "squadron": "2-3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "chisel-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "chisel-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "chisel-fore"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "chisel-fore-rockets"
+                }
+            ]
+        },
+        "hammer-cruiser": {
+            "id": "hammer-cruiser",
+            "name": "Hammer Class Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": ["Capital", "Standard", "Squadron min 2", "Squadron max 3"],
+            "cost": {
+                "points": 50
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "hammer-cruiser",
+                    "name": "Hammer Class Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "7",
+                        "move": "6\"",
+                        "hull": "4",
+                        "crew": "5",
+                        "ram": "5",
+                        "template": "Medium",
+                        "squadron": "2-3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "hammer-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "hammer-port"
+                }
+            ]
+        },
+        "belcher-submarine": {
+            "id": "belcher-submarine",
+            "name": "Belcher Class Submarine",
+            "role": "model",
+            "type": "small",
+            "tags": ["Diving", "Special 3", "Squadron min 1", "Squadron max 2"],
+            "cost": {
+                "points": 35
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "belcher-submarine",
+                    "name": "Belcher Class Submarine",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "5",
+                        "move": "6/8\"",
+                        "hull": "2",
+                        "crew": "1",
+                        "ram": "1",
+                        "template": "Medium",
+                        "squadron": "1-2"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "panic-dive"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "belcher-magma-guns"
+                }
+            ]
+        },
+        "kraken-submarine": {
+            "id": "kraken-submarine",
+            "name": "Kraken Class Submarine",
+            "role": "model",
+            "type": "small",
+            "tags": ["Diving", "Special 3", "Squadron min 1", "Squadron max 2"],
+            "cost": {
+                "points": 35
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "kraken-submarine",
+                    "name": "Kraken Class Submarine",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "5",
+                        "move": "6/8\"",
+                        "hull": "3",
+                        "crew": "2",
+                        "ram": "4",
+                        "template": "Medium",
+                        "squadron": "1-2"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "iron-ram"
+                        },
+                        {
+                            "id": "hull-breaker"
+                        },
+                        {
+                            "id": "panic-dive"
+                        },
+                        {
+                            "id": "surface-surge"
+                        }
+                    ]
+                }
+            ]
+        },
+        "piston-ram-cruiser": {
+            "id": "piston-ram-cruiser",
+            "name": "Piston Class Ram Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": ["Capital", "Variant", "Squadron min 2", "Squadron max 3"],
+            "cost": {
+                "points": 55
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "piston-ram-cruiser",
+                    "name": "Piston Class Ram Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "7",
+                        "move": "7\"",
+                        "hull": "4",
+                        "crew": "5",
+                        "ram": "5",
+                        "template": "Medium",
+                        "squadron": "2-3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "red-ram"
+                        },
+                        {
+                            "id": "bulldoze"
+                        },
+                        {
+                            "id": "iron-ram"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "piston-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "piston-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "piston-fore"
+                }
+            ]
+        },
+        "armoury-troop-carrier": {
+            "id": "armoury-troop-carrier",
+            "name": "Armoury Class Troop Carrier",
+            "role": "model",
+            "type": "medium",
+            "tags": ["Special 3", "Squadron min 2", "Squadron max 2"],
+            "cost": {
+                "points": 45
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "armoury-troop-carrier",
+                    "name": "Armoury Class Troop Carrier",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "7",
+                        "move": "6\"",
+                        "hull": "4",
+                        "crew": "6",
+                        "ram": "3",
+                        "template": "Medium",
+                        "squadron": "2"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "tough-crew"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "armoury-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "armoury-port"
+                }
+            ]
+        },
+        "anvil-heavy-cruiser": {
+            "id": "anvil-heavy-cruiser",
+            "name": "Anvil Class Heavy Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": ["Capital", "Variant", "Squadron min 2", "Squadron max 3"],
+            "cost": {
+                "points": 85
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "anvil-heavy-cruiser",
+                    "name": "Anvil Class Heavy Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "5",
+                        "cr": "8",
+                        "move": "5\"",
+                        "hull": "5",
+                        "crew": "6",
+                        "ram": "5",
+                        "template": "Medium",
+                        "squadron": "2-3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "red-ram"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "anvil-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "anvil-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "anvil-turret"
+                }
+            ]
+        },
+        "bellows-airship": {
+            "id": "bellows-airship",
+            "name": "Bellows Class Airship",
+            "role": "model",
+            "type": "large",
+            "tags": [
+                "Capital",
+                "Flying",
+                "Special 2",
+                "Squadron min 1",
+                "Squadron max 2"
+            ],
+            "cost": {
+                "points": 85
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "bellows-airship",
+                    "name": "Bellows Class Airship",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "6",
+                        "move": "7\"",
+                        "hull": "4",
+                        "crew": "4",
+                        "ram": "4",
+                        "template": "Large",
+                        "squadron": "1-2"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "armoured-belly"
+                        },
+                        {
+                            "id": "free-floating"
+                        },
+                        {
+                            "id": "cumbersome-flier"
+                        },
+                        {
+                            "id": "flammable-gases"
+                        },
+                        {
+                            "id": "airship-limits"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "bellows-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "bellows-port"
+                },
+                {
+                    "kind": "equipment",
+                    "id": "bomb-attack"
+                }
+            ]
+        },
+        "forge-battleship": {
+            "id": "forge-battleship",
+            "name": "Forge Class Battleship",
+            "role": "model",
+            "type": "large",
+            "tags": [
+                "Capital",
+                "Standard",
+                "Battleship",
+                "Squadron min 1",
+                "Squadron max 1"
+            ],
+            "cost": {
+                "points": 120
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "forge-battleship",
+                    "name": "Forge Class Battleship",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "6",
+                        "cr": "12",
+                        "move": "4\"",
+                        "hull": "8",
+                        "crew": "7",
+                        "ram": "9",
+                        "template": "Large",
+                        "squadron": "1"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "forge-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "forge-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "forge-fore"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "forge-aft"
+                }
+            ]
+        },
+        "chainmail-flagship": {
+            "id": "chainmail-flagship",
+            "name": "Chainmail Class Flagship",
+            "role": "model",
+            "type": "large",
+            "tags": [
+                "Capital",
+                "Special 1",
+                "Flagship",
+                "Squadron min 1",
+                "Squadron max 1"
+            ],
+            "cost": {
+                "points": 160
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "chainmail-flagship",
+                    "name": "Chainmail Class Flagship",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "6",
+                        "cr": "12",
+                        "move": "5\"",
+                        "hull": "9",
+                        "crew": "9",
+                        "ram": "10",
+                        "template": "Large",
+                        "squadron": "1"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "red-ram"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "chainmail-broadsides"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "chainmail-fore"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "chainmail-aft"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "chainmail-fore-rockets"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "chainmail-turret"
+                }
+            ]
+        },
+        "guardian-floating-citadel": {
+            "id": "guardian-floating-citadel",
+            "name": "Guardian Class Floating Citadel",
+            "role": "model",
+            "type": "large",
+            "tags": [
+                "Capital",
+                "Special 1",
+                "Squadron min 1",
+                "Squadron max 1"
+            ],
+            "cost": {
+                "points": 120
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "guardian-floating-citadel",
+                    "name": "Guardian Class Floating Citadel",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "6",
+                        "cr": "12",
+                        "move": "2\"",
+                        "hull": "10",
+                        "crew": "9",
+                        "ram": "10",
+                        "template": "None",
+                        "squadron": "1"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "murder-holes",
+                            "value": "4"
+                        },
+                        {
+                            "id": "sharpshooters",
+                            "value": "5+"
+                        },
+                        {
+                            "id": "citadel-movement"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "guardian-bulwark-guns"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "guardian-fortress-guns"
+                }
+            ]
+        }
+    },
+    "weapons": {
+        "mortis-turret": {
+            "id": "mortis-turret",
+            "name": "Turret",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Turret",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "3",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "chisel-starboard": {
+            "id": "chisel-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "3",
+                        "rb2": "2",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "chisel-port": {
+            "id": "chisel-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "3",
+                        "rb2": "2",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "chisel-fore": {
+            "id": "chisel-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "3",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "chisel-fore-rockets": {
+            "id": "chisel-fore-rockets",
+            "name": "Fore Rockets",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore Rockets",
+                    "stats": {
+                        "rb1": "-",
+                        "rb2": "3",
+                        "rb3": "2",
+                        "rb4": "1"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "lethal-strike"
+                        }
+                    ]
+                }
+            ]
+        },
+        "hammer-starboard": {
+            "id": "hammer-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "6",
+                        "rb3": "3",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "hammer-port": {
+            "id": "hammer-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "6",
+                        "rb3": "3",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "belcher-magma-guns": {
+            "id": "belcher-magma-guns",
+            "name": "Magma Guns (Fore)",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Magma Guns (Fore)",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "3",
+                        "rb3": "-",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "flame-weapon"
+                        },
+                        {
+                            "id": "magma-guns"
+                        }
+                    ]
+                }
+            ]
+        },
+        "piston-starboard": {
+            "id": "piston-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "4",
+                        "rb3": "2",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "piston-port": {
+            "id": "piston-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "4",
+                        "rb3": "2",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "piston-fore": {
+            "id": "piston-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "3",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "armoury-starboard": {
+            "id": "armoury-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "2",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "armoury-port": {
+            "id": "armoury-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "2",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "anvil-starboard": {
+            "id": "anvil-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "8",
+                        "rb2": "6",
+                        "rb3": "4",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "anvil-port": {
+            "id": "anvil-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "8",
+                        "rb2": "6",
+                        "rb3": "4",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "anvil-turret": {
+            "id": "anvil-turret",
+            "name": "Fore Turret",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore Turret",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "3",
+                        "rb3": "-",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "fore-turret"
+                        }
+                    ]
+                }
+            ]
+        },
+        "bellows-starboard": {
+            "id": "bellows-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "8",
+                        "rb2": "6",
+                        "rb3": "4",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "bellows-port": {
+            "id": "bellows-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "8",
+                        "rb2": "6",
+                        "rb3": "4",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "forge-starboard": {
+            "id": "forge-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "16",
+                        "rb2": "13",
+                        "rb3": "9",
+                        "rb4": "5"
+                    }
+                }
+            ]
+        },
+        "forge-port": {
+            "id": "forge-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "16",
+                        "rb2": "13",
+                        "rb3": "9",
+                        "rb4": "5"
+                    }
+                }
+            ]
+        },
+        "forge-fore": {
+            "id": "forge-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "6",
+                        "rb3": "5",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "forge-aft": {
+            "id": "forge-aft",
+            "name": "Aft",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Aft",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "chainmail-broadsides": {
+            "id": "chainmail-broadsides",
+            "name": "Starboard/Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard/Port",
+                    "stats": {
+                        "rb1": "16",
+                        "rb2": "13",
+                        "rb3": "9",
+                        "rb4": "5"
+                    }
+                }
+            ]
+        },
+        "chainmail-fore": {
+            "id": "chainmail-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "6",
+                        "rb3": "5",
+                        "rb4": "4"
+                    }
+                }
+            ]
+        },
+        "chainmail-aft": {
+            "id": "chainmail-aft",
+            "name": "Aft",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Aft",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "chainmail-fore-rockets": {
+            "id": "chainmail-fore-rockets",
+            "name": "Fore Rockets",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore Rockets",
+                    "stats": {
+                        "rb1": "-",
+                        "rb2": "5",
+                        "rb3": "4",
+                        "rb4": "3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "lethal-strike"
+                        }
+                    ]
+                }
+            ]
+        },
+        "chainmail-turret": {
+            "id": "chainmail-turret",
+            "name": "Aft Turret",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Aft Turret",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "3",
+                        "rb3": "-",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "aft-turret"
+                        }
+                    ]
+                }
+            ]
+        },
+        "guardian-bulwark-guns": {
+            "id": "guardian-bulwark-guns",
+            "name": "Bulwark Guns",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Bulwark Guns",
+                    "stats": {
+                        "rb1": "16",
+                        "rb2": "13",
+                        "rb3": "9",
+                        "rb4": "5"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "radial-fire",
+                            "value": "Small"
+                        }
+                    ]
+                }
+            ]
+        },
+        "guardian-fortress-guns": {
+            "id": "guardian-fortress-guns",
+            "name": "Fortress Guns",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fortress Guns",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "6",
+                        "rb3": "5",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "fortress-guns"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "equipment": {
+        "bomb-attack": {
+            "id": "bomb-attack",
+            "name": "Bomb Attack",
+            "text": "Once per game: every non-Flying model within 4\" of the Flight peg takes a 10 AD Attack.",
+            "weapon": {
+                "template": "arc",
+                "profiles": [
+                    {
+                        "name": "Bomb Attack",
+                        "stats": {
+                            "rb1": "10",
+                            "rb2": "10",
+                            "rb3": "10",
+                            "rb4": "10"
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "upgrades": {},
+    "specialRules": {
+        "magma-guns": {
+            "id": "magma-guns",
+            "name": "Magma Guns",
+            "text": "Cannot target Flying or Submerged models. Never rolls on the Critical Hit Table: an Attack that equals the target's CR deals 2 Hull damage instead."
+        },
+        "surface-surge": {
+            "id": "surface-surge",
+            "name": "Surface Surge",
+            "text": "On a Surface move this model may add D3\" to its Move."
+        },
+        "fore-turret": {
+            "id": "fore-turret",
+            "name": "Fore Turret",
+            "text": "180 degree Arc of Fire to the fore, measured from the centre of the Turret."
+        },
+        "aft-turret": {
+            "id": "aft-turret",
+            "name": "Aft Turret",
+            "text": "180 degree Arc of Fire to the aft."
+        },
+        "airship-limits": {
+            "id": "airship-limits",
+            "name": "Airship",
+            "text": "Cannot Ram non-Flying models. Cannot board, but Flying models able to board may board it."
+        },
+        "fortress-guns": {
+            "id": "fortress-guns",
+            "name": "Fortress Guns",
+            "text": "Fire along the fore firing channel shown on the model's card."
+        },
+        "citadel-movement": {
+            "id": "citadel-movement",
+            "name": "Citadel Movement",
+            "text": "Uses no Turning Template: moves in any direction measured from its centre and may rotate freely at the end of its move."
+        }
+    },
+    "groups": {}
+}

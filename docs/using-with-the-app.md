@@ -6,14 +6,14 @@ Force Org points at no data source by default. Players add the sources they want
 2. Add the repo address:
 
 ```
-github.com/<owner>/<repo>
+github.com/force-org-community-data/uncharted_seas
 ```
 
 3. To pin a version, add a tag or branch:
 
 ```
-github.com/<owner>/<repo>@v1.0.0
-github.com/<owner>/<repo>@my-branch
+github.com/force-org-community-data/uncharted_seas@v1.0.0
+github.com/force-org-community-data/uncharted_seas@my-branch
 ```
 
 A tag or branch applies to the whole repo. Without a ref the default branch is used. Pin a tag for stable lists; use a branch to try a pull request's changes before it merges.

@@ -2,13 +2,13 @@
     "$schema": "https://cdn.jsdelivr.net/gh/Force-Organization-Army-Builder/fo_data_validator@2/schema/source-manifest.schema.json",
     "schemaVersion": 1,
     "expressionVersion": 1,
-    "name": "Placeholder source",
-    "description": "Placeholder data from the template. Replace it with your game (see docs/after-creating-from-the-template.md).",
-    "disclaimer": "Placeholder. Not a real game.",
+    "name": "Uncharted Seas",
+    "description": "Community data for Uncharted Seas, the fantasy naval wargame: fleet composition rules and the Iron Dwarves fleet.",
+    "disclaimer": "Unofficial. Uncharted Seas is \u00a9 Spartan Games. Not affiliated with or endorsed by the rights holder.",
     "provides": [
         {
             "game": "game.json",
-            "factions": ["factions/warband.json"]
+            "factions": ["factions/iron-dwarves.json"]
         }
     ]
 }
