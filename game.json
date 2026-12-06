@@ -8,6 +8,10 @@
             "singular": "Fleet",
             "plural": "Fleets"
         },
+        "group": {
+            "singular": "Squadron",
+            "plural": "Squadrons"
+        },
         "faction": {
             "singular": "Race",
             "plural": "Races"
