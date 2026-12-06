@@ -1,14 +1,22 @@
 {
-    "$schema": "https://cdn.jsdelivr.net/gh/Force-Organization-Army-Builder/fo_data_validator@1/schema/source-manifest.schema.json",
+    "$schema": "https://cdn.jsdelivr.net/gh/Force-Organization-Army-Builder/fo_data_validator@2/schema/source-manifest.schema.json",
     "schemaVersion": 1,
     "expressionVersion": 1,
-    "name": "Placeholder source",
-    "description": "Placeholder data from the template. Replace it with your game (see docs/after-creating-from-the-template.md).",
-    "disclaimer": "Placeholder. Not a real game.",
+    "name": "Uncharted Seas",
+    "description": "Community data for Uncharted Seas, the fantasy naval wargame: fleet composition rules and the Iron Dwarves, Ralgard, Dragon Lords, Bone Griffons, Imperial Humans, Shroud Mages and Thaniras Elves fleets.",
+    "disclaimer": "Unofficial. Uncharted Seas is © Spartan Games. Not affiliated with or endorsed by the rights holder.",
     "provides": [
         {
             "game": "game.json",
-            "factions": ["factions/warband.json"]
+            "factions": [
+                "factions/iron-dwarves.json",
+                "factions/ralgard.json",
+                "factions/dragon-lords.json",
+                "factions/bone-griffons.json",
+                "factions/imperial-humans.json",
+                "factions/shroud-mages.json",
+                "factions/thaniras-elves.json"
+            ]
         }
     ]
 }

@@ -4,11 +4,11 @@ Template repositories copy files but not settings. Work through this list, then 
 
 ## Files
 
-- [ ] **Rename the game.** Replace `<your game>`, `<owner>` and `<repo>` in `README.md`. Set `name`, `description` and `disclaimer` in `forceorg.json`. Rename `package.json` `name`.
-- [ ] **Replace the placeholder source.** Edit `game.json` (id, name, vocabulary) and `factions/warband.json` (or delete it and add your own, updating `provides` in `forceorg.json`). Keep `npm run validate` green at every step. The placeholder uses the id `starter`; faction files refer to the game by id in their `game` field, so change both together.
+- [x] **Rename the game.** Replace `<your game>`, `<owner>` and `<repo>` in `README.md`. Set `name`, `description` and `disclaimer` in `forceorg.json`. Rename `package.json` `name`.
+- [x] **Replace the placeholder source.** Edit `game.json` (id, name, vocabulary) and `factions/warband.json` (or delete it and add your own, updating `provides` in `forceorg.json`). Keep `npm run validate` green at every step. The placeholder uses the id `starter`; faction files refer to the game by id in their `game` field, so change both together.
 - [ ] **License (optional).** Data repos made from this template have no license by default, like most community data repos. If you want one, add a `LICENSE` and update the contribution-rights line in `CONTRIBUTING.md`.
 - [ ] **Set reviewers.** Fill in `.github/CODEOWNERS`.
-- [ ] Update the `NOTICE` and README unofficial notice with the right rights holder.
+- [x] Update the `NOTICE` and README unofficial notice with the right rights holder.
 
 ## GitHub settings
 

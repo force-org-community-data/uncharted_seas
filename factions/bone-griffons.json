@@ -1,0 +1,1068 @@
+{
+    "$schema": "https://cdn.jsdelivr.net/gh/Force-Organization-Army-Builder/fo_data_validator@2/schema/faction.schema.json",
+    "id": "bone-griffons",
+    "version": "0.1.0",
+    "name": "Bone Griffons",
+    "game": {
+        "id": "uncharted-seas",
+        "versions": ">=0.1.0 <1.0.0"
+    },
+    "defaultGroup": "main-fleet",
+    "units": {
+        "orcus-frigate": {
+            "id": "orcus-frigate",
+            "name": "Orcus Class Frigate",
+            "role": "model",
+            "type": "small",
+            "tags": [
+                "Standard",
+                "Diving",
+                "Creature",
+                "Non-Living",
+                "Squadron min 3",
+                "Squadron max 4"
+            ],
+            "cost": {
+                "points": 30
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "orcus-frigate",
+                    "name": "Orcus Class Frigate",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "5",
+                        "move": "9/7\"",
+                        "hull": "3",
+                        "crew": "2",
+                        "ram": "3",
+                        "template": "Small",
+                        "squadron": "3-4"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "red-ram"
+                        },
+                        {
+                            "id": "orcus-critical-hits"
+                        },
+                        {
+                            "id": "orcus-harnessing"
+                        },
+                        {
+                            "id": "orcus-ramming-boarding"
+                        },
+                        {
+                            "id": "pack-ram"
+                        },
+                        {
+                            "id": "orcus-additional"
+                        }
+                    ]
+                }
+            ]
+        },
+        "phantom-destroyer": {
+            "id": "phantom-destroyer",
+            "name": "Phantom Class Destroyer",
+            "role": "model",
+            "type": "small",
+            "tags": [
+                "Standard",
+                "Non-Living",
+                "Squadron min 2",
+                "Squadron max 3"
+            ],
+            "cost": {
+                "points": 45
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "phantom-destroyer",
+                    "name": "Phantom Class Destroyer",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "5",
+                        "move": "8\"",
+                        "hull": "3",
+                        "crew": "3",
+                        "ram": "3",
+                        "template": "Small",
+                        "squadron": "2-3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "oars"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "phantom-fore"
+                }
+            ]
+        },
+        "banshee-cruiser": {
+            "id": "banshee-cruiser",
+            "name": "Banshee Class Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": [
+                "Capital",
+                "Special",
+                "Non-Living",
+                "Squadron min 2",
+                "Squadron max 4"
+            ],
+            "cost": {
+                "points": 60
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "banshee-cruiser",
+                    "name": "Banshee Class Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "6",
+                        "move": "6\"",
+                        "hull": "4",
+                        "crew": "7",
+                        "ram": "5",
+                        "template": "Medium",
+                        "squadron": "2-4"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "red-ram"
+                        },
+                        {
+                            "id": "oars"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "banshee-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "banshee-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "banshee-trebuchet"
+                }
+            ]
+        },
+        "sea-wraith-cruiser": {
+            "id": "sea-wraith-cruiser",
+            "name": "Sea Wraith Class Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": [
+                "Capital",
+                "Standard",
+                "Non-Living",
+                "Squadron min 2",
+                "Squadron max 4"
+            ],
+            "cost": {
+                "points": 60
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "sea-wraith-cruiser",
+                    "name": "Sea Wraith Class Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "6",
+                        "move": "9\"",
+                        "hull": "4",
+                        "crew": "7",
+                        "ram": "5",
+                        "template": "Medium",
+                        "squadron": "2-4"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "red-ram"
+                        },
+                        {
+                            "id": "oars"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "sea-wraith-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "sea-wraith-port"
+                }
+            ]
+        },
+        "pestilence-cruiser": {
+            "id": "pestilence-cruiser",
+            "name": "Pestilence Class Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": [
+                "Capital",
+                "Standard",
+                "Non-Living",
+                "Squadron min 2",
+                "Squadron max 4"
+            ],
+            "cost": {
+                "points": 65
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "pestilence-cruiser",
+                    "name": "Pestilence Class Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "6",
+                        "move": "7\"",
+                        "hull": "4",
+                        "crew": "6",
+                        "ram": "5",
+                        "template": "Medium",
+                        "squadron": "2-4"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "red-ram"
+                        },
+                        {
+                            "id": "oars"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "pestilence-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "pestilence-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "pestilence-fore"
+                }
+            ]
+        },
+        "reanimator-troop-transport": {
+            "id": "reanimator-troop-transport",
+            "name": "Reanimator Class Troop Transport",
+            "role": "model",
+            "type": "medium",
+            "tags": [
+                "Capital",
+                "Special 3",
+                "Non-Living",
+                "Squadron min 2",
+                "Squadron max 2"
+            ],
+            "cost": {
+                "points": 45
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "reanimator-troop-transport",
+                    "name": "Reanimator Class Troop Transport",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "6",
+                        "move": "8\"",
+                        "hull": "4",
+                        "crew": "7",
+                        "ram": "4",
+                        "template": "Medium",
+                        "squadron": "2"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "oars"
+                        },
+                        {
+                            "id": "reanimator"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "reanimator-fore"
+                }
+            ]
+        },
+        "despoiler-heavy-cruiser": {
+            "id": "despoiler-heavy-cruiser",
+            "name": "Despoiler Class Heavy Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": [
+                "Capital",
+                "Variant",
+                "Non-Living",
+                "Squadron min 2",
+                "Squadron max 4"
+            ],
+            "cost": {
+                "points": 75
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "despoiler-heavy-cruiser",
+                    "name": "Despoiler Class Heavy Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "5",
+                        "cr": "7",
+                        "move": "6\"",
+                        "hull": "5",
+                        "crew": "8",
+                        "ram": "5",
+                        "template": "Medium",
+                        "squadron": "2-4"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "red-ram"
+                        },
+                        {
+                            "id": "iron-ram"
+                        },
+                        {
+                            "id": "oars"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "despoiler-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "despoiler-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "despoiler-fore"
+                }
+            ]
+        },
+        "withered-griffon": {
+            "id": "withered-griffon",
+            "name": "Withered Griffon",
+            "role": "model",
+            "type": "medium",
+            "tags": [
+                "Flying",
+                "Creature",
+                "Special 2",
+                "Non-Living",
+                "Squadron min 1",
+                "Squadron max 2"
+            ],
+            "cost": {
+                "points": 65
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "withered-griffon",
+                    "name": "Withered Griffon",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "6",
+                        "move": "11\"",
+                        "hull": "4",
+                        "crew": "4",
+                        "ram": "4",
+                        "template": "Medium",
+                        "squadron": "1-2"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "red-ram"
+                        },
+                        {
+                            "id": "death-shriek"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "withered-griffon-swipe-attack"
+                }
+            ]
+        },
+        "plague-battleship": {
+            "id": "plague-battleship",
+            "name": "Plague Class Battleship",
+            "role": "model",
+            "type": "large",
+            "tags": [
+                "Capital",
+                "Special",
+                "Battleship",
+                "Non-Living",
+                "Squadron min 1",
+                "Squadron max 1"
+            ],
+            "cost": {
+                "points": 110
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "plague-battleship",
+                    "name": "Plague Class Battleship",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "6",
+                        "cr": "12",
+                        "move": "6\"",
+                        "hull": "8",
+                        "crew": "10",
+                        "ram": "8",
+                        "template": "Large",
+                        "squadron": "1"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "oars"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "plague-trebuchet"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "plague-plague-gun"
+                }
+            ]
+        },
+        "reaper-battleship": {
+            "id": "reaper-battleship",
+            "name": "Reaper Class Battleship",
+            "role": "model",
+            "type": "large",
+            "tags": [
+                "Capital",
+                "Standard",
+                "Battleship",
+                "Non-Living",
+                "Squadron min 1",
+                "Squadron max 1"
+            ],
+            "cost": {
+                "points": 110
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "reaper-battleship",
+                    "name": "Reaper Class Battleship",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "6",
+                        "cr": "12",
+                        "move": "6\"",
+                        "hull": "8",
+                        "crew": "10",
+                        "ram": "8",
+                        "template": "Large",
+                        "squadron": "1"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "oars"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "reaper-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "reaper-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "reaper-plague-gun"
+                }
+            ]
+        },
+        "nightmare-flagship": {
+            "id": "nightmare-flagship",
+            "name": "Nightmare Class Flagship",
+            "role": "model",
+            "type": "large",
+            "tags": [
+                "Capital",
+                "Special 1",
+                "Flagship",
+                "Non-Living",
+                "Squadron min 1",
+                "Squadron max 1"
+            ],
+            "cost": {
+                "points": 155
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "nightmare-flagship",
+                    "name": "Nightmare Class Flagship",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "6",
+                        "cr": "12",
+                        "move": "6\"",
+                        "hull": "9",
+                        "crew": "11",
+                        "ram": "8",
+                        "template": "Large",
+                        "squadron": "1"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "oars"
+                        },
+                        {
+                            "id": "temple"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "nightmare-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "nightmare-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "nightmare-plague-gun"
+                }
+            ]
+        }
+    },
+    "weapons": {
+        "phantom-fore": {
+            "id": "phantom-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "6",
+                        "rb3": "-",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "lethal-strike"
+                        }
+                    ]
+                }
+            ]
+        },
+        "banshee-starboard": {
+            "id": "banshee-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "6",
+                        "rb3": "3",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "banshee-port": {
+            "id": "banshee-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "6",
+                        "rb3": "3",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "banshee-trebuchet": {
+            "id": "banshee-trebuchet",
+            "name": "Trebuchet",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Trebuchet",
+                    "stats": {
+                        "rb1": "-",
+                        "rb2": "3",
+                        "rb3": "4",
+                        "rb4": "5"
+                    }
+                }
+            ]
+        },
+        "sea-wraith-starboard": {
+            "id": "sea-wraith-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "6",
+                        "rb3": "3",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "sea-wraith-port": {
+            "id": "sea-wraith-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "6",
+                        "rb3": "3",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "pestilence-starboard": {
+            "id": "pestilence-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "3",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "pestilence-port": {
+            "id": "pestilence-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "3",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "pestilence-fore": {
+            "id": "pestilence-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "5",
+                        "rb3": "2",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "lethal-strike"
+                        }
+                    ]
+                }
+            ]
+        },
+        "reanimator-fore": {
+            "id": "reanimator-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "3",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "despoiler-starboard": {
+            "id": "despoiler-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "9",
+                        "rb2": "6",
+                        "rb3": "3",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "despoiler-port": {
+            "id": "despoiler-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "9",
+                        "rb2": "6",
+                        "rb3": "3",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "despoiler-fore": {
+            "id": "despoiler-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "2",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "withered-griffon-swipe-attack": {
+            "id": "withered-griffon-swipe-attack",
+            "name": "Swipe Attack",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Swipe Attack",
+                    "stats": {
+                        "rb1": "8",
+                        "rb2": "-",
+                        "rb3": "-",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "griffon-swipe-attack"
+                        }
+                    ]
+                }
+            ]
+        },
+        "plague-trebuchet": {
+            "id": "plague-trebuchet",
+            "name": "Trebuchet",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Trebuchet",
+                    "stats": {
+                        "rb1": "-",
+                        "rb2": "9",
+                        "rb3": "12",
+                        "rb4": "14"
+                    }
+                }
+            ]
+        },
+        "plague-plague-gun": {
+            "id": "plague-plague-gun",
+            "name": "Plague Gun",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Plague Gun",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "1",
+                        "rb3": "-",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "plague-gun"
+                        }
+                    ]
+                }
+            ]
+        },
+        "reaper-starboard": {
+            "id": "reaper-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "15",
+                        "rb2": "12",
+                        "rb3": "9",
+                        "rb4": "4"
+                    }
+                }
+            ]
+        },
+        "reaper-port": {
+            "id": "reaper-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "15",
+                        "rb2": "12",
+                        "rb3": "9",
+                        "rb4": "4"
+                    }
+                }
+            ]
+        },
+        "reaper-plague-gun": {
+            "id": "reaper-plague-gun",
+            "name": "Plague Gun",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Plague Gun",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "1",
+                        "rb3": "-",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "plague-gun"
+                        }
+                    ]
+                }
+            ]
+        },
+        "nightmare-starboard": {
+            "id": "nightmare-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "16",
+                        "rb2": "13",
+                        "rb3": "9",
+                        "rb4": "4"
+                    }
+                }
+            ]
+        },
+        "nightmare-port": {
+            "id": "nightmare-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "16",
+                        "rb2": "13",
+                        "rb3": "9",
+                        "rb4": "4"
+                    }
+                }
+            ]
+        },
+        "nightmare-plague-gun": {
+            "id": "nightmare-plague-gun",
+            "name": "Plague Gun",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Plague Gun",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "plague-gun"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "equipment": {},
+    "upgrades": {},
+    "specialRules": {
+        "death-shriek": {
+            "id": "death-shriek",
+            "name": "Death Shriek",
+            "text": "If this model makes no Attack this Activation, it may use Death Shriek instead. Death Shriek affects every Tiny, Small and Medium model within Range Band 1 that is not Undead, not Submerged and not a Submarine. Each affected model rolls 1D6: a Tiny or Small model passes on a 4 or more, and a Medium model passes on a 3 or more. A model that fails suffers a -1 to hit modifier on all of its Attack Dice (AD), Defensive Fire (DF) and Melee Dice (MD) rolls until the end of its next Activation. No model can be affected by Death Shriek more than once per Turn. Death Shriek is not an Attack and does not trigger Defensive Fire, but using it leaves this model open to Active Turn Defensive Fire until its next Activation."
+        },
+        "oars": {
+            "id": "oars",
+            "name": "Oars",
+            "text": "If this model has Dropped Anchor, in its next Activation it may rotate instead of removing the Dropped Anchor Marker. It rotates around its centre point: a Massive or Large Class model may rotate up to 90 degrees, and a Medium, Small or Tiny Class model up to 180 degrees."
+        },
+        "plague-gun": {
+            "id": "plague-gun",
+            "name": "Plague Gun",
+            "text": "This weapon disregards the target model's Defensive Rating (DR) and Critical Rating (CR). Instead, the target loses 1 Crew Point for every 5 or 6 rolled on the Attack Dice (AD). The Plague Gun has no effect on Non-Living models, may not target a Flying or Submerged model, and Game Cards may not be used with it."
+        },
+        "reanimator": {
+            "id": "reanimator",
+            "name": "Reanimator",
+            "text": "Once per Turn, a model with this rule may pick a model within Range Band 1 that has lost Crew Points (CP) and try to Reanimate the lost Crew: roll 1D6 for each Crew Point lost, and each 5 or 6 puts one Crew Point back on that model. Reanimator may not be used on a model involved in a Boarding Action, or on a Creature. Only the Crews of Non-Living models can be Reanimated, and any one model can be Reanimated only once per game."
+        },
+        "orcus-critical-hits": {
+            "id": "orcus-critical-hits",
+            "name": "Orcus Critical Hits",
+            "text": "When an Orcus suffers a Critical Hit, it does not roll on the Critical Hit Table: it loses 2 Hull Points and 1 Crew Point instead. An Orcus reduced to 0 Hull or 0 Crew is Destroyed."
+        },
+        "orcus-harnessing": {
+            "id": "orcus-harnessing",
+            "name": "Harnessing",
+            "text": "Up to 2 Orcus can be harnessed to the front of a Large Bone Griffons Capital ship, and 1 Orcus to the front of a Medium Capital ship. Because of the size of the Orcus bases, 2 Orcus are placed side by side and centred on the prow; on a Medium model the single Orcus is simply centred on the front. A ship can harness any Orcus touching its front at the start of the ship's Activation. In a Turn in which one or more Orcus are harnessing, neither the ship nor the Orcus may move more than half their move, and the +1\" bonus move is not applied that Turn. When Activated, a ship can un-harness an Orcus and move; that Turn it may move through the Orcus, but it must end its move clear of them. If for any reason the ship cannot move clear of the Orcus when it tries to un-harness, it does not move and at once Collides with one of the Orcus (its player chooses which, if more than one is touching it). An Orcus is un-harnessed automatically if the ship is Destroyed, made Derelict or Captured, or if the Orcus is killed. A ship adds +1\" to its Movement for each Orcus harnessed to it, to a maximum of 9\", and the Orcus move at the same speed as the ship they are harnessed to. The Wind does not affect this bonus movement, even when the ship the Orcus are harnessed to is affected by the Wind. A harnessed Orcus is Activated with its ship, not when its own Squadron is Activated; if every Orcus in a Squadron is harnessed, that Squadron gets no separate Activation."
+        },
+        "orcus-ramming-boarding": {
+            "id": "orcus-ramming-boarding",
+            "name": "Orcus Ramming and Boarding",
+            "text": "A harnessed Orcus cannot Ram, and a ship with Orcus harnessed to it cannot Ram. After a Ram or Collision is resolved, an Orcus may choose not to board, but it must make that choice before either side rolls dice for a Boarding Action. An Orcus cannot Board non-Living models. A ship can make a Boarding Action against an Orcus that is not Submerged: its crew are taken to be stabbing it with spears and hooks. Although an Orcus counts as part of the Squadron it is harnessed to for Movement and Game Cards, it is still a separate model when Boarding Actions are resolved."
+        },
+        "pack-ram": {
+            "id": "pack-ram",
+            "name": "Pack Ram",
+            "text": "A Squadron of Orcus can Link their Ram Attack Dice (AD) against a single model: every Orcus that Rams after the first adds half of its AD to the pool. Every Orcus involved still takes full damage dice in return from the Collision or Ram. The Orcus must be within Command Distance of each other to make a Pack Ram. For example, a Squadron of 4 Orcus making a Pack Ram against a Battleship rolls 6 AD of Ram (3+1+1+1)."
+        },
+        "orcus-additional": {
+            "id": "orcus-additional",
+            "name": "Orcus Additional Rules",
+            "text": "Orcus may ignore Command Distance. An Orcus has no minimum speed and does not use the Drop Anchor rules, unless it is harnessed, in which case it uses the minimum speed of the ship it is harnessed to. A Squadron of Orcus still counts as a Squadron for Hand Size even when all of its Orcus are harnessed. A harnessed Orcus cannot be Submerged, and a Submerged Orcus cannot be harnessed. Unless a scenario says otherwise, an Orcus may begin a game harnessed. An Orcus may begin a game Submerged, but its player must declare that it is doing so. An Orcus cannot be Prized and cannot Prize another model."
+        },
+        "griffon-swipe-attack": {
+            "id": "griffon-swipe-attack",
+            "name": "Swipe Attack",
+            "text": "The Withered Griffon may make a Swipe Attack of 8 AD against a model that is on the Surface or Flying and within 1\" of its flight stand, in a 180 degree arc facing forward.",
+            "description": "Data note: the card prints the 8 across all four Range Bands; as the attack only reaches 1\", it is entered at Range Band 1."
+        },
+        "temple": {
+            "id": "temple",
+            "name": "Temple",
+            "text": "When Activated, unless it is involved in a Boarding Action, this model may take one of these two actions. 1) Repair 1 of its own Hull Points (HP) on a roll of 6 on 1D6, and also heal 1 of its own Crew Points (CP) on a roll of 4 or more on 1D6. 2) Heal 1 Crew Point on any one model in its own Fleet with any part within 6\" of the centre of the Temple, on a roll of 5 or more on 1D6. Only Hull or Crew Points that have been lost can be repaired or healed."
+        }
+    },
+    "groups": {}
+}

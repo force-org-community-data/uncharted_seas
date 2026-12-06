@@ -1,0 +1,1068 @@
+{
+    "$schema": "https://cdn.jsdelivr.net/gh/Force-Organization-Army-Builder/fo_data_validator@2/schema/faction.schema.json",
+    "id": "shroud-mages",
+    "version": "0.1.0",
+    "name": "Shroud Mages",
+    "game": {
+        "id": "uncharted-seas",
+        "versions": ">=0.1.0 <1.0.0"
+    },
+    "defaultGroup": "main-fleet",
+    "units": {
+        "lurker-frigate": {
+            "id": "lurker-frigate",
+            "name": "Lurker Class Frigate",
+            "role": "model",
+            "type": "small",
+            "tags": ["Standard", "Squadron min 3", "Squadron max 4"],
+            "cost": {
+                "points": 30
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "lurker-frigate",
+                    "name": "Lurker Class Frigate",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "6",
+                        "move": "8\"",
+                        "hull": "2",
+                        "crew": "2",
+                        "ram": "3",
+                        "template": "Small",
+                        "squadron": "3-4"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "steam-burst"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "lurker-turret"
+                }
+            ]
+        },
+        "illuminator-frigate": {
+            "id": "illuminator-frigate",
+            "name": "Illuminator Class Frigate",
+            "role": "model",
+            "type": "small",
+            "tags": ["Variant", "Squadron min 3", "Squadron max 4"],
+            "cost": {
+                "points": 40
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "illuminator-frigate",
+                    "name": "Illuminator Class Frigate",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "6",
+                        "move": "8\"",
+                        "hull": "2",
+                        "crew": "2",
+                        "ram": "3",
+                        "template": "Small",
+                        "squadron": "3-4"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "illuminate"
+                        },
+                        {
+                            "id": "misdirection"
+                        },
+                        {
+                            "id": "steam-burst"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "illuminator-turret"
+                }
+            ]
+        },
+        "adept-destroyer": {
+            "id": "adept-destroyer",
+            "name": "Adept Class Destroyer",
+            "role": "model",
+            "type": "small",
+            "tags": ["Standard", "Squadron min 2", "Squadron max 3"],
+            "cost": {
+                "points": 45
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "adept-destroyer",
+                    "name": "Adept Class Destroyer",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "6",
+                        "move": "8\"",
+                        "hull": "3",
+                        "crew": "3",
+                        "ram": "4",
+                        "template": "Small",
+                        "squadron": "2-3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "red-ram"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "adept-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "adept-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "adept-fore"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "adept-turret"
+                }
+            ]
+        },
+        "infiltrator-assault-destroyer": {
+            "id": "infiltrator-assault-destroyer",
+            "name": "Infiltrator Class Assault Destroyer",
+            "role": "model",
+            "type": "small",
+            "tags": ["Special 2", "Squadron min 2", "Squadron max 3"],
+            "cost": {
+                "points": 50
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "infiltrator-assault-destroyer",
+                    "name": "Infiltrator Class Assault Destroyer",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "6",
+                        "move": "8\"",
+                        "hull": "3",
+                        "crew": "4",
+                        "ram": "4",
+                        "template": "Small",
+                        "squadron": "2-3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "red-ram"
+                        },
+                        {
+                            "id": "blinding-flash"
+                        },
+                        {
+                            "id": "steam-burst"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "infiltrator-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "infiltrator-port"
+                }
+            ]
+        },
+        "stalker-cruiser": {
+            "id": "stalker-cruiser",
+            "name": "Stalker Class Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": ["Capital", "Standard", "Squadron min 2", "Squadron max 3"],
+            "cost": {
+                "points": 55
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "stalker-cruiser",
+                    "name": "Stalker Class Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "7",
+                        "move": "6\"",
+                        "hull": "4",
+                        "crew": "5",
+                        "ram": "6",
+                        "template": "Medium",
+                        "squadron": "2-3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "red-ram"
+                        },
+                        {
+                            "id": "steam-bellows",
+                            "value": "+1"
+                        },
+                        {
+                            "id": "steam-burst"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "stalker-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "stalker-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "stalker-fore"
+                }
+            ]
+        },
+        "darkness-cruiser": {
+            "id": "darkness-cruiser",
+            "name": "Darkness Class Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": [
+                "Capital",
+                "Special 2",
+                "Squadron min 2",
+                "Squadron max 2"
+            ],
+            "cost": {
+                "points": 75
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "darkness-cruiser",
+                    "name": "Darkness Class Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "6",
+                        "move": "7\"",
+                        "hull": "4",
+                        "crew": "5",
+                        "ram": "6",
+                        "template": "Medium",
+                        "squadron": "2"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "red-ram"
+                        },
+                        {
+                            "id": "darkness-cloud",
+                            "value": "6"
+                        },
+                        {
+                            "id": "independent"
+                        },
+                        {
+                            "id": "stealth"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "darkness-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "darkness-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "darkness-fore"
+                }
+            ]
+        },
+        "ripper-submarine": {
+            "id": "ripper-submarine",
+            "name": "Ripper Class Submarine",
+            "role": "model",
+            "type": "medium",
+            "tags": [
+                "Capital",
+                "Diving",
+                "Special 2",
+                "Squadron min 1",
+                "Squadron max 2"
+            ],
+            "cost": {
+                "points": 65
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "ripper-submarine",
+                    "name": "Ripper Class Submarine",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "6",
+                        "move": "7\"",
+                        "hull": "4",
+                        "crew": "4",
+                        "ram": "6",
+                        "template": "Medium",
+                        "squadron": "1-2"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "iron-ram"
+                        },
+                        {
+                            "id": "hull-breaker"
+                        },
+                        {
+                            "id": "hull-ripper"
+                        },
+                        {
+                            "id": "panic-dive"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "ripper-fore-torpedoes"
+                }
+            ]
+        },
+        "tormentor-heavy-cruiser": {
+            "id": "tormentor-heavy-cruiser",
+            "name": "Tormentor Class Heavy Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": ["Capital", "Variant", "Squadron min 2", "Squadron max 3"],
+            "cost": {
+                "points": 75
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "tormentor-heavy-cruiser",
+                    "name": "Tormentor Class Heavy Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "5",
+                        "cr": "8",
+                        "move": "8\"",
+                        "hull": "5",
+                        "crew": "6",
+                        "ram": "7",
+                        "template": "Medium",
+                        "squadron": "2-3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "red-ram"
+                        },
+                        {
+                            "id": "steam-bellows",
+                            "value": "+1"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "tormentor-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "tormentor-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "tormentor-fore"
+                }
+            ]
+        },
+        "intruder-battleship": {
+            "id": "intruder-battleship",
+            "name": "Intruder Class Battleship",
+            "role": "model",
+            "type": "large",
+            "tags": [
+                "Capital",
+                "Standard",
+                "Battleship",
+                "Squadron min 1",
+                "Squadron max 1"
+            ],
+            "cost": {
+                "points": 110
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "intruder-battleship",
+                    "name": "Intruder Class Battleship",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "6",
+                        "cr": "12",
+                        "move": "4\"",
+                        "hull": "8",
+                        "crew": "8",
+                        "ram": "9",
+                        "template": "Large",
+                        "squadron": "1"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "red-ram"
+                        },
+                        {
+                            "id": "steam-bellows",
+                            "value": "+2"
+                        },
+                        {
+                            "id": "steam-burst"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "intruder-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "intruder-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "intruder-fore"
+                }
+            ]
+        },
+        "enigma-flagship": {
+            "id": "enigma-flagship",
+            "name": "Enigma Class Flagship",
+            "role": "model",
+            "type": "large",
+            "tags": [
+                "Capital",
+                "Special 1",
+                "Flagship",
+                "Squadron min 1",
+                "Squadron max 1"
+            ],
+            "cost": {
+                "points": 155
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "enigma-flagship",
+                    "name": "Enigma Class Flagship",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "6",
+                        "cr": "12",
+                        "move": "6\"",
+                        "hull": "9",
+                        "crew": "9",
+                        "ram": "10",
+                        "template": "Large",
+                        "squadron": "1"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "red-ram"
+                        },
+                        {
+                            "id": "steam-bellows",
+                            "value": "+2"
+                        },
+                        {
+                            "id": "enigma-turrets"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "enigma-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "enigma-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "enigma-fore"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "enigma-turret"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "enigma-defensive-fire"
+                }
+            ]
+        }
+    },
+    "weapons": {
+        "lurker-turret": {
+            "id": "lurker-turret",
+            "name": "Turret",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Turret",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "illuminator-turret": {
+            "id": "illuminator-turret",
+            "name": "Turret",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Turret",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "adept-starboard": {
+            "id": "adept-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "3",
+                        "rb2": "2",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "adept-port": {
+            "id": "adept-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "3",
+                        "rb2": "2",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "adept-fore": {
+            "id": "adept-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "adept-turret": {
+            "id": "adept-turret",
+            "name": "Turret",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Turret",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "infiltrator-starboard": {
+            "id": "infiltrator-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "infiltrator-port": {
+            "id": "infiltrator-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "stalker-starboard": {
+            "id": "stalker-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "3",
+                        "rb4": "1"
+                    }
+                }
+            ]
+        },
+        "stalker-port": {
+            "id": "stalker-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "3",
+                        "rb4": "1"
+                    }
+                }
+            ]
+        },
+        "stalker-fore": {
+            "id": "stalker-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "darkness-starboard": {
+            "id": "darkness-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "3",
+                        "rb4": "1"
+                    }
+                }
+            ]
+        },
+        "darkness-port": {
+            "id": "darkness-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "3",
+                        "rb4": "1"
+                    }
+                }
+            ]
+        },
+        "darkness-fore": {
+            "id": "darkness-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "ripper-fore-torpedoes": {
+            "id": "ripper-fore-torpedoes",
+            "name": "Fore Torpedoes",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore Torpedoes",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "-",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "tormentor-starboard": {
+            "id": "tormentor-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "5",
+                        "rb3": "3",
+                        "rb4": "1"
+                    }
+                }
+            ]
+        },
+        "tormentor-port": {
+            "id": "tormentor-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "5",
+                        "rb3": "3",
+                        "rb4": "1"
+                    }
+                }
+            ]
+        },
+        "tormentor-fore": {
+            "id": "tormentor-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "4",
+                        "rb3": "2",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "intruder-starboard": {
+            "id": "intruder-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "15",
+                        "rb2": "12",
+                        "rb3": "8",
+                        "rb4": "4"
+                    }
+                }
+            ]
+        },
+        "intruder-port": {
+            "id": "intruder-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "15",
+                        "rb2": "12",
+                        "rb3": "8",
+                        "rb4": "4"
+                    }
+                }
+            ]
+        },
+        "intruder-fore": {
+            "id": "intruder-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "4",
+                        "rb4": "3"
+                    }
+                }
+            ]
+        },
+        "enigma-starboard": {
+            "id": "enigma-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "15",
+                        "rb2": "12",
+                        "rb3": "8",
+                        "rb4": "4"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "enigma-turrets"
+                        }
+                    ]
+                }
+            ]
+        },
+        "enigma-port": {
+            "id": "enigma-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "15",
+                        "rb2": "12",
+                        "rb3": "8",
+                        "rb4": "4"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "enigma-turrets"
+                        }
+                    ]
+                }
+            ]
+        },
+        "enigma-fore": {
+            "id": "enigma-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "8",
+                        "rb2": "7",
+                        "rb3": "6",
+                        "rb4": "5"
+                    }
+                }
+            ]
+        },
+        "enigma-turret": {
+            "id": "enigma-turret",
+            "name": "Turret",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Turret",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "enigma-turrets"
+                        }
+                    ]
+                }
+            ]
+        },
+        "enigma-defensive-fire": {
+            "id": "enigma-defensive-fire",
+            "name": "Defensive Fire",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Defensive Fire",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "6",
+                        "rb3": "6",
+                        "rb4": "6"
+                    }
+                }
+            ],
+            "description": "Data note: the card prints a single 6 across all four Range Bands."
+        }
+    },
+    "equipment": {},
+    "upgrades": {},
+    "specialRules": {
+        "blinding-flash": {
+            "id": "blinding-flash",
+            "name": "Blinding Flash",
+            "text": "When this model starts a Boarding Action, then in the first round of it this model's Crew Points (CP) gain +1 to hit on their Melee Dice (MD) rolls, and the opposing model's Crew Points suffer -2 to hit on theirs. When a Boarding Action is started AGAINST this model, it may try to use Blinding Flash by rolling 1D6; it succeeds on a 4, 5 or 6."
+        },
+        "darkness-cloud": {
+            "id": "darkness-cloud",
+            "name": "Darkness Cloud",
+            "text": "If two models with the Darkness Cloud MAR from the same Squadron are within 12\" of each other once they have finished their Move, they may summon a Darkness Cloud. The Cloud uses the Large Round Template, whose centre MUST be placed directly between the two models that summoned it. ANY model whose centre lies under the Cloud may be targeted by a Darkness Cloud Attack. The Darkness Cloud Value is the TOTAL number of Attack Dice (AD) a single Darkness Cloud has available in any ONE Activation. A Darkness Cloud Attack ignores the target's Defensive Rating (DR) and Critical Rating (CR); instead the target loses 1 Crew Point for each 4, 5 or 6 rolled on the Attack Dice. Darkness Cloud Attacks DO NOT affect Diving models, DO NOT lose Attack Dice for Hull Point (HP) damage and CANNOT use Linked Fire. Game Cards CANNOT be played on a Darkness Cloud's Attacks, and a Counter Spell card CANNOT dispel the Darkness Cloud MAR.",
+            "configurable": true
+        },
+        "hull-ripper": {
+            "id": "hull-ripper",
+            "name": "Hull Ripper",
+            "text": "When this model Rams and equals or beats its target's Defensive Rating (DR), roll 1D6. On a 4, 5 or 6 the target gains 1 Holed Below Marker, and this model is moved so that its Aft touches the far side of the target, as though it had just passed straight underneath it. At the end of this move it may not be touching any other model or solid terrain; if there is not room to place it, Hull Ripper cannot be used."
+        },
+        "illuminate": {
+            "id": "illuminate",
+            "name": "Illuminate",
+            "text": "Once per Turn, this model may try to Illuminate an enemy model that is within Range Band 2 and in its Line of Sight. Roll a D6: on a 3 or more the target is lit up, and every friendly gunnery Attack against it gains +1 AD for each weapon taking part, added after Linked Fire, up to a maximum of +3 AD. The effect lasts for the rest of the current Activation, Additional Activations included. Illuminating the same target model more than once does not add up."
+        },
+        "independent": {
+            "id": "independent",
+            "name": "Independent",
+            "text": "This model is not bound by the Command Distance rules."
+        },
+        "misdirection": {
+            "id": "misdirection",
+            "name": "Misdirection",
+            "text": "When this model is targeted by a gunnery Attack, roll a D6. On a 4 or more you may switch the Attack to another model of the same Size Class in the same Squadron. The Attack keeps the Range and Line of Sight of the original target, but all of its effects fall on the new target."
+        },
+        "stealth": {
+            "id": "stealth",
+            "name": "Stealth",
+            "text": "Attacks against this model suffer -1 to hit on their Attack Dice (AD)."
+        },
+        "steam-bellows": {
+            "id": "steam-bellows",
+            "name": "Steam Bellows",
+            "text": "When this model makes a Ram and starts a Boarding Action, it adds its Steam Bellows Value to its Melee Dice (MD) in the FIRST round of that Boarding Action.",
+            "configurable": true
+        },
+        "steam-burst": {
+            "id": "steam-burst",
+            "name": "Steam Burst",
+            "text": "At the start of this model's Squadron Activation, roll 1D6: on a 5 or 6 its Move goes up by 2\". If the model is in a Squadron, the Squadron rolls only once and applies the result to ALL of its models that have the Steam Burst MAR."
+        },
+        "enigma-turrets": {
+            "id": "enigma-turrets",
+            "name": "Enigma Turrets",
+            "text": "The Port and Starboard Turrets each have a 180 degree Arc of Fire to the model's Port or Starboard side. The Aft Turret has a 270 degree Arc of Fire towards the model's rear.",
+            "description": "Data note: the card's weapon columns read Starboard, Port and Turret; they are taken to be the Starboard and Port Turrets and the Aft Turret this rule describes."
+        }
+    },
+    "groups": {}
+}

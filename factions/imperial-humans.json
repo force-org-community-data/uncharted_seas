@@ -1,0 +1,1214 @@
+{
+    "$schema": "https://cdn.jsdelivr.net/gh/Force-Organization-Army-Builder/fo_data_validator@2/schema/faction.schema.json",
+    "id": "imperial-humans",
+    "version": "0.1.0",
+    "name": "Imperial Humans",
+    "game": {
+        "id": "uncharted-seas",
+        "versions": ">=0.1.0 <1.0.0"
+    },
+    "defaultGroup": "main-fleet",
+    "units": {
+        "falcon-frigate": {
+            "id": "falcon-frigate",
+            "name": "Falcon Class Frigate",
+            "role": "model",
+            "type": "small",
+            "tags": ["Standard", "Squadron min 2", "Squadron max 4"],
+            "cost": {
+                "points": 30
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "falcon-frigate",
+                    "name": "Falcon Class Frigate",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "5",
+                        "move": "12\"",
+                        "hull": "2",
+                        "crew": "2",
+                        "ram": "2",
+                        "template": "Small",
+                        "squadron": "2-4"
+                    }
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "falcon-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "falcon-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "falcon-fore"
+                }
+            ]
+        },
+        "martyr-frigate": {
+            "id": "martyr-frigate",
+            "name": "Martyr Class Frigate",
+            "role": "model",
+            "type": "small",
+            "tags": ["Variant", "Squadron min 2", "Squadron max 4"],
+            "cost": {
+                "points": 25
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "martyr-frigate",
+                    "name": "Martyr Class Frigate",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "5",
+                        "move": "12\"",
+                        "hull": "2",
+                        "crew": "2",
+                        "ram": "2",
+                        "template": "Small",
+                        "squadron": "2-4"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "martyr-attack"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "martyr-fore"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "martyr-martyr-attack"
+                }
+            ]
+        },
+        "harrier-assault-balloon": {
+            "id": "harrier-assault-balloon",
+            "name": "Harrier Class Assault Balloon",
+            "role": "model",
+            "type": "small",
+            "tags": ["Flying", "Special 3", "Squadron min 1", "Squadron max 3"],
+            "cost": {
+                "points": 35
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "harrier-assault-balloon",
+                    "name": "Harrier Class Assault Balloon",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "5",
+                        "move": "6+D3\"",
+                        "hull": "2",
+                        "crew": "2",
+                        "ram": "1",
+                        "template": "None",
+                        "squadron": "1-3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "spotter"
+                        },
+                        {
+                            "id": "tether"
+                        },
+                        {
+                            "id": "harrier-balloon"
+                        },
+                        {
+                            "id": "launch-gliders"
+                        }
+                    ]
+                }
+            ]
+        },
+        "kestrel-destroyer": {
+            "id": "kestrel-destroyer",
+            "name": "Kestrel Class Destroyer",
+            "role": "model",
+            "type": "small",
+            "tags": ["Standard", "Squadron min 2", "Squadron max 3"],
+            "cost": {
+                "points": 45
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "kestrel-destroyer",
+                    "name": "Kestrel Class Destroyer",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "5",
+                        "move": "10\"",
+                        "hull": "3",
+                        "crew": "3",
+                        "ram": "3",
+                        "template": "Small",
+                        "squadron": "2-3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "iron-ram"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "kestrel-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "kestrel-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "kestrel-fore"
+                }
+            ]
+        },
+        "elemental-sloop": {
+            "id": "elemental-sloop",
+            "name": "Elemental Class Sloop",
+            "role": "model",
+            "type": "medium",
+            "tags": ["Special 2", "Attachment"],
+            "cost": {
+                "points": 70
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "elemental-sloop",
+                    "name": "Elemental Class Sloop",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "6",
+                        "move": "9\"",
+                        "hull": "4",
+                        "crew": "6",
+                        "ram": "4",
+                        "template": "Medium",
+                        "squadron": "N/A"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "arcane-amplifier"
+                        },
+                        {
+                            "id": "wizardry"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "elemental-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "elemental-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "elemental-fore"
+                }
+            ]
+        },
+        "hawk-cruiser": {
+            "id": "hawk-cruiser",
+            "name": "Hawk Class Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": ["Capital", "Standard", "Squadron min 2", "Squadron max 3"],
+            "cost": {
+                "points": 55
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "hawk-cruiser",
+                    "name": "Hawk Class Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "6",
+                        "move": "9\"",
+                        "hull": "4",
+                        "crew": "6",
+                        "ram": "4",
+                        "template": "Medium",
+                        "squadron": "2-3"
+                    }
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "hawk-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "hawk-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "hawk-fore"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "hawk-aft"
+                }
+            ]
+        },
+        "albatross-troop-ship": {
+            "id": "albatross-troop-ship",
+            "name": "Albatross Class Troop Ship",
+            "role": "model",
+            "type": "medium",
+            "tags": [
+                "Capital",
+                "Special 3",
+                "Attachment",
+                "Own Squadron",
+                "Squadron min 2",
+                "Squadron max 2"
+            ],
+            "cost": {
+                "points": 40
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "albatross-troop-ship",
+                    "name": "Albatross Class Troop Ship",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "6",
+                        "move": "8\"",
+                        "hull": "4",
+                        "crew": "5",
+                        "ram": "4",
+                        "template": "Medium",
+                        "squadron": "2"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "crack-marines"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "albatross-troop-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "albatross-troop-port"
+                }
+            ]
+        },
+        "albatross-cargo-ship": {
+            "id": "albatross-cargo-ship",
+            "name": "Albatross Class Cargo Ship",
+            "role": "model",
+            "type": "medium",
+            "tags": [
+                "Capital",
+                "Special 3",
+                "Attachment",
+                "Own Squadron",
+                "Squadron min 2",
+                "Squadron max 2"
+            ],
+            "cost": {
+                "points": 35
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "albatross-cargo-ship",
+                    "name": "Albatross Class Cargo Ship",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "6",
+                        "move": "8\"",
+                        "hull": "4",
+                        "crew": "4",
+                        "ram": "4",
+                        "template": "Medium",
+                        "squadron": "2"
+                    }
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "albatross-cargo-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "albatross-cargo-port"
+                }
+            ]
+        },
+        "vulture-heavy-cruiser": {
+            "id": "vulture-heavy-cruiser",
+            "name": "Vulture Class Heavy Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": ["Capital", "Variant", "Squadron min 2", "Squadron max 3"],
+            "cost": {
+                "points": 75
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "vulture-heavy-cruiser",
+                    "name": "Vulture Class Heavy Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "5",
+                        "cr": "7",
+                        "move": "7\"",
+                        "hull": "5",
+                        "crew": "7",
+                        "ram": "5",
+                        "template": "Medium",
+                        "squadron": "2-3"
+                    }
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "vulture-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "vulture-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "vulture-fore"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "vulture-aft"
+                }
+            ]
+        },
+        "kingfisher-heavy-cruiser": {
+            "id": "kingfisher-heavy-cruiser",
+            "name": "Kingfisher Class Heavy Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": ["Capital", "Variant", "Squadron min 2", "Squadron max 3"],
+            "cost": {
+                "points": 70
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "kingfisher-heavy-cruiser",
+                    "name": "Kingfisher Class Heavy Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "5",
+                        "cr": "7",
+                        "move": "6\"",
+                        "hull": "5",
+                        "crew": "8",
+                        "ram": "5",
+                        "template": "Medium",
+                        "squadron": "2-3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "harpoon-weapon"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "kingfisher-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "kingfisher-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "kingfisher-fore-harpoon"
+                }
+            ]
+        },
+        "eagle-battleship": {
+            "id": "eagle-battleship",
+            "name": "Eagle Class Battleship",
+            "role": "model",
+            "type": "large",
+            "tags": [
+                "Capital",
+                "Standard",
+                "Battleship",
+                "Squadron min 1",
+                "Squadron max 1"
+            ],
+            "cost": {
+                "points": 110
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "eagle-battleship",
+                    "name": "Eagle Class Battleship",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "6",
+                        "cr": "11",
+                        "move": "6\"",
+                        "hull": "8",
+                        "crew": "9",
+                        "ram": "8",
+                        "template": "Large",
+                        "squadron": "1"
+                    }
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "eagle-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "eagle-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "eagle-fore"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "eagle-aft"
+                }
+            ]
+        },
+        "condor-flagship": {
+            "id": "condor-flagship",
+            "name": "Condor Class Flagship",
+            "role": "model",
+            "type": "large",
+            "tags": [
+                "Capital",
+                "Special 1",
+                "Flagship",
+                "Squadron min 1",
+                "Squadron max 1"
+            ],
+            "cost": {
+                "points": 140
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "condor-flagship",
+                    "name": "Condor Class Flagship",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "6",
+                        "cr": "11",
+                        "move": "7/5\"",
+                        "hull": "9",
+                        "crew": "11",
+                        "ram": "9",
+                        "template": "Large",
+                        "squadron": "1"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "mage-quarters"
+                        },
+                        {
+                            "id": "condor-sails-steam"
+                        },
+                        {
+                            "id": "condor-self-repair"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "condor-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "condor-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "condor-fore"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "condor-aft"
+                }
+            ]
+        }
+    },
+    "weapons": {
+        "falcon-starboard": {
+            "id": "falcon-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "falcon-port": {
+            "id": "falcon-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "falcon-fore": {
+            "id": "falcon-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "-",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "martyr-fore": {
+            "id": "martyr-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "2",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "martyr-martyr-attack": {
+            "id": "martyr-martyr-attack",
+            "name": "Martyr Attack",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Martyr Attack",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "-",
+                        "rb3": "-",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "martyr-attack"
+                        }
+                    ]
+                }
+            ]
+        },
+        "kestrel-starboard": {
+            "id": "kestrel-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "3",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "kestrel-port": {
+            "id": "kestrel-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "3",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "kestrel-fore": {
+            "id": "kestrel-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "2",
+                        "rb3": "1",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "flame-weapon"
+                        }
+                    ]
+                }
+            ]
+        },
+        "elemental-starboard": {
+            "id": "elemental-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "4",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "elemental-port": {
+            "id": "elemental-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "4",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "elemental-fore": {
+            "id": "elemental-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "2",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "hawk-starboard": {
+            "id": "hawk-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "4",
+                        "rb4": "1"
+                    }
+                }
+            ]
+        },
+        "hawk-port": {
+            "id": "hawk-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "4",
+                        "rb4": "1"
+                    }
+                }
+            ]
+        },
+        "hawk-fore": {
+            "id": "hawk-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "2",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "hawk-aft": {
+            "id": "hawk-aft",
+            "name": "Aft",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Aft",
+                    "stats": {
+                        "rb1": "2",
+                        "rb2": "1",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "albatross-troop-starboard": {
+            "id": "albatross-troop-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "3",
+                        "rb2": "1",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "albatross-troop-port": {
+            "id": "albatross-troop-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "3",
+                        "rb2": "1",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "albatross-cargo-starboard": {
+            "id": "albatross-cargo-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "3",
+                        "rb2": "1",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "albatross-cargo-port": {
+            "id": "albatross-cargo-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "3",
+                        "rb2": "1",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "vulture-starboard": {
+            "id": "vulture-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "9",
+                        "rb2": "7",
+                        "rb3": "5",
+                        "rb4": "2"
+                    }
+                }
+            ]
+        },
+        "vulture-port": {
+            "id": "vulture-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "9",
+                        "rb2": "7",
+                        "rb3": "5",
+                        "rb4": "2"
+                    }
+                }
+            ]
+        },
+        "vulture-fore": {
+            "id": "vulture-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "2",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "vulture-aft": {
+            "id": "vulture-aft",
+            "name": "Aft",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Aft",
+                    "stats": {
+                        "rb1": "2",
+                        "rb2": "1",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "kingfisher-starboard": {
+            "id": "kingfisher-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "4",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "kingfisher-port": {
+            "id": "kingfisher-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "4",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "kingfisher-fore-harpoon": {
+            "id": "kingfisher-fore-harpoon",
+            "name": "Fore Harpoon",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore Harpoon",
+                    "stats": {
+                        "rb1": "-",
+                        "rb2": "-",
+                        "rb3": "-",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "harpoon-weapon"
+                        }
+                    ]
+                }
+            ]
+        },
+        "eagle-starboard": {
+            "id": "eagle-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "14",
+                        "rb2": "12",
+                        "rb3": "10",
+                        "rb4": "5"
+                    }
+                }
+            ]
+        },
+        "eagle-port": {
+            "id": "eagle-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "14",
+                        "rb2": "12",
+                        "rb3": "10",
+                        "rb4": "5"
+                    }
+                }
+            ]
+        },
+        "eagle-fore": {
+            "id": "eagle-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "6",
+                        "rb3": "5",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "eagle-aft": {
+            "id": "eagle-aft",
+            "name": "Aft",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Aft",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "condor-starboard": {
+            "id": "condor-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "15",
+                        "rb2": "12",
+                        "rb3": "10",
+                        "rb4": "5"
+                    }
+                }
+            ]
+        },
+        "condor-port": {
+            "id": "condor-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "15",
+                        "rb2": "12",
+                        "rb3": "10",
+                        "rb4": "5"
+                    }
+                }
+            ]
+        },
+        "condor-fore": {
+            "id": "condor-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "6",
+                        "rb3": "5",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "condor-aft": {
+            "id": "condor-aft",
+            "name": "Aft",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Aft",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        }
+    },
+    "equipment": {},
+    "upgrades": {},
+    "specialRules": {
+        "crack-marines": {
+            "id": "crack-marines",
+            "name": "Crack Marines",
+            "text": "In a Boarding Action, this model rolls TWO Melee Dice (MD) for each of its Crew Points. When it uses Defensive Fire, it picks one of these: 2 AD of Defensive Fire for each Crew Point, in which case it makes NO Weaponry Attacks this Turn; or 1 AD of Defensive Fire for each Crew Point, in which case it still makes its Weaponry Attacks this Turn with its FULL available AD."
+        },
+        "spotter": {
+            "id": "spotter",
+            "name": "Spotter",
+            "text": "Once in each of its Activations, this model may try to spot a target model that is in Range Band 1 or 2. Roll a D6: on a 3, 4, 5 or 6, every Weaponry Attack made against that target for the rest of the Turn gains +1 to hit on its Attack Dice (AD) rolls. The bonus never adds up: however many models with Spotter succeed against the same target, it stays +1."
+        },
+        "wizardry": {
+            "id": "wizardry",
+            "name": "Wizardry",
+            "text": "After this model's Squadron has finished its Move, this model may carry out ONE of these Magical Actions. Chill Wind: until this model's NEXT Activation, every Attack that starts within 8\" of this model and inside its Aft 180 degree Arc of Fire, Defensive Fire (DF) included, has its Attack Dice (AD) cut by HALF. Water of Life: ALL friendly models within 8\", this model among them, each heal ONE lost Crew Point (CP). A Counter Spell card CANNOT dispel Wizardry."
+        },
+        "arcane-amplifier": {
+            "id": "arcane-amplifier",
+            "name": "Arcane Amplifier",
+            "text": "Magic Cards cast from this model can only be Countered (with a Counter Spell card) on a roll of 3 or more, and this model adds +1 to any effect rolls. While at least one friendly model with this rule is still in play, Magic Turn Cards can only be Countered on a roll of 3 or more."
+        },
+        "mage-quarters": {
+            "id": "mage-quarters",
+            "name": "Mage Quarters",
+            "text": "When it is activated, this model may use 2 Magic cards, and an opponent may use a Counter card to cancel only one of them. The cards are played and resolved one at a time, so the opponent never sees both cards before choosing which to cancel."
+        },
+        "harpoon-weapon": {
+            "id": "harpoon-weapon",
+            "name": "Harpoon Weapon",
+            "text": "A weapon with this rule carries a Harpoon with a 270 degree Arc of Fire that can target models in Range Band 1 or 2. Roll 3 Attack Dice (AD) against the target; with 2 or more hits the target is Harpooned. Once per Activation, a model that has Harpooned another may Drag it in a straight line directly towards itself: up to 2\" for a Massive or Large Class model, 4\" for a Medium model, and 8\" for a Small or Tiny model. If the Harpooned model reaches the model with the Harpoon, there is no Collision; instead the model with the Harpoon starts a Boarding Action. If the Harpooned model touches another model or Terrain while being Dragged, that is a Collision. During its Activation a Harpooned model may make one attempt to break free by rolling 1D6: a Massive Class model frees itself on a 3 or more, a Large Class model on a 4 or more, a Medium Class model on a 5 or 6, and a Small or Tiny model on a 6. A Harpooned model that stays caught cannot end its Move further from the model with the Harpoon than it was when its Activation began. Targeting a different model with the Harpoon releases any model it had Harpooned. A Harpoon cannot use Linked Fire or Split Fire, and cannot target a model that is in a Boarding Action. Some weapons also have an Attack Dice rating on top of the Harpoon effect."
+        },
+        "tether": {
+            "id": "tether",
+            "name": "Tether",
+            "text": "This model may Drop Anchor over land, and is then Tethered."
+        },
+        "martyr-attack": {
+            "id": "martyr-attack",
+            "name": "Martyr Attack",
+            "text": "A Martyr Frigate may make a Martyr Attack. Pick ONE Martyr to be the Lead Martyr. Roll a D6 for each other Martyr within 4\" of the Lead Martyr: on a 3 to 6 it adds itself to the explosion, and on a 1 or 2 it does NOT. Every model, friend or foe, within 4\" of a Martyr that added itself to the explosion is Attacked with 4 Attack Dice for each Martyr that added itself, plus D3 more for the Attack as a whole; three exploding Martyrs, for example, Attack each model in Range with 4 + 4 + 4 + D3, that is 12 + D3 AD. Afterwards every Martyr within 4\" of the Lead Martyr is removed from the Game Board, whether it added itself to the Attack or not. A Martyr that is not within 4\" of the Lead Martyr may act as normal or declare a Martyr Attack of its own, but it DOES take damage if it is in Range of the explosion. If a Martyr takes part in a Ram or a Collision, or is Destroyed by an Attack from an opposing player, it explodes straight away on a D6 roll of 5 or 6; resolve the explosion BEFORE any Ram or Collision damage.",
+            "description": "Data note: the card prints the Martyr Attack's 4 across all four Range Bands; as the explosion only reaches 4\", it is entered at Range Band 1."
+        },
+        "harrier-balloon": {
+            "id": "harrier-balloon",
+            "name": "Harrier Assault Balloon",
+            "text": "A Harrier Assault Balloon may be Deployed on a friendly Capital ship, and each Capital ship may carry ONE Harrier. When it is launched, place it anywhere within 3\" of the ship; it may be placed Tethered. A Harrier CANNOT be targeted until it has been launched, and it does NOT Activate in the Turn it is launched. If the ship carrying it is Destroyed or Captured, the Harrier is removed or Captured along with it. A Harrier CANNOT Board other models and CANNOT Ram models that are not Flying, though Flying models able to Board CAN Board it. It may move ONLY in the direction of the wind, and it does NOT count towards Hand Size."
+        },
+        "launch-gliders": {
+            "id": "launch-gliders",
+            "name": "Launch Gliders",
+            "text": "ONCE PER GAME, at any point while it moves, a Harrier Assault Balloon may Launch its 4 Gliders. The Gliders may straight away make a Boarding Action against a Surface model within 8\"; any Gliders that fail to Board are removed from the Game Board. EACH Glider fights with a Crew Rating of 1, and Gliders CANNOT take prizes. If the Gliders win the Boarding Action, their Crew stays aboard the ship and can defend it against attempts to Capture it, while the ship drifts as though it were a Derelict. Launching Gliders does NOT provoke Defensive Fire. If an enemy Weaponry Attack destroys the Assault Balloon, roll a D6: on a 4 to 6 you may Launch its Gliders before it is destroyed. Each Balloon comes with FOUR resin tokens that stand for its Gliders on the Game Board."
+        },
+        "condor-sails-steam": {
+            "id": "condor-sails-steam",
+            "name": "Sails or Steam",
+            "text": "Each time it is Activated, this model chooses to move either under Sails, with 7\" of movement, OR under Steam, with 5\" of movement. Under Sails it IS affected by the wind and uses the Large Turning Template; under Steam it is NOT affected by the wind and uses the Medium Turning Template.",
+            "description": "Data note: the card's Move of 7/5\" is Sails/Steam, and its Template is entered as Large, the Sails template."
+        },
+        "condor-self-repair": {
+            "id": "condor-self-repair",
+            "name": "Self Repair",
+            "text": "When it is Activated, this model may repair 1 of its own Hull Points (HP) on a D6 roll of 6. It can only repair HP it has lost, and cannot repair HP while it is in a Boarding Action."
+        }
+    },
+    "groups": {}
+}

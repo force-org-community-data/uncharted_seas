@@ -1,18 +1,19 @@
 {
-    "name": "fo-data-template",
+    "name": "fo-data-uncharted-seas",
     "version": "0.0.0",
     "private": true,
-    "description": "Force Org data source. Rename after creating a repo from the template.",
+    "description": "Force Org data source for Uncharted Seas.",
     "type": "module",
     "engines": {
         "node": ">=22"
     },
     "scripts": {
+        "run-local": "npx http-server . --cors -c-1",
         "validate": "fo-validate .",
         "format": "prettier --write"
     },
     "devDependencies": {
-        "@force-org/data-validator": "git+https://github.com/Force-Organization-Army-Builder/fo_data_validator.git#v1.14.0",
+        "@force-org/data-validator": "git+https://github.com/Force-Organization-Army-Builder/fo_data_validator.git#v2.16.0",
         "prettier": "^3.0.0"
     }
 }

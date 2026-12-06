@@ -1,0 +1,1231 @@
+{
+    "$schema": "https://cdn.jsdelivr.net/gh/Force-Organization-Army-Builder/fo_data_validator@2/schema/faction.schema.json",
+    "id": "dragon-lords",
+    "version": "0.1.0",
+    "name": "Dragon Lords",
+    "game": {
+        "id": "uncharted-seas",
+        "versions": ">=0.1.0 <1.0.0"
+    },
+    "defaultGroup": "main-fleet",
+    "units": {
+        "sunset-frigate": {
+            "id": "sunset-frigate",
+            "name": "Sunset Class Frigate",
+            "role": "model",
+            "type": "small",
+            "tags": ["Standard", "Squadron min 3", "Squadron max 4"],
+            "cost": {
+                "points": 30
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "sunset-frigate",
+                    "name": "Sunset Class Frigate",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "5",
+                        "move": "12\"",
+                        "hull": "2",
+                        "crew": "2",
+                        "ram": "2",
+                        "template": "Small",
+                        "squadron": "3-4"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "sunset-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "sunset-port"
+                }
+            ]
+        },
+        "moonbeam-destroyer": {
+            "id": "moonbeam-destroyer",
+            "name": "Moonbeam Class Destroyer",
+            "role": "model",
+            "type": "small",
+            "tags": ["Standard", "Squadron min 2", "Squadron max 4"],
+            "cost": {
+                "points": 45
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "moonbeam-destroyer",
+                    "name": "Moonbeam Class Destroyer",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "5",
+                        "move": "11\"",
+                        "hull": "3",
+                        "crew": "3",
+                        "ram": "3",
+                        "template": "Small",
+                        "squadron": "2-4"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "red-ram"
+                        },
+                        {
+                            "id": "coordinated-assault"
+                        },
+                        {
+                            "id": "iron-ram"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "moonbeam-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "moonbeam-port"
+                }
+            ]
+        },
+        "shadow-cruiser": {
+            "id": "shadow-cruiser",
+            "name": "Shadow Class Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": ["Capital", "Standard", "Squadron min 2", "Squadron max 4"],
+            "cost": {
+                "points": 60
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "shadow-cruiser",
+                    "name": "Shadow Class Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "6",
+                        "move": "9\"",
+                        "hull": "4",
+                        "crew": "6",
+                        "ram": "4",
+                        "template": "Medium",
+                        "squadron": "2-4"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "shadow-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "shadow-port"
+                }
+            ]
+        },
+        "arcane-cruiser": {
+            "id": "arcane-cruiser",
+            "name": "Arcane Class Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": ["Capital", "Special", "Squadron min 2", "Squadron max 4"],
+            "cost": {
+                "points": 70
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "arcane-cruiser",
+                    "name": "Arcane Class Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "6",
+                        "move": "9\"",
+                        "hull": "4",
+                        "crew": "6",
+                        "ram": "4",
+                        "template": "Medium",
+                        "squadron": "2-4"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "arcane-blast"
+                        },
+                        {
+                            "id": "arcane-amplifier"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "arcane-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "arcane-port"
+                }
+            ]
+        },
+        "twilight-heavy-cruiser": {
+            "id": "twilight-heavy-cruiser",
+            "name": "Twilight Class Heavy Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": ["Capital", "Variant", "Squadron min 2", "Squadron max 4"],
+            "cost": {
+                "points": 75
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "twilight-heavy-cruiser",
+                    "name": "Twilight Class Heavy Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "5",
+                        "cr": "7",
+                        "move": "8\"",
+                        "hull": "5",
+                        "crew": "7",
+                        "ram": "5",
+                        "template": "Medium",
+                        "squadron": "2-4"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "twilight-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "twilight-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "twilight-fore"
+                }
+            ]
+        },
+        "celestial-heavy-cruiser": {
+            "id": "celestial-heavy-cruiser",
+            "name": "Celestial Class Heavy Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": ["Capital", "Variant", "Squadron min 2", "Squadron max 4"],
+            "cost": {
+                "points": 85
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "celestial-heavy-cruiser",
+                    "name": "Celestial Class Heavy Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "5",
+                        "cr": "8",
+                        "move": "8\"",
+                        "hull": "5",
+                        "crew": "7",
+                        "ram": "5",
+                        "template": "Medium",
+                        "squadron": "2-4"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "draconic-blessing"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "celestial-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "celestial-port"
+                }
+            ]
+        },
+        "invoker-heavy-cruiser": {
+            "id": "invoker-heavy-cruiser",
+            "name": "Invoker Class Heavy Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": ["Capital", "Special 2", "Attachment"],
+            "cost": {
+                "points": 90
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "invoker-heavy-cruiser",
+                    "name": "Invoker Class Heavy Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "5",
+                        "cr": "7",
+                        "move": "8\"",
+                        "hull": "5",
+                        "crew": "6",
+                        "ram": "4",
+                        "template": "Medium",
+                        "squadron": "N/A"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "draconic-blessing"
+                        },
+                        {
+                            "id": "invocation"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "invoker-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "invoker-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "invoker-fore"
+                }
+            ]
+        },
+        "nogdra-dragon": {
+            "id": "nogdra-dragon",
+            "name": "Nogdra Dragon",
+            "role": "model",
+            "type": "tiny",
+            "tags": [
+                "Flying",
+                "Creature",
+                "Standard",
+                "Squadron 3 or 6",
+                "Squadron min 3",
+                "Squadron max 6"
+            ],
+            "cost": {
+                "points": 10
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "nogdra-dragon",
+                    "name": "Nogdra Dragon",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "5",
+                        "move": "18\"",
+                        "hull": "1",
+                        "crew": "1",
+                        "ram": "0",
+                        "template": "None",
+                        "squadron": "3 or 6"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "nogdra-wing"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "nogdra-breath-weapon"
+                }
+            ]
+        },
+        "elder-dragon": {
+            "id": "elder-dragon",
+            "name": "Elder Dragon",
+            "role": "model",
+            "type": "large",
+            "tags": [
+                "Capital",
+                "Flying",
+                "Creature",
+                "Special 2",
+                "Squadron min 1",
+                "Squadron max 1"
+            ],
+            "cost": {
+                "points": 100
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "elder-dragon",
+                    "name": "Elder Dragon",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "5",
+                        "cr": "8",
+                        "move": "10\"",
+                        "hull": "6",
+                        "crew": "8",
+                        "ram": "6",
+                        "template": "Large",
+                        "squadron": "1"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "red-ram"
+                        },
+                        {
+                            "id": "elder-dragon"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "elder-breath-weapon"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "elder-swipe-attack"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "elder-tail-attack"
+                }
+            ]
+        },
+        "nightshade-battleship": {
+            "id": "nightshade-battleship",
+            "name": "Nightshade Class Battleship",
+            "role": "model",
+            "type": "large",
+            "tags": [
+                "Capital",
+                "Standard",
+                "Battleship",
+                "Squadron min 1",
+                "Squadron max 1"
+            ],
+            "cost": {
+                "points": 115
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "nightshade-battleship",
+                    "name": "Nightshade Class Battleship",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "6",
+                        "cr": "10",
+                        "move": "6\"",
+                        "hull": "9",
+                        "crew": "8",
+                        "ram": "8",
+                        "template": "Large",
+                        "squadron": "1"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "nightshade-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "nightshade-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "nightshade-fore"
+                }
+            ]
+        },
+        "eyrie-dragon-carrier": {
+            "id": "eyrie-dragon-carrier",
+            "name": "Eyrie Class Dragon Carrier",
+            "role": "model",
+            "type": "large",
+            "tags": [
+                "Capital",
+                "Special 2",
+                "Squadron min 1",
+                "Squadron max 1"
+            ],
+            "cost": {
+                "points": 160
+            },
+            "modelCount": 7,
+            "profiles": [
+                {
+                    "id": "eyrie-dragon-carrier",
+                    "name": "Eyrie Class Dragon Carrier",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "6",
+                        "cr": "10",
+                        "move": "6\"",
+                        "hull": "8",
+                        "crew": "7",
+                        "ram": "6",
+                        "template": "Large",
+                        "squadron": "1"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "dragon-carrier"
+                        }
+                    ]
+                },
+                {
+                    "id": "nogdra-dragon",
+                    "name": "Nogdra Dragon",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "5",
+                        "move": "18\"",
+                        "hull": "1",
+                        "crew": "1",
+                        "ram": "0",
+                        "template": "None",
+                        "squadron": "3 or 6"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "nogdra-wing"
+                        }
+                    ]
+                }
+            ],
+            "composition": [
+                {
+                    "id": "carrier",
+                    "name": "Eyrie Class Dragon Carrier",
+                    "profiles": {
+                        "eyrie-dragon-carrier": 1
+                    }
+                },
+                {
+                    "id": "nogdra-tokens",
+                    "name": "Nogdra Dragon Tokens",
+                    "profiles": {
+                        "nogdra-dragon": 6
+                    }
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "eyrie-starboard",
+                    "profileId": "eyrie-dragon-carrier",
+                    "perModel": true
+                },
+                {
+                    "kind": "weapon",
+                    "id": "eyrie-port",
+                    "profileId": "eyrie-dragon-carrier",
+                    "perModel": true
+                },
+                {
+                    "kind": "weapon",
+                    "id": "nogdra-breath-weapon",
+                    "profileId": "nogdra-dragon",
+                    "perModel": true
+                }
+            ]
+        },
+        "midnight-flagship": {
+            "id": "midnight-flagship",
+            "name": "Midnight Class Flagship",
+            "role": "model",
+            "type": "large",
+            "tags": [
+                "Capital",
+                "Special 1",
+                "Flagship",
+                "Squadron min 1",
+                "Squadron max 1"
+            ],
+            "cost": {
+                "points": 140
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "midnight-flagship",
+                    "name": "Midnight Class Flagship",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "6",
+                        "cr": "12",
+                        "move": "8\"",
+                        "hull": "9",
+                        "crew": "10",
+                        "ram": "8",
+                        "template": "Large",
+                        "squadron": "1"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "ignores-wind"
+                        },
+                        {
+                            "id": "mage-quarters"
+                        },
+                        {
+                            "id": "mage-tower"
+                        },
+                        {
+                            "id": "midnight-repair"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "midnight-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "midnight-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "midnight-fore"
+                }
+            ]
+        }
+    },
+    "weapons": {
+        "nogdra-breath-weapon": {
+            "id": "nogdra-breath-weapon",
+            "name": "Breath Weapon",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Breath Weapon",
+                    "stats": {
+                        "rb1": "3",
+                        "rb2": "-",
+                        "rb3": "-",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "flame-weapon"
+                        },
+                        {
+                            "id": "nogdra-breath"
+                        }
+                    ]
+                }
+            ]
+        },
+        "invoker-starboard": {
+            "id": "invoker-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "4",
+                        "rb3": "3",
+                        "rb4": "1"
+                    }
+                }
+            ]
+        },
+        "invoker-port": {
+            "id": "invoker-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "4",
+                        "rb3": "3",
+                        "rb4": "1"
+                    }
+                }
+            ]
+        },
+        "invoker-fore": {
+            "id": "invoker-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "6",
+                        "rb3": "5",
+                        "rb4": "4"
+                    }
+                }
+            ]
+        },
+        "sunset-starboard": {
+            "id": "sunset-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "sunset-port": {
+            "id": "sunset-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "1",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "moonbeam-starboard": {
+            "id": "moonbeam-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "4",
+                        "rb3": "2",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "moonbeam-port": {
+            "id": "moonbeam-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "4",
+                        "rb3": "2",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "shadow-starboard": {
+            "id": "shadow-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "4",
+                        "rb4": "1"
+                    }
+                }
+            ]
+        },
+        "shadow-port": {
+            "id": "shadow-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "4",
+                        "rb4": "1"
+                    }
+                }
+            ]
+        },
+        "arcane-starboard": {
+            "id": "arcane-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "4",
+                        "rb4": "1"
+                    }
+                }
+            ]
+        },
+        "arcane-port": {
+            "id": "arcane-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "4",
+                        "rb4": "1"
+                    }
+                }
+            ]
+        },
+        "twilight-starboard": {
+            "id": "twilight-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "4",
+                        "rb4": "1"
+                    }
+                }
+            ]
+        },
+        "twilight-port": {
+            "id": "twilight-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "4",
+                        "rb4": "1"
+                    }
+                }
+            ]
+        },
+        "twilight-fore": {
+            "id": "twilight-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "4",
+                        "rb4": "3"
+                    }
+                }
+            ]
+        },
+        "celestial-starboard": {
+            "id": "celestial-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "8",
+                        "rb2": "7",
+                        "rb3": "5",
+                        "rb4": "2"
+                    }
+                }
+            ]
+        },
+        "celestial-port": {
+            "id": "celestial-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "8",
+                        "rb2": "7",
+                        "rb3": "5",
+                        "rb4": "2"
+                    }
+                }
+            ]
+        },
+        "elder-breath-weapon": {
+            "id": "elder-breath-weapon",
+            "name": "Breath Weapon",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Breath Weapon",
+                    "stats": {
+                        "rb1": "9",
+                        "rb2": "5",
+                        "rb3": "2",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "elder-breath-weapon"
+                        }
+                    ]
+                }
+            ]
+        },
+        "elder-swipe-attack": {
+            "id": "elder-swipe-attack",
+            "name": "Swipe Attack",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Swipe Attack",
+                    "stats": {
+                        "rb1": "10",
+                        "rb2": "-",
+                        "rb3": "-",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "lethal-strike"
+                        },
+                        {
+                            "id": "swipe-attack"
+                        }
+                    ]
+                }
+            ]
+        },
+        "elder-tail-attack": {
+            "id": "elder-tail-attack",
+            "name": "Tail Attack",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Tail Attack",
+                    "stats": {
+                        "rb1": "10",
+                        "rb2": "-",
+                        "rb3": "-",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "lethal-strike"
+                        },
+                        {
+                            "id": "tail-attack"
+                        }
+                    ]
+                }
+            ]
+        },
+        "nightshade-starboard": {
+            "id": "nightshade-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "13",
+                        "rb2": "11",
+                        "rb3": "9",
+                        "rb4": "7"
+                    }
+                }
+            ]
+        },
+        "nightshade-port": {
+            "id": "nightshade-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "13",
+                        "rb2": "11",
+                        "rb3": "9",
+                        "rb4": "7"
+                    }
+                }
+            ]
+        },
+        "nightshade-fore": {
+            "id": "nightshade-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "6",
+                        "rb2": "5",
+                        "rb3": "4",
+                        "rb4": "3"
+                    }
+                }
+            ]
+        },
+        "eyrie-starboard": {
+            "id": "eyrie-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "9",
+                        "rb2": "7",
+                        "rb3": "5",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "eyrie-port": {
+            "id": "eyrie-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "9",
+                        "rb2": "7",
+                        "rb3": "5",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "midnight-starboard": {
+            "id": "midnight-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "13",
+                        "rb2": "11",
+                        "rb3": "9",
+                        "rb4": "7"
+                    }
+                }
+            ]
+        },
+        "midnight-port": {
+            "id": "midnight-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "13",
+                        "rb2": "11",
+                        "rb3": "9",
+                        "rb4": "7"
+                    }
+                }
+            ]
+        },
+        "midnight-fore": {
+            "id": "midnight-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "6",
+                        "rb3": "5",
+                        "rb4": "4"
+                    }
+                }
+            ]
+        }
+    },
+    "equipment": {},
+    "upgrades": {},
+    "specialRules": {
+        "arcane-amplifier": {
+            "id": "arcane-amplifier",
+            "name": "Arcane Amplifier",
+            "text": "Magic Cards cast from this model can only be Countered (with a Counter Spell card) on a roll of 3 or more, and this model adds +1 to any effect rolls. While at least one friendly model with this rule is still in play, Magic Turn Cards can only be Countered on a roll of 3 or more."
+        },
+        "arcane-blast": {
+            "id": "arcane-blast",
+            "name": "Arcane Blast",
+            "text": "This model may make a Magical Attack against a non-Submerged enemy model in Range Band 1 and in Line of Sight: roll 1D6, and on a 5 or 6 the target loses 1 Hull Point. An Arcane Blast can be Countered with a Counter Spell card, just as if it were a Magic card."
+        },
+        "coordinated-assault": {
+            "id": "coordinated-assault",
+            "name": "Coordinated Assault",
+            "text": "When two or more models from the same Squadron, all with this rule, start a Boarding Assault against the same target model, the models with this rule get a +1 to hit modifier on their Melee Dice (MD) rolls."
+        },
+        "draconic-blessing": {
+            "id": "draconic-blessing",
+            "name": "Draconic Blessing",
+            "text": "This model's Raging Fire repair rolls succeed on a roll of 1 to 4."
+        },
+        "invocation": {
+            "id": "invocation",
+            "name": "Invocation",
+            "text": "At the start of any Turn, this model may perform one of these Magical Actions. Draconic Strength: if every model in the Commanded Element of this Squadron makes a Linked Fire Attack against a single target, that Attack gains +3 Attack Dice (AD). Draconic Scales: every model in this Squadron gains +1 to either its Damage Rating (DR) or its Critical Rating (CR). Draconic Speed: every model in this Squadron gains 1D3+1\" of Move; roll once and apply the result to the whole Squadron. The effects of an Invocation last until the start of the next Turn."
+        },
+        "mage-quarters": {
+            "id": "mage-quarters",
+            "name": "Mage Quarters",
+            "text": "When it is activated, this model may use 2 Magic cards, and an opponent may use a Counter card to cancel only one of them. The cards are played and resolved one at a time, so the opponent never sees both cards before choosing which to cancel."
+        },
+        "mage-tower": {
+            "id": "mage-tower",
+            "name": "Mage Tower",
+            "text": "When this model uses a Magic card that needs Line of Sight (LoS), its LoS is not blocked by models of Medium Size Class or smaller. Terrain still blocks it."
+        },
+        "elder-dragon": {
+            "id": "elder-dragon",
+            "name": "Elder Dragon",
+            "text": "When an Elder Dragon suffers a Critical Hit, roll on the Large/Massive Monster Critical Hit Table. An Elder Dragon can attack in three ways, choosing from its Breath Weapon, Tail Attack and Swipe Attack, within these limits. It may make a Swipe Attack and a Tail Attack in the same Activation, but both targets must be at the same level: both Flying, or both on the Surface. Hull Damage and Crew Killed Markers reduce the AD of a Swipe or Tail Attack. It cannot make a Breath Attack and a Swipe or Tail Attack in the same Activation. It cannot make a Swipe or Tail Attack while it is in a Boarding Action. If it Destroys a model with a Ram or Collision, it may still make a Swipe or Tail Attack in that Activation, but not a Breath Attack.",
+            "description": "Data note: the stat sheet points to page 45 for the Large/Massive Monster Critical Hit Table; in the 2013 digital rulebook it is on p.35."
+        },
+        "elder-breath-weapon": {
+            "id": "elder-breath-weapon",
+            "name": "Elder Dragon Breath Weapon",
+            "text": "This weapon has a 180 degree turret arc facing fore. All distances are measured from the Elder Dragon's Flight Stand peg."
+        },
+        "swipe-attack": {
+            "id": "swipe-attack",
+            "name": "Swipe Attack",
+            "text": "The Elder Dragon may make a 10 AD Swipe Attack against a model, on the Surface or Flying, within 1\" of its Flight Stand in a 180 degree arc facing fore."
+        },
+        "tail-attack": {
+            "id": "tail-attack",
+            "name": "Tail Attack",
+            "text": "The Elder Dragon may make a 10 AD Tail Attack against a model, on the Surface or Flying, within 1\" of its Flight Stand in its Aft channel."
+        },
+        "dragon-carrier": {
+            "id": "dragon-carrier",
+            "name": "Dragon Carrier",
+            "text": "Dragon Tokens are launched as Wings before the carrier moves, and are placed touching the aft of the model. A Dragon Carrier is deployed carrying a total of 6 Nogdra Tokens, which are included in its points cost. When launched they form either one Wing of 6 Tokens or two Wings of 3 Tokens. If a Dragon Carrier launches all 6 Tokens at once, it can take no other action that Turn: it cannot make Weaponry Attacks, and it drifts 2\" forwards as per the normal movement rules. A carrier that launches only 3 Tokens may move and fire normally. Newly launched Dragon Tokens can be Activated by their player the next time that player may Activate a Squadron. If a Dragon Carrier is Destroyed or Captured with Dragon Tokens still aboard, those Tokens are Destroyed or Captured as well. Two Wings cannot be merged into one larger Wing; a Wing of 6 Tokens can only be made by launching all the Dragon Tokens at the same time. Any Wing may land on the Carrier by moving into contact with it. A Carrier cannot carry more than 6 Tokens. If fewer than 3 Tokens are left on a Carrier, all the remaining Dragon Tokens may be launched as one smaller Wing.",
+            "description": "Data note: the Eyrie is one unit holding the carrier and its 6 Nogdra Tokens."
+        },
+        "nogdra-breath": {
+            "id": "nogdra-breath",
+            "name": "Nogdra Breath Weapon",
+            "text": "This weapon has a 360 degree turret arc, measured from the centre of the base."
+        },
+        "nogdra-wing": {
+            "id": "nogdra-wing",
+            "name": "Nogdra Dragon Tokens",
+            "text": "A Wing of Nogdra Dragon Tokens must be made up with the Tokens sitting on top of the base provided. That base is what moves to attack models, and all measurements are made to and from its centre. All attacks against Nogdra Dragon Tokens are made against the whole Wing, not individual Tokens. When shooting at a Wing, matching or beating its DR but not its CR Destroys one Nogdra Token; matching or beating its CR Destroys two Tokens. There is no roll on the Critical Hit Table, and a Wing cannot suffer multiple Critical Hits. Defensive Fire against Nogdra Dragon Tokens only hits on a 6, not the usual 5 or 6. Nogdra Dragon Tokens do not roll on the Critical Hit Table when they damage other models; instead their attacks cause 2 points of Hull Damage if they match or beat the target's CR. Nogdra Dragon Tokens cannot cause multiple Critical Hits. Wings of Nogdra Dragon Tokens do not count towards a player's Hand Size, but a Dragon Carrier does. No Game Cards may be played on Wings of Nogdra Dragon Tokens."
+        },
+        "midnight-repair": {
+            "id": "midnight-repair",
+            "name": "Self Repair",
+            "text": "When it is Activated, this model may repair 1 of its own Hull Points (HP) on a D6 roll of 6. It can only repair HP it has lost, and cannot repair HP while it is in a Boarding Action."
+        }
+    },
+    "groups": {}
+}
