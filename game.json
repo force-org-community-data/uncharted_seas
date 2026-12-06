@@ -175,20 +175,30 @@
             "name": "Squadron 3 or 6",
             "description": "Squadrons with this model hold exactly 3 or exactly 6 models."
         },
-        "in-special-1-squadron": {
-            "id": "in-special-1-squadron",
-            "name": "Attached to a Special 1 Squadron",
-            "description": "Data note: marks a Special 1 Attachment that has joined a Special 1 Squadron, so the rarity check counts that Squadron once."
+        "own-squadron": {
+            "id": "own-squadron",
+            "name": "Own Squadron",
+            "description": "A Special Attachment with a Squadron Size of its own: it may also be fielded in its own Regular Squadron (rulebook p.46)."
         },
-        "in-special-2-squadron": {
-            "id": "in-special-2-squadron",
-            "name": "Attached to a Special 2 Squadron",
-            "description": "Data note: marks a Special 2 Attachment that has joined a Special 2 Squadron, so the rarity check counts that Squadron once."
+        "attached": {
+            "id": "attached",
+            "name": "Attached",
+            "description": "Data note: given to the model in a Squadron's Attachment place, which also sets aside its own Squadron Sizes; Squadron size checks leave it out."
         },
-        "in-special-3-squadron": {
-            "id": "in-special-3-squadron",
-            "name": "Attached to a Special 3 Squadron",
-            "description": "Data note: marks a Special 3 Attachment that has joined a Special 3 Squadron, so the rarity check counts that Squadron once."
+        "attached-special-1": {
+            "id": "attached-special-1",
+            "name": "Special 1 Attachment counted alone",
+            "description": "Data note: marks a Special 1 Attachment placed in a Squadron of another tier, so the rarity check counts it as a Special 1 Squadron of its own."
+        },
+        "attached-special-2": {
+            "id": "attached-special-2",
+            "name": "Special 2 Attachment counted alone",
+            "description": "Data note: marks a Special 2 Attachment placed in a Squadron of another tier, so the rarity check counts it as a Special 2 Squadron of its own."
+        },
+        "attached-special-3": {
+            "id": "attached-special-3",
+            "name": "Special 3 Attachment counted alone",
+            "description": "Data note: marks a Special 3 Attachment placed in a Squadron of another tier, so the rarity check counts it as a Special 3 Squadron of its own."
         }
     },
     "groupTypes": {
@@ -238,6 +248,13 @@
         "squadron-small-flying-special-2": {
             "id": "squadron-small-flying-special-2",
             "name": "Small Flying Squadron (Special 2)",
+            "contingent": {
+                "linksTo": ["fleet"]
+            }
+        },
+        "squadron-small-flying-special-3": {
+            "id": "squadron-small-flying-special-3",
+            "name": "Small Flying Squadron (Special 3)",
             "contingent": {
                 "linksTo": ["fleet"]
             }
@@ -565,54 +582,6 @@
                     "anyOf": ["Attachment"]
                 }
             }
-        },
-        "special-1-attachment": {
-            "id": "special-1-attachment",
-            "name": "Special 1 Attachments",
-            "match": {
-                "profiles": {
-                    "anyOf": ["Attachment"]
-                },
-                "exclude": [
-                    {
-                        "profiles": {
-                            "noneOf": ["Special 1"]
-                        }
-                    }
-                ]
-            }
-        },
-        "special-2-attachment": {
-            "id": "special-2-attachment",
-            "name": "Special 2 Attachments",
-            "match": {
-                "profiles": {
-                    "anyOf": ["Attachment"]
-                },
-                "exclude": [
-                    {
-                        "profiles": {
-                            "noneOf": ["Special 2"]
-                        }
-                    }
-                ]
-            }
-        },
-        "special-3-attachment": {
-            "id": "special-3-attachment",
-            "name": "Special 3 Attachments",
-            "match": {
-                "profiles": {
-                    "anyOf": ["Attachment"]
-                },
-                "exclude": [
-                    {
-                        "profiles": {
-                            "noneOf": ["Special 3"]
-                        }
-                    }
-                ]
-            }
         }
     },
     "choices": {
@@ -648,6 +617,7 @@
                 "squadron-small-diving-creature",
                 "squadron-small-flying",
                 "squadron-small-flying-special-2",
+                "squadron-small-flying-special-3",
                 "squadron-medium",
                 "squadron-medium-flying-creature-special-2",
                 "squadron-medium-special-3",
@@ -659,7 +629,7 @@
                 "squadron-large-flying-creature-special-2"
             ],
             "when": {
-                "if": "(group.count(role:model) - group.count(@attachment)) <= (group.has(tag:squadron-max-1) ? 1 : group.has(tag:squadron-max-2) ? 2 : group.has(tag:squadron-max-3) ? 3 : group.has(tag:squadron-max-4) ? 4 : group.has(tag:squadron-max-6) ? 6 : 4)",
+                "if": "(group.count(role:model) - group.count(tag:attached)) <= (group.has(tag:squadron-max-1) ? 1 : group.has(tag:squadron-max-2) ? 2 : group.has(tag:squadron-max-3) ? 3 : group.has(tag:squadron-max-4) ? 4 : group.has(tag:squadron-max-6) ? 6 : 4)",
                 "message": "larger than the maximum Squadron Size of one of its models"
             }
         },
@@ -674,6 +644,7 @@
                 "squadron-small-diving-creature",
                 "squadron-small-flying",
                 "squadron-small-flying-special-2",
+                "squadron-small-flying-special-3",
                 "squadron-medium",
                 "squadron-medium-flying-creature-special-2",
                 "squadron-medium-special-3",
@@ -685,7 +656,7 @@
                 "squadron-large-flying-creature-special-2"
             ],
             "when": {
-                "if": "(group.count(role:model) - group.count(@attachment)) >= (group.has(tag:squadron-min-3) ? 3 : group.has(tag:squadron-min-2) ? 2 : 1)",
+                "if": "(group.count(role:model) - group.count(tag:attached)) >= (group.has(tag:squadron-min-3) ? 3 : group.has(tag:squadron-min-2) ? 2 : 1)",
                 "message": "smaller than the minimum Squadron Size of one of its models"
             }
         },
@@ -700,6 +671,7 @@
                 "squadron-small-diving-creature",
                 "squadron-small-flying",
                 "squadron-small-flying-special-2",
+                "squadron-small-flying-special-3",
                 "squadron-medium",
                 "squadron-medium-flying-creature-special-2",
                 "squadron-medium-special-3",
@@ -711,7 +683,7 @@
                 "squadron-large-flying-creature-special-2"
             ],
             "when": {
-                "if": "not group.has(tag:squadron-3-or-6) or (group.count(role:model) - group.count(@attachment)) == 3 or (group.count(role:model) - group.count(@attachment)) == 6",
+                "if": "not group.has(tag:squadron-3-or-6) or (group.count(role:model) - group.count(tag:attached)) == 3 or (group.count(role:model) - group.count(tag:attached)) == 6",
                 "message": "must hold exactly 3 or exactly 6 models"
             }
         },
@@ -726,6 +698,7 @@
                 "squadron-small-diving-creature",
                 "squadron-small-flying",
                 "squadron-small-flying-special-2",
+                "squadron-small-flying-special-3",
                 "squadron-medium",
                 "squadron-medium-flying-creature-special-2",
                 "squadron-medium-special-3",
@@ -737,7 +710,7 @@
                 "squadron-large-flying-creature-special-2"
             ],
             "when": {
-                "if": "(group.count(@special) - group.count(@attachment)) == (group.count(role:model) - group.count(@attachment)) or (group.count(@special) - group.count(@attachment)) <= (group.has(tag:squadron-min-3) ? 3 : group.has(tag:squadron-min-2) ? 2 : 1)",
+                "if": "(group.count(@special) - group.count(tag:attached)) == (group.count(role:model) - group.count(tag:attached)) or (group.count(@special) - group.count(tag:attached)) <= (group.has(tag:squadron-min-3) ? 3 : group.has(tag:squadron-min-2) ? 2 : 1)",
                 "message": "Special models may provide only up to the minimum Squadron Size of a Mixed Squadron"
             }
         },
@@ -758,7 +731,7 @@
             "id": "special-1-squadrons",
             "scope": "list",
             "when": {
-                "if": "list.count(group:squadron-large-special-1) + list.count(group:squadron-massive-special-1) + list.count(@special-1-attachment) - list.count(tag:in-special-1-squadron) <= (choice(game-type) == standard ? floor(list.limit(points) / 600) : list.limit(points))",
+                "if": "list.count(group:squadron-large-special-1) + list.count(group:squadron-massive-special-1) + list.count(tag:attached-special-1) <= (choice(game-type) == standard ? floor(list.limit(points) / 600) : list.limit(points))",
                 "message": "Standard Game: one Squadron of Special 1 models per 600 points (a Special 1 Attachment counts as one, unless it joined a Special 1 Squadron)"
             }
         },
@@ -767,7 +740,7 @@
             "id": "special-2-squadrons",
             "scope": "list",
             "when": {
-                "if": "list.count(group:squadron-small-flying-special-2) + list.count(group:squadron-medium-flying-creature-special-2) + list.count(group:squadron-large-special-2) + list.count(group:squadron-large-flying-special-2) + list.count(group:squadron-large-flying-creature-special-2) + list.count(@special-2-attachment) - list.count(tag:in-special-2-squadron) <= (choice(game-type) == standard ? floor(list.limit(points) / 500) : list.limit(points))",
+                "if": "list.count(group:squadron-small-flying-special-2) + list.count(group:squadron-medium-flying-creature-special-2) + list.count(group:squadron-large-special-2) + list.count(group:squadron-large-flying-special-2) + list.count(group:squadron-large-flying-creature-special-2) + list.count(tag:attached-special-2) <= (choice(game-type) == standard ? floor(list.limit(points) / 500) : list.limit(points))",
                 "message": "Standard Game: one Squadron of Special 2 models per 500 points (a Special 2 Attachment counts as one, unless it joined a Special 2 Squadron)"
             }
         },
@@ -776,7 +749,7 @@
             "id": "special-3-squadrons",
             "scope": "list",
             "when": {
-                "if": "list.count(group:squadron-small-diving-special-3) + list.count(group:squadron-medium-special-3) + list.count(@special-3-attachment) - list.count(tag:in-special-3-squadron) <= (choice(game-type) == standard ? floor(list.limit(points) / 300) : list.limit(points))",
+                "if": "list.count(group:squadron-small-diving-special-3) + list.count(group:squadron-small-flying-special-3) + list.count(group:squadron-medium-special-3) + list.count(tag:attached-special-3) <= (choice(game-type) == standard ? floor(list.limit(points) / 300) : list.limit(points))",
                 "message": "Standard Game: one Squadron of Special 3 models per 300 points (a Special 3 Attachment counts as one, unless it joined a Special 3 Squadron)"
             }
         },
@@ -829,7 +802,8 @@
                 "squadron-small-diving-special-3",
                 "squadron-small-diving-creature",
                 "squadron-small-flying",
-                "squadron-small-flying-special-2"
+                "squadron-small-flying-special-2",
+                "squadron-small-flying-special-3"
             ],
             "min": "choice(game-type) == standard ? 1 : 0",
             "message": "Standard Game: the Fleet needs at least one Squadron of Small Class models"
@@ -1235,7 +1209,45 @@
                 },
                 {
                     "roles": ["model"],
-                    "units": "@attachment"
+                    "units": "@attachment",
+                    "effects": [
+                        {
+                            "kind": "subType",
+                            "remove": [
+                                "squadron-min-1",
+                                "squadron-min-2",
+                                "squadron-min-3",
+                                "squadron-max-1",
+                                "squadron-max-2",
+                                "squadron-max-3",
+                                "squadron-max-4",
+                                "squadron-max-6",
+                                "squadron-3-or-6"
+                            ],
+                            "add": ["attached"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 1"]
+                            },
+                            "add": ["attached-special-1"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 2"]
+                            },
+                            "add": ["attached-special-2"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 3"]
+                            },
+                            "add": ["attached-special-3"]
+                        }
+                    ]
                 }
             ]
         },
@@ -1383,7 +1395,45 @@
                 },
                 {
                     "roles": ["model"],
-                    "units": "@attachment"
+                    "units": "@attachment",
+                    "effects": [
+                        {
+                            "kind": "subType",
+                            "remove": [
+                                "squadron-min-1",
+                                "squadron-min-2",
+                                "squadron-min-3",
+                                "squadron-max-1",
+                                "squadron-max-2",
+                                "squadron-max-3",
+                                "squadron-max-4",
+                                "squadron-max-6",
+                                "squadron-3-or-6"
+                            ],
+                            "add": ["attached"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 1"]
+                            },
+                            "add": ["attached-special-1"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 2"]
+                            },
+                            "add": ["attached-special-2"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 3"]
+                            },
+                            "add": ["attached-special-3"]
+                        }
+                    ]
                 }
             ]
         },
@@ -1411,7 +1461,14 @@
                             },
                             {
                                 "profiles": {
-                                    "anyOf": ["Attachment"]
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 3"]
                                 }
                             },
                             {
@@ -1445,7 +1502,14 @@
                             },
                             {
                                 "profiles": {
-                                    "anyOf": ["Attachment"]
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 3"]
                                 }
                             },
                             {
@@ -1462,10 +1526,32 @@
                     "effects": [
                         {
                             "kind": "subType",
+                            "remove": [
+                                "squadron-min-1",
+                                "squadron-min-2",
+                                "squadron-min-3",
+                                "squadron-max-1",
+                                "squadron-max-2",
+                                "squadron-max-3",
+                                "squadron-max-4",
+                                "squadron-max-6",
+                                "squadron-3-or-6"
+                            ],
+                            "add": ["attached"]
+                        },
+                        {
+                            "kind": "subType",
                             "profiles": {
-                                "anyOf": ["Special 3"]
+                                "anyOf": ["Special 1"]
                             },
-                            "add": ["in-special-3-squadron"]
+                            "add": ["attached-special-1"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 2"]
+                            },
+                            "add": ["attached-special-2"]
                         }
                     ]
                 }
@@ -1635,7 +1721,45 @@
                 },
                 {
                     "roles": ["model"],
-                    "units": "@attachment"
+                    "units": "@attachment",
+                    "effects": [
+                        {
+                            "kind": "subType",
+                            "remove": [
+                                "squadron-min-1",
+                                "squadron-min-2",
+                                "squadron-min-3",
+                                "squadron-max-1",
+                                "squadron-max-2",
+                                "squadron-max-3",
+                                "squadron-max-4",
+                                "squadron-max-6",
+                                "squadron-3-or-6"
+                            ],
+                            "add": ["attached"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 1"]
+                            },
+                            "add": ["attached-special-1"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 2"]
+                            },
+                            "add": ["attached-special-2"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 3"]
+                            },
+                            "add": ["attached-special-3"]
+                        }
+                    ]
                 }
             ]
         },
@@ -1761,7 +1885,45 @@
                 },
                 {
                     "roles": ["model"],
-                    "units": "@attachment"
+                    "units": "@attachment",
+                    "effects": [
+                        {
+                            "kind": "subType",
+                            "remove": [
+                                "squadron-min-1",
+                                "squadron-min-2",
+                                "squadron-min-3",
+                                "squadron-max-1",
+                                "squadron-max-2",
+                                "squadron-max-3",
+                                "squadron-max-4",
+                                "squadron-max-6",
+                                "squadron-3-or-6"
+                            ],
+                            "add": ["attached"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 1"]
+                            },
+                            "add": ["attached-special-1"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 2"]
+                            },
+                            "add": ["attached-special-2"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 3"]
+                            },
+                            "add": ["attached-special-3"]
+                        }
+                    ]
                 }
             ]
         },
@@ -1789,7 +1951,14 @@
                             },
                             {
                                 "profiles": {
-                                    "anyOf": ["Attachment"]
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 2"]
                                 }
                             },
                             {
@@ -1823,7 +1992,14 @@
                             },
                             {
                                 "profiles": {
-                                    "anyOf": ["Attachment"]
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 2"]
                                 }
                             },
                             {
@@ -1852,7 +2028,14 @@
                             },
                             {
                                 "profiles": {
-                                    "anyOf": ["Attachment"]
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 2"]
                                 }
                             },
                             {
@@ -1869,10 +2052,188 @@
                     "effects": [
                         {
                             "kind": "subType",
+                            "remove": [
+                                "squadron-min-1",
+                                "squadron-min-2",
+                                "squadron-min-3",
+                                "squadron-max-1",
+                                "squadron-max-2",
+                                "squadron-max-3",
+                                "squadron-max-4",
+                                "squadron-max-6",
+                                "squadron-3-or-6"
+                            ],
+                            "add": ["attached"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 1"]
+                            },
+                            "add": ["attached-special-1"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 3"]
+                            },
+                            "add": ["attached-special-3"]
+                        }
+                    ]
+                }
+            ]
+        },
+        "small-flying-special-3-squadron": {
+            "id": "small-flying-special-3-squadron",
+            "name": "Small Flying Squadron (Special 3)",
+            "type": "squadron-small-flying-special-3",
+            "slots": [
+                {
+                    "roles": ["model"],
+                    "required": true,
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["Special 3"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "diving",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 3"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["flying"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["small"]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "roles": ["model"],
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["small"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "diving",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 3"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["flying"]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "roles": ["model"],
+                    "units": {
+                        "profiles": {
+                            "anyOf": ["small"]
+                        },
+                        "exclude": [
+                            {
+                                "profiles": {
+                                    "anyOf": [
+                                        "diving",
+                                        "fortification",
+                                        "creature"
+                                    ]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 3"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "noneOf": ["flying"]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "roles": ["model"],
+                    "units": "@attachment",
+                    "effects": [
+                        {
+                            "kind": "subType",
+                            "remove": [
+                                "squadron-min-1",
+                                "squadron-min-2",
+                                "squadron-min-3",
+                                "squadron-max-1",
+                                "squadron-max-2",
+                                "squadron-max-3",
+                                "squadron-max-4",
+                                "squadron-max-6",
+                                "squadron-3-or-6"
+                            ],
+                            "add": ["attached"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 1"]
+                            },
+                            "add": ["attached-special-1"]
+                        },
+                        {
+                            "kind": "subType",
                             "profiles": {
                                 "anyOf": ["Special 2"]
                             },
-                            "add": ["in-special-2-squadron"]
+                            "add": ["attached-special-2"]
                         }
                     ]
                 }
@@ -2022,7 +2383,45 @@
                 },
                 {
                     "roles": ["model"],
-                    "units": "@attachment"
+                    "units": "@attachment",
+                    "effects": [
+                        {
+                            "kind": "subType",
+                            "remove": [
+                                "squadron-min-1",
+                                "squadron-min-2",
+                                "squadron-min-3",
+                                "squadron-max-1",
+                                "squadron-max-2",
+                                "squadron-max-3",
+                                "squadron-max-4",
+                                "squadron-max-6",
+                                "squadron-3-or-6"
+                            ],
+                            "add": ["attached"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 1"]
+                            },
+                            "add": ["attached-special-1"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 2"]
+                            },
+                            "add": ["attached-special-2"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 3"]
+                            },
+                            "add": ["attached-special-3"]
+                        }
+                    ]
                 }
             ]
         },
@@ -2046,7 +2445,14 @@
                             },
                             {
                                 "profiles": {
-                                    "anyOf": ["Attachment"]
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 2"]
                                 }
                             },
                             {
@@ -2081,7 +2487,14 @@
                             },
                             {
                                 "profiles": {
-                                    "anyOf": ["Attachment"]
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 2"]
                                 }
                             },
                             {
@@ -2103,10 +2516,32 @@
                     "effects": [
                         {
                             "kind": "subType",
+                            "remove": [
+                                "squadron-min-1",
+                                "squadron-min-2",
+                                "squadron-min-3",
+                                "squadron-max-1",
+                                "squadron-max-2",
+                                "squadron-max-3",
+                                "squadron-max-4",
+                                "squadron-max-6",
+                                "squadron-3-or-6"
+                            ],
+                            "add": ["attached"]
+                        },
+                        {
+                            "kind": "subType",
                             "profiles": {
-                                "anyOf": ["Special 2"]
+                                "anyOf": ["Special 1"]
                             },
-                            "add": ["in-special-2-squadron"]
+                            "add": ["attached-special-1"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 3"]
+                            },
+                            "add": ["attached-special-3"]
                         }
                     ]
                 }
@@ -2137,7 +2572,14 @@
                             },
                             {
                                 "profiles": {
-                                    "anyOf": ["Attachment"]
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 3"]
                                 }
                             },
                             {
@@ -2167,7 +2609,14 @@
                             },
                             {
                                 "profiles": {
-                                    "anyOf": ["Attachment"]
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 3"]
                                 }
                             }
                         ]
@@ -2192,7 +2641,14 @@
                             },
                             {
                                 "profiles": {
-                                    "anyOf": ["Attachment"]
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 3"]
                                 }
                             }
                         ]
@@ -2204,10 +2660,32 @@
                     "effects": [
                         {
                             "kind": "subType",
+                            "remove": [
+                                "squadron-min-1",
+                                "squadron-min-2",
+                                "squadron-min-3",
+                                "squadron-max-1",
+                                "squadron-max-2",
+                                "squadron-max-3",
+                                "squadron-max-4",
+                                "squadron-max-6",
+                                "squadron-3-or-6"
+                            ],
+                            "add": ["attached"]
+                        },
+                        {
+                            "kind": "subType",
                             "profiles": {
-                                "anyOf": ["Special 3"]
+                                "anyOf": ["Special 1"]
                             },
-                            "add": ["in-special-3-squadron"]
+                            "add": ["attached-special-1"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 2"]
+                            },
+                            "add": ["attached-special-2"]
                         }
                     ]
                 }
@@ -2255,7 +2733,45 @@
                 },
                 {
                     "roles": ["model"],
-                    "units": "@attachment"
+                    "units": "@attachment",
+                    "effects": [
+                        {
+                            "kind": "subType",
+                            "remove": [
+                                "squadron-min-1",
+                                "squadron-min-2",
+                                "squadron-min-3",
+                                "squadron-max-1",
+                                "squadron-max-2",
+                                "squadron-max-3",
+                                "squadron-max-4",
+                                "squadron-max-6",
+                                "squadron-3-or-6"
+                            ],
+                            "add": ["attached"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 1"]
+                            },
+                            "add": ["attached-special-1"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 2"]
+                            },
+                            "add": ["attached-special-2"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 3"]
+                            },
+                            "add": ["attached-special-3"]
+                        }
+                    ]
                 }
             ]
         },
@@ -2284,7 +2800,14 @@
                             },
                             {
                                 "profiles": {
-                                    "anyOf": ["Attachment"]
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 1"]
                                 }
                             },
                             {
@@ -2301,10 +2824,32 @@
                     "effects": [
                         {
                             "kind": "subType",
+                            "remove": [
+                                "squadron-min-1",
+                                "squadron-min-2",
+                                "squadron-min-3",
+                                "squadron-max-1",
+                                "squadron-max-2",
+                                "squadron-max-3",
+                                "squadron-max-4",
+                                "squadron-max-6",
+                                "squadron-3-or-6"
+                            ],
+                            "add": ["attached"]
+                        },
+                        {
+                            "kind": "subType",
                             "profiles": {
-                                "anyOf": ["Special 1"]
+                                "anyOf": ["Special 2"]
                             },
-                            "add": ["in-special-1-squadron"]
+                            "add": ["attached-special-2"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 3"]
+                            },
+                            "add": ["attached-special-3"]
                         }
                     ]
                 }
@@ -2335,7 +2880,14 @@
                             },
                             {
                                 "profiles": {
-                                    "anyOf": ["Attachment"]
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 1"]
                                 }
                             },
                             {
@@ -2352,10 +2904,32 @@
                     "effects": [
                         {
                             "kind": "subType",
+                            "remove": [
+                                "squadron-min-1",
+                                "squadron-min-2",
+                                "squadron-min-3",
+                                "squadron-max-1",
+                                "squadron-max-2",
+                                "squadron-max-3",
+                                "squadron-max-4",
+                                "squadron-max-6",
+                                "squadron-3-or-6"
+                            ],
+                            "add": ["attached"]
+                        },
+                        {
+                            "kind": "subType",
                             "profiles": {
-                                "anyOf": ["Special 1"]
+                                "anyOf": ["Special 2"]
                             },
-                            "add": ["in-special-1-squadron"]
+                            "add": ["attached-special-2"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 3"]
+                            },
+                            "add": ["attached-special-3"]
                         }
                     ]
                 }
@@ -2386,7 +2960,14 @@
                             },
                             {
                                 "profiles": {
-                                    "anyOf": ["Attachment"]
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 2"]
                                 }
                             },
                             {
@@ -2403,10 +2984,32 @@
                     "effects": [
                         {
                             "kind": "subType",
+                            "remove": [
+                                "squadron-min-1",
+                                "squadron-min-2",
+                                "squadron-min-3",
+                                "squadron-max-1",
+                                "squadron-max-2",
+                                "squadron-max-3",
+                                "squadron-max-4",
+                                "squadron-max-6",
+                                "squadron-3-or-6"
+                            ],
+                            "add": ["attached"]
+                        },
+                        {
+                            "kind": "subType",
                             "profiles": {
-                                "anyOf": ["Special 2"]
+                                "anyOf": ["Special 1"]
                             },
-                            "add": ["in-special-2-squadron"]
+                            "add": ["attached-special-1"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 3"]
+                            },
+                            "add": ["attached-special-3"]
                         }
                     ]
                 }
@@ -2436,7 +3039,14 @@
                             },
                             {
                                 "profiles": {
-                                    "anyOf": ["Attachment"]
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 2"]
                                 }
                             },
                             {
@@ -2470,7 +3080,14 @@
                             },
                             {
                                 "profiles": {
-                                    "anyOf": ["Attachment"]
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 2"]
                                 }
                             },
                             {
@@ -2487,10 +3104,32 @@
                     "effects": [
                         {
                             "kind": "subType",
+                            "remove": [
+                                "squadron-min-1",
+                                "squadron-min-2",
+                                "squadron-min-3",
+                                "squadron-max-1",
+                                "squadron-max-2",
+                                "squadron-max-3",
+                                "squadron-max-4",
+                                "squadron-max-6",
+                                "squadron-3-or-6"
+                            ],
+                            "add": ["attached"]
+                        },
+                        {
+                            "kind": "subType",
                             "profiles": {
-                                "anyOf": ["Special 2"]
+                                "anyOf": ["Special 1"]
                             },
-                            "add": ["in-special-2-squadron"]
+                            "add": ["attached-special-1"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 3"]
+                            },
+                            "add": ["attached-special-3"]
                         }
                     ]
                 }
@@ -2516,7 +3155,14 @@
                             },
                             {
                                 "profiles": {
-                                    "anyOf": ["Attachment"]
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Own Squadron"]
+                                }
+                            },
+                            {
+                                "profiles": {
+                                    "anyOf": ["Attachment"],
+                                    "noneOf": ["Special 2"]
                                 }
                             },
                             {
@@ -2543,10 +3189,32 @@
                     "effects": [
                         {
                             "kind": "subType",
+                            "remove": [
+                                "squadron-min-1",
+                                "squadron-min-2",
+                                "squadron-min-3",
+                                "squadron-max-1",
+                                "squadron-max-2",
+                                "squadron-max-3",
+                                "squadron-max-4",
+                                "squadron-max-6",
+                                "squadron-3-or-6"
+                            ],
+                            "add": ["attached"]
+                        },
+                        {
+                            "kind": "subType",
                             "profiles": {
-                                "anyOf": ["Special 2"]
+                                "anyOf": ["Special 1"]
                             },
-                            "add": ["in-special-2-squadron"]
+                            "add": ["attached-special-1"]
+                        },
+                        {
+                            "kind": "subType",
+                            "profiles": {
+                                "anyOf": ["Special 3"]
+                            },
+                            "add": ["attached-special-3"]
                         }
                     ]
                 }
