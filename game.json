@@ -303,9 +303,9 @@
                     "anyOf": ["tiny"],
                     "noneOf": [
                         "standard",
-                        "special-1",
-                        "special-2",
-                        "special-3"
+                        "Special 1",
+                        "Special 2",
+                        "Special 3"
                     ]
                 }
             }
@@ -328,9 +328,9 @@
                     "anyOf": ["small"],
                     "noneOf": [
                         "standard",
-                        "special-1",
-                        "special-2",
-                        "special-3"
+                        "Special 1",
+                        "Special 2",
+                        "Special 3"
                     ]
                 }
             }
@@ -353,9 +353,9 @@
                     "anyOf": ["medium"],
                     "noneOf": [
                         "standard",
-                        "special-1",
-                        "special-2",
-                        "special-3"
+                        "Special 1",
+                        "Special 2",
+                        "Special 3"
                     ]
                 }
             }
@@ -378,9 +378,9 @@
                     "anyOf": ["large"],
                     "noneOf": [
                         "standard",
-                        "special-1",
-                        "special-2",
-                        "special-3"
+                        "Special 1",
+                        "Special 2",
+                        "Special 3"
                     ]
                 }
             }
@@ -403,9 +403,9 @@
                     "anyOf": ["massive"],
                     "noneOf": [
                         "standard",
-                        "special-1",
-                        "special-2",
-                        "special-3"
+                        "Special 1",
+                        "Special 2",
+                        "Special 3"
                     ]
                 }
             }
@@ -452,7 +452,7 @@
             "name": "Special models",
             "match": {
                 "profiles": {
-                    "anyOf": ["special-1", "special-2", "special-3"]
+                    "anyOf": ["Special 1", "Special 2", "Special 3"]
                 }
             }
         }
@@ -685,85 +685,85 @@
         "ignores-wind": {
             "id": "ignores-wind",
             "name": "Ignores Wind",
-            "text": "This model ignores the wind direction when moving."
+            "text": "The wind direction has no effect on this model."
         },
         "red-ram": {
             "id": "red-ram",
             "name": "Red Ram",
-            "text": "Red Ram Rating: a Ram that matches the target's DR scores a Critical Hit as if it had matched its CR; doubling the DR gives two Critical Hit rolls (rulebook p.16)."
+            "text": "A Ram Rating printed in red marks a model built to strike other vessels even harder. Its Rams use the normal rules, except that a Ram that matches or beats the target's DR causes an immediate Critical Hit, as if it had matched or beaten the target's CR. A Ram of double the target's DR gives two rolls on the Critical Hit Table, and so on for each further multiple."
         },
         "armoured-belly": {
             "id": "armoured-belly",
             "name": "Armoured Belly",
-            "text": "+1 CR against Attacks from non-Flying models in Range Bands 1 and 2."
+            "text": "This model's Critical Rating (CR) is 1 higher against any Attack made by a non-Flying model in Range Band 1 or 2."
         },
         "bulldoze": {
             "id": "bulldoze",
             "name": "Bulldoze",
-            "text": "After a Ram this model may keep moving in a straight line, pushing the target (half the remaining Move against a larger Size Class). See rulebook p.42."
+            "text": "When this model makes a Ram it may carry on moving after the first contact, with its remaining Move halved if the target is of a larger Size Class. Any continued move must be in a straight line, and the target keeps the facing it had at the moment of first contact. If the target touches another model or Terrain while being pushed, that is a new Collision between the target and whatever it touched, using this model's starting Hull Point (HP) value. A target Destroyed by this model's Ram stays on the Game Board until this model has made the rest of its Move. After a Ram this model may move 1\" directly backwards to avoid a Boarding Action. This model cannot fire its weapons after making a Ram."
         },
         "cumbersome-flier": {
             "id": "cumbersome-flier",
             "name": "Cumbersome Flier",
-            "text": "Weaponry Attacks from non-Flying models hit this model on a 4+."
+            "text": "Weaponry Attacks made against this model by non-Flying models only hit on a roll of 4 or more."
         },
         "flame-weapon": {
             "id": "flame-weapon",
             "name": "Flame Weapon",
-            "text": "An Attack with this weapon that equals the target's DR adds 1 Fire Marker; equalling its CR adds 2 instead."
+            "text": "When an Attack that includes at least one weapon with this rule scores hits equal to or greater than the target's Defensive Rating (DR), the target also receives 1 Fire Marker. If the hits equal or exceed the target's Critical Rating (CR), it receives 2 Fire Markers instead. If no weapon is named, the rule covers every weapon on the model."
         },
         "flammable-gases": {
             "id": "flammable-gases",
             "name": "Flammable Gases",
-            "text": "If Destroyed while carrying a Fire Marker, this model explodes as a Magazine Explosion."
+            "text": "If this model carries one or more Fire Markers when it is Destroyed, it explodes, resolved as a Magazine Explosion on the Critical Hit Table."
         },
         "free-floating": {
             "id": "free-floating",
             "name": "Free Floating",
-            "text": "At 0 Crew Points, unless Tethered or Attached, this model drifts with the wind at full Move until it leaves the board."
+            "text": "If this model is brought down to 0 Crew Points while it is neither Tethered to land nor Attached to another model, it Drifts in the wind direction. A model Drifting this way moves its full Move until it reaches an edge of the Game Board, and is then removed from the Game Board."
         },
         "hull-breaker": {
             "id": "hull-breaker",
             "name": "Hull Breaker",
-            "text": "A Ram that equals the target's DR also removes 1 Hull Point and adds 1 Holed Below Marker; more for equalling the CR and each multiple of it."
+            "text": "When this model Rams and equals or beats its target's Damage Rating (DR), the target loses 1 Hull Point (HP) and gains 1 Holed Below Marker. If the Ram equals or beats the target's Critical Rating (CR), the target loses 2 Hull Points and gains 2 Holed Below Markers; at double the Critical Rating it loses 3 Hull Points and gains 3 Holed Below Markers, and so on."
         },
         "iron-ram": {
             "id": "iron-ram",
             "name": "Iron Ram",
-            "text": "When this model Rams, Attack Dice rolled against it for the Ram are halved."
+            "text": "When this model makes a Ram, the Attack Dice (AD) rolled against it are halved."
         },
         "lethal-strike": {
             "id": "lethal-strike",
             "name": "Lethal Strike",
-            "text": "An Attack with this weapon that equals the target's DR also removes 1 Crew Point."
+            "text": "When an Attack that includes at least one weapon with this rule scores hits equal to or greater than the target's Damage Rating (DR), the target loses 1 extra Crew Point. If no weapon is named, the rule covers every weapon on the model."
         },
         "murder-holes": {
             "id": "murder-holes",
             "name": "Murder Holes",
             "configurable": true,
-            "text": "When boarded, roll the value as Attack Dice against the boarder's Crew Points before the Boarding Action."
+            "text": "When this model is the target of a Boarding Action, before the Boarding Action is fought it may roll its Murder Holes value as Attack Dice (AD) against the boarding model's Crew Points (CP)."
         },
         "panic-dive": {
             "id": "panic-dive",
             "name": "Panic Dive",
-            "text": "After an Attack or Ram, once per Activation, roll a D6: on 5+ this model Submerges."
+            "text": "Straight after making an Attack or a Ram, this model may try a Panic Dive: roll 1D6, and on a 5 or 6 it succeeds and is now Submerged. A model may try a Panic Dive only once per Activation. When a model Submerges through this rule, only one Submerged model is placed."
         },
         "radial-fire": {
             "id": "radial-fire",
             "name": "Radial Fire",
             "configurable": true,
-            "text": "This weapon may fire into any two of its four Arcs using the Broadside arc of the Turning Template given as the value."
+            "text": "During its Activation a weapon with this rule may fire into any two of its four Arcs of Fire, using the Broadside firing arc of the Turning Template given as the value. If no weapon is named, the rule covers the model's Side Guns. However its Arcs overlap, the model may fire with only two of them."
         },
         "sharpshooters": {
             "id": "sharpshooters",
             "name": "Sharpshooters",
             "configurable": true,
-            "text": "Once per Activation, target a model in Range Band 1 that is not Submerged, Flying or a Submarine; on the value or more on a D6 it loses 1 Crew Point. Not in a Turn this model makes Defensive Fire."
+            "text": "At any time during its Squadron Activation this model may pick an enemy model in Range Band 1 that is not Submerged, not Flying and not a Submarine, and roll 1D6: on a 5 or 6 the target loses 1 Crew Point (CP). This model cannot both use this rule and make a Defensive Fire (DF) Attack in the same Turn."
         },
         "tough-crew": {
             "id": "tough-crew",
             "name": "Tough Crew",
-            "text": "Opposing models get -1 to hit with Melee Dice against this model's Crew Points."
+            "text": "While this model is in a Boarding Action, opposing models take a -1 to hit modifier on Melee Dice (MD) aimed at this model's Crew Points (CP)."
         }
     },
     "groups": {
@@ -799,9 +799,9 @@
                             {
                                 "profiles": {
                                     "anyOf": [
-                                        "special-1",
-                                        "special-2",
-                                        "special-3"
+                                        "Special 1",
+                                        "Special 2",
+                                        "Special 3"
                                     ]
                                 }
                             }
@@ -831,9 +831,9 @@
                             {
                                 "profiles": {
                                     "anyOf": [
-                                        "special-1",
-                                        "special-2",
-                                        "special-3"
+                                        "Special 1",
+                                        "Special 2",
+                                        "Special 3"
                                     ]
                                 }
                             }
@@ -852,7 +852,7 @@
                     "required": true,
                     "units": {
                         "profiles": {
-                            "anyOf": ["special-3"]
+                            "anyOf": ["Special 3"]
                         },
                         "exclude": [
                             {
@@ -932,9 +932,9 @@
                             {
                                 "profiles": {
                                     "anyOf": [
-                                        "special-1",
-                                        "special-2",
-                                        "special-3"
+                                        "Special 1",
+                                        "Special 2",
+                                        "Special 3"
                                     ]
                                 }
                             }
@@ -964,9 +964,9 @@
                             {
                                 "profiles": {
                                     "anyOf": [
-                                        "special-1",
-                                        "special-2",
-                                        "special-3"
+                                        "Special 1",
+                                        "Special 2",
+                                        "Special 3"
                                     ]
                                 }
                             }
@@ -985,7 +985,7 @@
                     "required": true,
                     "units": {
                         "profiles": {
-                            "anyOf": ["special-3"]
+                            "anyOf": ["Special 3"]
                         },
                         "exclude": [
                             {
@@ -1057,9 +1057,9 @@
                             {
                                 "profiles": {
                                     "anyOf": [
-                                        "special-1",
-                                        "special-2",
-                                        "special-3"
+                                        "Special 1",
+                                        "Special 2",
+                                        "Special 3"
                                     ]
                                 }
                             }
@@ -1078,7 +1078,7 @@
                     "required": true,
                     "units": {
                         "profiles": {
-                            "anyOf": ["special-1"]
+                            "anyOf": ["Special 1"]
                         },
                         "exclude": [
                             {
@@ -1111,7 +1111,7 @@
                     "required": true,
                     "units": {
                         "profiles": {
-                            "anyOf": ["special-2"]
+                            "anyOf": ["Special 2"]
                         },
                         "exclude": [
                             {

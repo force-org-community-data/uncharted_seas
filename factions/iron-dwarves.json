@@ -1139,7 +1139,7 @@
         "bomb-attack": {
             "id": "bomb-attack",
             "name": "Bomb Attack",
-            "text": "Once per game: every non-Flying model within 4\" of the Flight peg takes a 10 AD Attack.",
+            "text": "Once per game this model may drop a bomb: every non-Flying model within 4\" of the airship's Flight peg takes a 10 AD Attack.",
             "weapon": {
                 "template": "arc",
                 "profiles": [
@@ -1161,37 +1161,37 @@
         "magma-guns": {
             "id": "magma-guns",
             "name": "Magma Guns",
-            "text": "Cannot target Flying or Submerged models. Never rolls on the Critical Hit Table: an Attack that equals the target's CR deals 2 Hull damage instead."
+            "text": "The Magma Guns cannot target Flying or Submerged models. An Attack by this model never rolls on the Critical Hit Table; instead, an Attack that matches or beats the target's CR deals 2 points of Hull damage."
         },
         "surface-surge": {
             "id": "surface-surge",
             "name": "Surface Surge",
-            "text": "On a Surface move this model may add D3\" to its Move."
+            "text": "When this model makes a Surface move, it may add D3 inches to its movement."
         },
         "fore-turret": {
             "id": "fore-turret",
             "name": "Fore Turret",
-            "text": "180 degree Arc of Fire to the fore, measured from the centre of the Turret."
+            "text": "The Turret's Arc of Fire covers 180 degrees to the model's fore, measured from the centre of the Turret."
         },
         "aft-turret": {
             "id": "aft-turret",
             "name": "Aft Turret",
-            "text": "180 degree Arc of Fire to the aft."
+            "text": "The Turret's Arc of Fire covers 180 degrees to the model's aft."
         },
         "airship-limits": {
             "id": "airship-limits",
             "name": "Airship",
-            "text": "Cannot Ram non-Flying models. Cannot board, but Flying models able to board may board it."
+            "text": "This model cannot Ram non-Flying models. It cannot board other models, but other Flying models that are able to board may board it."
         },
         "fortress-guns": {
             "id": "fortress-guns",
             "name": "Fortress Guns",
-            "text": "Fire along the fore firing channel shown on the model's card."
+            "text": "The Fortress Guns fire along the Fore Firing Channel marked on the model's card diagram."
         },
         "citadel-movement": {
             "id": "citadel-movement",
             "name": "Citadel Movement",
-            "text": "Uses no Turning Template: moves in any direction measured from its centre and may rotate freely at the end of its move."
+            "text": "This model uses no Turning Template and may move in any direction. Its movement is measured from the centre of the model, and at the end of its move it may be turned freely about that centre point."
         }
     },
     "groups": {}
