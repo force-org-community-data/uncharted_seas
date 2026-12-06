@@ -1,0 +1,1223 @@
+{
+    "$schema": "https://cdn.jsdelivr.net/gh/Force-Organization-Army-Builder/fo_data_validator@2/schema/faction.schema.json",
+    "id": "ralgard",
+    "version": "0.1.0",
+    "name": "Ralgard",
+    "game": {
+        "id": "uncharted-seas",
+        "versions": ">=0.1.0 <1.0.0"
+    },
+    "defaultGroup": "main-fleet",
+    "units": {
+        "hantak-frigate": {
+            "id": "hantak-frigate",
+            "name": "Hantak Class Frigate",
+            "role": "model",
+            "type": "small",
+            "tags": ["Standard", "Squadron min 2", "Squadron max 4"],
+            "cost": {
+                "points": 30
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "hantak-frigate",
+                    "name": "Hantak Class Frigate",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "5",
+                        "move": "10\"",
+                        "hull": "2",
+                        "crew": "2",
+                        "ram": "2",
+                        "template": "Small",
+                        "squadron": "2-4"
+                    }
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "hantak-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "hantak-port"
+                }
+            ]
+        },
+        "dralnak-balloonship": {
+            "id": "dralnak-balloonship",
+            "name": "Dralnak Class Balloonship",
+            "role": "model",
+            "type": "small",
+            "tags": ["Flying", "Special 2", "Squadron min 2", "Squadron max 3"],
+            "cost": {
+                "points": 50
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "dralnak-balloonship",
+                    "name": "Dralnak Class Balloonship",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "5",
+                        "move": "10\"",
+                        "hull": "3",
+                        "crew": "2",
+                        "ram": "2",
+                        "template": "Small",
+                        "squadron": "2-3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "pack-hunter",
+                            "value": "Broadsides"
+                        },
+                        {
+                            "id": "balloon-boarding"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "dralnak-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "dralnak-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "dralnak-aft"
+                }
+            ]
+        },
+        "jorarl-light-balloon": {
+            "id": "jorarl-light-balloon",
+            "name": "Jorarl Class Light Balloon",
+            "role": "model",
+            "type": "small",
+            "tags": ["Flying", "Standard", "Squadron min 1", "Squadron max 3"],
+            "cost": {
+                "points": 40
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "jorarl-light-balloon",
+                    "name": "Jorarl Class Light Balloon",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "5",
+                        "move": "10\"",
+                        "hull": "2",
+                        "crew": "5",
+                        "ram": "2",
+                        "template": "Small",
+                        "squadron": "1-3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "reserve-barracks"
+                        },
+                        {
+                            "id": "balloon-boarding"
+                        },
+                        {
+                            "id": "light-balloon-attachment"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "jorarl-side-gun-1"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "jorarl-side-gun-2"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "jorarl-side-gun-3"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "jorarl-side-gun-4"
+                }
+            ]
+        },
+        "kalor-cruiser": {
+            "id": "kalor-cruiser",
+            "name": "Kalor Class Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": ["Capital", "Standard", "Squadron min 2", "Squadron max 3"],
+            "cost": {
+                "points": 60
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "kalor-cruiser",
+                    "name": "Kalor Class Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "4",
+                        "cr": "6",
+                        "move": "8\"",
+                        "hull": "4",
+                        "crew": "6",
+                        "ram": "4",
+                        "template": "Medium",
+                        "squadron": "2-3"
+                    }
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "kalor-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "kalor-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "kalor-fore"
+                }
+            ]
+        },
+        "raknarl-heavy-cruiser": {
+            "id": "raknarl-heavy-cruiser",
+            "name": "Raknarl Class Heavy Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": ["Capital", "Variant", "Squadron min 2", "Squadron max 3"],
+            "cost": {
+                "points": 80
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "raknarl-heavy-cruiser",
+                    "name": "Raknarl Class Heavy Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "5",
+                        "cr": "7",
+                        "move": "7\"",
+                        "hull": "5",
+                        "crew": "7",
+                        "ram": "6",
+                        "template": "Medium",
+                        "squadron": "2-3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "red-ram"
+                        },
+                        {
+                            "id": "armoured-forecastle"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "raknarl-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "raknarl-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "raknarl-fore"
+                }
+            ]
+        },
+        "jokvar-assault-cruiser": {
+            "id": "jokvar-assault-cruiser",
+            "name": "Jokvar Class Assault Cruiser",
+            "role": "model",
+            "type": "medium",
+            "tags": ["Capital", "Variant", "Squadron min 2", "Squadron max 2"],
+            "cost": {
+                "points": 80
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "jokvar-assault-cruiser",
+                    "name": "Jokvar Class Assault Cruiser",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "5",
+                        "cr": "8",
+                        "move": "7\"",
+                        "hull": "5",
+                        "crew": "8",
+                        "ram": "6",
+                        "template": "Medium",
+                        "squadron": "2"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "siege-breaker"
+                        }
+                    ]
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "jokvar-fore"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "jokvar-fore-harpoon"
+                }
+            ]
+        },
+        "jarak-war-balloon": {
+            "id": "jarak-war-balloon",
+            "name": "Jarak Class War Balloon",
+            "role": "model",
+            "type": "large",
+            "tags": [
+                "Capital",
+                "Flying",
+                "Special 2",
+                "Squadron min 1",
+                "Squadron max 2"
+            ],
+            "cost": {
+                "points": 80
+            },
+            "modelCount": 3,
+            "profiles": [
+                {
+                    "id": "jarak-war-balloon",
+                    "name": "Jarak Class War Balloon",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "5",
+                        "cr": "7",
+                        "move": "6\"",
+                        "hull": "4",
+                        "crew": "6",
+                        "ram": "2",
+                        "template": "Medium",
+                        "squadron": "1-2"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "cumbersome-flier"
+                        },
+                        {
+                            "id": "free-floating"
+                        },
+                        {
+                            "id": "tether"
+                        },
+                        {
+                            "id": "war-balloon"
+                        },
+                        {
+                            "id": "balloon-boarding"
+                        }
+                    ]
+                },
+                {
+                    "id": "kantos-tug",
+                    "name": "Kantos Class Balloon Tug",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "6",
+                        "move": "8\"",
+                        "hull": "2",
+                        "crew": "1",
+                        "ram": "2",
+                        "template": "Small",
+                        "squadron": "2"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "kantos-tug"
+                        }
+                    ]
+                }
+            ],
+            "composition": [
+                {
+                    "id": "war-balloon",
+                    "name": "Jarak Class War Balloon",
+                    "profiles": {
+                        "jarak-war-balloon": 1
+                    }
+                },
+                {
+                    "id": "kantos-tugs",
+                    "name": "Kantos Class Balloon Tugs",
+                    "profiles": {
+                        "kantos-tug": 2
+                    }
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "jarak-side-gun-1",
+                    "profileId": "jarak-war-balloon",
+                    "perModel": true
+                },
+                {
+                    "kind": "weapon",
+                    "id": "jarak-side-gun-2",
+                    "profileId": "jarak-war-balloon",
+                    "perModel": true
+                },
+                {
+                    "kind": "weapon",
+                    "id": "jarak-side-gun-3",
+                    "profileId": "jarak-war-balloon",
+                    "perModel": true
+                },
+                {
+                    "kind": "weapon",
+                    "id": "jarak-side-gun-4",
+                    "profileId": "jarak-war-balloon",
+                    "perModel": true
+                },
+                {
+                    "kind": "weapon",
+                    "id": "kantos-starboard",
+                    "profileId": "kantos-tug",
+                    "perModel": true
+                },
+                {
+                    "kind": "weapon",
+                    "id": "kantos-port",
+                    "profileId": "kantos-tug",
+                    "perModel": true
+                }
+            ]
+        },
+        "vantak-battleship": {
+            "id": "vantak-battleship",
+            "name": "Vantak Class Battleship",
+            "role": "model",
+            "type": "large",
+            "tags": [
+                "Capital",
+                "Standard",
+                "Battleship",
+                "Squadron min 1",
+                "Squadron max 1"
+            ],
+            "cost": {
+                "points": 115
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "vantak-battleship",
+                    "name": "Vantak Class Battleship",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "6",
+                        "cr": "11",
+                        "move": "6\"",
+                        "hull": "8",
+                        "crew": "9",
+                        "ram": "8",
+                        "template": "Large",
+                        "squadron": "1"
+                    }
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "vantak-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "vantak-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "vantak-fore"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "vantak-aft"
+                }
+            ]
+        },
+        "tervak-nar-flagship": {
+            "id": "tervak-nar-flagship",
+            "name": "Tervak’Nar Class Flagship",
+            "role": "model",
+            "type": "massive",
+            "tags": [
+                "Capital",
+                "Special 1",
+                "Flagship",
+                "Squadron min 1",
+                "Squadron max 1"
+            ],
+            "cost": {
+                "points": 155
+            },
+            "modelCount": 1,
+            "profiles": [
+                {
+                    "id": "tervak-nar-flagship",
+                    "name": "Tervak’Nar Class Flagship",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "7",
+                        "cr": "11",
+                        "move": "6\"",
+                        "hull": "9",
+                        "crew": "10",
+                        "ram": "9",
+                        "template": "Large",
+                        "squadron": "1"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "hard-impact",
+                            "value": "Fore"
+                        },
+                        {
+                            "id": "hunt-tokens"
+                        }
+                    ]
+                },
+                {
+                    "id": "attached-jorarl-light-balloon",
+                    "name": "Attached Jorarl Class Light Balloon",
+                    "template": "ship",
+                    "stats": {
+                        "dr": "3",
+                        "cr": "5",
+                        "move": "10\"",
+                        "hull": "2",
+                        "crew": "5",
+                        "ram": "2",
+                        "template": "Small",
+                        "squadron": "1-3"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "reserve-barracks"
+                        },
+                        {
+                            "id": "balloon-boarding"
+                        },
+                        {
+                            "id": "light-balloon-attachment"
+                        }
+                    ]
+                }
+            ],
+            "composition": [
+                {
+                    "id": "flagship",
+                    "name": "Tervak’Nar Class Flagship",
+                    "profiles": {
+                        "tervak-nar-flagship": 1
+                    }
+                },
+                {
+                    "id": "attached-light-balloon",
+                    "name": "Attached Jorarl Light Balloon",
+                    "profiles": {
+                        "attached-jorarl-light-balloon": 1
+                    },
+                    "min": 0,
+                    "max": 1,
+                    "cost": {
+                        "points": 40
+                    }
+                }
+            ],
+            "defaultGear": [
+                {
+                    "kind": "weapon",
+                    "id": "tervak-nar-starboard"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "tervak-nar-port"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "tervak-nar-fore"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "tervak-nar-aft"
+                },
+                {
+                    "kind": "weapon",
+                    "id": "jorarl-side-gun-1",
+                    "profileId": "attached-jorarl-light-balloon",
+                    "perModel": true
+                },
+                {
+                    "kind": "weapon",
+                    "id": "jorarl-side-gun-2",
+                    "profileId": "attached-jorarl-light-balloon",
+                    "perModel": true
+                },
+                {
+                    "kind": "weapon",
+                    "id": "jorarl-side-gun-3",
+                    "profileId": "attached-jorarl-light-balloon",
+                    "perModel": true
+                },
+                {
+                    "kind": "weapon",
+                    "id": "jorarl-side-gun-4",
+                    "profileId": "attached-jorarl-light-balloon",
+                    "perModel": true
+                }
+            ]
+        }
+    },
+    "weapons": {
+        "jorarl-side-gun-1": {
+            "id": "jorarl-side-gun-1",
+            "name": "Side Gun 1",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Side Gun 1",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "2",
+                        "rb3": "-",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "radial-fire",
+                            "value": "Small"
+                        }
+                    ]
+                }
+            ]
+        },
+        "jorarl-side-gun-2": {
+            "id": "jorarl-side-gun-2",
+            "name": "Side Gun 2",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Side Gun 2",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "2",
+                        "rb3": "-",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "radial-fire",
+                            "value": "Small"
+                        }
+                    ]
+                }
+            ]
+        },
+        "jorarl-side-gun-3": {
+            "id": "jorarl-side-gun-3",
+            "name": "Side Gun 3",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Side Gun 3",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "2",
+                        "rb3": "-",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "radial-fire",
+                            "value": "Small"
+                        }
+                    ]
+                }
+            ]
+        },
+        "jorarl-side-gun-4": {
+            "id": "jorarl-side-gun-4",
+            "name": "Side Gun 4",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Side Gun 4",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "2",
+                        "rb3": "-",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "radial-fire",
+                            "value": "Small"
+                        }
+                    ]
+                }
+            ]
+        },
+        "kantos-starboard": {
+            "id": "kantos-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "2",
+                        "rb2": "-",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "kantos-port": {
+            "id": "kantos-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "2",
+                        "rb2": "-",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "hantak-starboard": {
+            "id": "hantak-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "3",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "hantak-port": {
+            "id": "hantak-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "3",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "dralnak-starboard": {
+            "id": "dralnak-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "3",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "dralnak-port": {
+            "id": "dralnak-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "3",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "dralnak-aft": {
+            "id": "dralnak-aft",
+            "name": "Aft",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Aft",
+                    "stats": {
+                        "rb1": "3",
+                        "rb2": "-",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "kalor-starboard": {
+            "id": "kalor-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "6",
+                        "rb3": "3",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "kalor-port": {
+            "id": "kalor-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "6",
+                        "rb3": "3",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "kalor-fore": {
+            "id": "kalor-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "3",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "raknarl-starboard": {
+            "id": "raknarl-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "8",
+                        "rb2": "7",
+                        "rb3": "4",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "raknarl-port": {
+            "id": "raknarl-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "8",
+                        "rb2": "7",
+                        "rb3": "4",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "raknarl-fore": {
+            "id": "raknarl-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "3",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "jokvar-fore": {
+            "id": "jokvar-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "5",
+                        "rb2": "3",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "jokvar-fore-harpoon": {
+            "id": "jokvar-fore-harpoon",
+            "name": "Fore Harpoon",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore Harpoon",
+                    "stats": {
+                        "rb1": "-",
+                        "rb2": "-",
+                        "rb3": "-",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "harpoon-weapon"
+                        }
+                    ]
+                }
+            ]
+        },
+        "jarak-side-gun-1": {
+            "id": "jarak-side-gun-1",
+            "name": "Side Gun 1",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Side Gun 1",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "6",
+                        "rb3": "4",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "radial-fire",
+                            "value": "Small"
+                        }
+                    ]
+                }
+            ]
+        },
+        "jarak-side-gun-2": {
+            "id": "jarak-side-gun-2",
+            "name": "Side Gun 2",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Side Gun 2",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "6",
+                        "rb3": "4",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "radial-fire",
+                            "value": "Small"
+                        }
+                    ]
+                }
+            ]
+        },
+        "jarak-side-gun-3": {
+            "id": "jarak-side-gun-3",
+            "name": "Side Gun 3",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Side Gun 3",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "6",
+                        "rb3": "4",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "radial-fire",
+                            "value": "Small"
+                        }
+                    ]
+                }
+            ]
+        },
+        "jarak-side-gun-4": {
+            "id": "jarak-side-gun-4",
+            "name": "Side Gun 4",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Side Gun 4",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "6",
+                        "rb3": "4",
+                        "rb4": "-"
+                    },
+                    "specialRules": [
+                        {
+                            "id": "radial-fire",
+                            "value": "Small"
+                        }
+                    ]
+                }
+            ]
+        },
+        "vantak-starboard": {
+            "id": "vantak-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "15",
+                        "rb2": "13",
+                        "rb3": "9",
+                        "rb4": "4"
+                    }
+                }
+            ]
+        },
+        "vantak-port": {
+            "id": "vantak-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "15",
+                        "rb2": "13",
+                        "rb3": "9",
+                        "rb4": "4"
+                    }
+                }
+            ]
+        },
+        "vantak-fore": {
+            "id": "vantak-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "7",
+                        "rb2": "6",
+                        "rb3": "5",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "vantak-aft": {
+            "id": "vantak-aft",
+            "name": "Aft",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Aft",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        },
+        "tervak-nar-starboard": {
+            "id": "tervak-nar-starboard",
+            "name": "Starboard",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Starboard",
+                    "stats": {
+                        "rb1": "15",
+                        "rb2": "13",
+                        "rb3": "9",
+                        "rb4": "4"
+                    }
+                }
+            ]
+        },
+        "tervak-nar-port": {
+            "id": "tervak-nar-port",
+            "name": "Port",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Port",
+                    "stats": {
+                        "rb1": "15",
+                        "rb2": "13",
+                        "rb3": "9",
+                        "rb4": "4"
+                    }
+                }
+            ]
+        },
+        "tervak-nar-fore": {
+            "id": "tervak-nar-fore",
+            "name": "Fore",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Fore",
+                    "stats": {
+                        "rb1": "10",
+                        "rb2": "8",
+                        "rb3": "6",
+                        "rb4": "5"
+                    }
+                }
+            ]
+        },
+        "tervak-nar-aft": {
+            "id": "tervak-nar-aft",
+            "name": "Aft",
+            "template": "arc",
+            "profiles": [
+                {
+                    "name": "Aft",
+                    "stats": {
+                        "rb1": "4",
+                        "rb2": "3",
+                        "rb3": "-",
+                        "rb4": "-"
+                    }
+                }
+            ]
+        }
+    },
+    "equipment": {},
+    "upgrades": {},
+    "specialRules": {
+        "armoured-forecastle": {
+            "id": "armoured-forecastle",
+            "name": "Armoured Forecastle",
+            "text": "In the first round of a Boarding Action started against this model, it loses two fewer Crew Points (CP) than the number of Melee Dice (MD) hits rolled against it."
+        },
+        "hard-impact": {
+            "id": "hard-impact",
+            "name": "Hard Impact",
+            "text": "When this weapon scores hits equal to or greater than the Damage Rating (DR) of a target of a smaller Size Class than this model, the target is pushed directly away from the source of the Attack: 1\" if it is one Size Class smaller than this model, or 2\" if it is two or more Size Classes smaller. This may cause a Collision. A target that cannot be pushed the full distance still takes Collision damage as if from a new contact. If no weapon is named, the rule covers every weapon on the model.",
+            "configurable": true
+        },
+        "harpoon-weapon": {
+            "id": "harpoon-weapon",
+            "name": "Harpoon Weapon",
+            "text": "A weapon with this rule carries a Harpoon with a 270 degree Arc of Fire that can target models in Range Band 1 or 2. Roll 3 Attack Dice (AD) against the target; with 2 or more hits the target is Harpooned. Once per Activation, a model that has Harpooned another may Drag it in a straight line directly towards itself: up to 2\" for a Massive or Large Class model, 4\" for a Medium model, and 8\" for a Small or Tiny model. If the Harpooned model reaches the model with the Harpoon, there is no Collision; instead the model with the Harpoon starts a Boarding Action. If the Harpooned model touches another model or Terrain while being Dragged, that is a Collision. During its Activation a Harpooned model may make one attempt to break free by rolling 1D6: a Massive Class model frees itself on a 3 or more, a Large Class model on a 4 or more, a Medium Class model on a 5 or 6, and a Small or Tiny model on a 6. A Harpooned model that stays caught cannot end its Move further from the model with the Harpoon than it was when its Activation began. Targeting a different model with the Harpoon releases any model it had Harpooned. A Harpoon cannot use Linked Fire or Split Fire, and cannot target a model that is in a Boarding Action. Some weapons also have an Attack Dice rating on top of the Harpoon effect."
+        },
+        "pack-hunter": {
+            "id": "pack-hunter",
+            "name": "Pack Hunter",
+            "text": "An Attack that includes two or more models with this rule gains +1 Attack Dice (AD) for every model with the rule beyond the first.",
+            "configurable": true
+        },
+        "reserve-barracks": {
+            "id": "reserve-barracks",
+            "name": "Reserve Barracks",
+            "text": "When this model moves into contact with a friendly model, it may Reassign any of its Crew to that model. Reassigned Crew may only replace Crew that model has lost."
+        },
+        "siege-breaker": {
+            "id": "siege-breaker",
+            "name": "Siege Breaker",
+            "text": "In the first round of a Boarding Action against a model of a larger Size Class, this model gets a +1 to hit modifier on its Melee Dice rolls."
+        },
+        "tether": {
+            "id": "tether",
+            "name": "Tether",
+            "text": "This model may Drop Anchor over land, and is then Tethered."
+        },
+        "hunt-tokens": {
+            "id": "hunt-tokens",
+            "name": "Hunt Tokens",
+            "text": "Each time this model Destroys or Captures an enemy model, or causes a Critical Hit against one, it gains 1 Hunt token, up to a maximum of five; a single Attack can earn only one token. Tokens may be spent on these boosts: 1 token for +1 AD on a single Weaponry Attack (up to +3); 2 tokens for +1\" to the model's Move or 1 extra Turn; 5 tokens for the Tough Crew MAR during one round of a Boarding Action."
+        },
+        "war-balloon": {
+            "id": "war-balloon",
+            "name": "War Balloon",
+            "text": "A Jarak War Balloon is deployed towed by two Kantos Tugs. If, for any reason, it is neither being towed nor Tethered, it moves 5+D3 inches in the wind direction. It cannot Ram non-Flying models. Unless it is using the Tether MAR, a War Balloon always moves at least 2\" when it Activates. When it is Boarded, only the War Balloon's own Crew fights, never that of any Tug towing it."
+        },
+        "kantos-tug": {
+            "id": "kantos-tug",
+            "name": "Kantos Tug",
+            "text": "A Ralgard War Balloon starts the game tethered to two Kantos Class Tugs, set against either side of its Flight Stand and facing forward. The Tugs Activate and move with the War Balloon as one model, using the Balloon's Move of 6 inches and the Medium Turning Template. At the start of the Balloon's movement, but only after any War Balloons without Tugs have moved, a Tug may detach from its Balloon if it then attaches, by touching its Flight Stand, to another War Balloon in their Squadron that has one or no Tugs attached. A Tug cannot detach if it is the last one attached to its War Balloon. Tugs detach automatically if their War Balloon is Destroyed. A Squadron with only Tugs left does not count as a Squadron when working out Hand Size. Tugs cannot make Weaponry Attacks while towing. If a Tug Rams or Collides with an opposing model, only that one Tug makes contact; the other Tug and the War Balloon stop without a Collision. Use the Ram/Hull rating of the Tug that made contact, and only that Tug takes or causes damage from the contact. If one or both Tugs are in Boarding Actions, only the War Balloon's Crew takes part, never the Tugs' Crews, and the Balloon's Crew may be split as normal if both Tugs are in Boarding Actions. If the Boarding Action is lost, both Tugs and the War Balloon are Captured. If it is won, the model may only drift 2\" and cannot fire in its next Activation.",
+            "description": "Data note: the two Tugs are bought with their War Balloon and have no points cost of their own."
+        },
+        "balloon-boarding": {
+            "id": "balloon-boarding",
+            "name": "Balloon",
+            "text": "This model cannot Board other models, but other Flying models that are able to Board may Board it."
+        },
+        "light-balloon-attachment": {
+            "id": "light-balloon-attachment",
+            "name": "Light Balloon Attachment",
+            "text": "One Light Balloon may be deployed attached to a Tervak’Nar Flagship, counting as part of the Flagship's Squadron. The Light Balloon cannot Link Fire with the Flagship. In a Boarding Action the player may commit both crews to the fight, or keep the Balloon's crew in reserve, where it neither takes nor causes damage; the Boarding Action is not lost until both crews are reduced to 0. If the Flagship has no Crew left, the Balloon's crew must move onto the Flagship, the Balloon is Destroyed, and the Boarding Action carries on as normal the next time one of the ships involved is Activated.",
+            "description": "Data note: the attached Balloon is an optional model of the Tervak’Nar (+40 pts), so its points count with the Flagship's."
+        }
+    },
+    "groups": {}
+}

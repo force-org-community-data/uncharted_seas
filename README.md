@@ -10,14 +10,17 @@ Unofficial. Uncharted Seas is © Spartan Games; this project is not affiliated w
 
 - `game.json`: the Fleet Composition rules (rulebook pp.46–47): size classes, Standard/Variant/Special models, Squadrons, ships of the line, and the Game Type choice (Open, Standard, Campaign). Model Assigned Rules shared between races are game records.
 - `factions/iron-dwarves.json`: the Iron Dwarves fleet from their stat cards.
+- `factions/ralgard.json`: the Ralgard fleet from their stat cards (2013).
 
 How the rules are modelled:
 
 - The list holds one Fleet. Each Squadron is a group linked to it; every model is one unit, so Squadron sizes are counted in models.
 - A Squadron type exists per Size Class and Function set, so a Mixed Squadron can only hold models that may mix. Squadron types for Special models (for example "Medium Squadron (Special 3)") hold at least one Special model of that tier; the rarity limits count those Squadrons.
 - Each model carries its minimum and maximum Squadron Size as sub-types. List rules flag a Squadron that breaks the highest minimum or lowest maximum of its models.
+- Models bought together are one unit with several profiles: a Ralgard Jarak War Balloon comes with its two Kantos Tugs, and a Tervak'Nar Flagship may add one attached Jorarl Light Balloon for +40 pts. The attached Balloon's points count with the Flagship's for the 50% limits.
 - Rules that apply only to a Standard Game (rarity, ships of the line, Variant ratio, minimum Squadrons, 50% caps) check the Game Type and are off in Open and Campaign games.
-- Not modelled yet: Crew Upgrades (rulebook p.39), Special Attachments, and anything decided at deployment or in play (Admiral, dice, combat rules, which stay as rule text).
+- Not modelled yet: Crew Upgrades (rulebook p.39), Special Attachments other than the Jorarl, and anything decided at deployment or in play (Admiral, dice, combat rules, which stay as rule text).
+- Rule text is each rule restated in full in our own wording, keeping every condition, number and exception (sources: rulebook pp.16 and 42–45, the race stat cards). Notes about how the data models a rule sit in the rule's `description`, apart from its text.
 
 ## Use this data in Force Org
 
