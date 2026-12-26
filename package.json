@@ -13,7 +13,7 @@
         "format": "prettier --write"
     },
     "devDependencies": {
-        "@force-org/data-validator": "git+https://github.com/Force-Organization-Army-Builder/fo_data_validator.git#v2.16.0",
+        "@force-org/data-validator": "git+https://github.com/Force-Organization-Army-Builder/fo_data_validator.git#v2.18.1",
         "prettier": "^3.0.0"
     }
 }
